@@ -1,0 +1,20 @@
+[
+  {
+    "feature_type": "variation",
+    "id": "rs895573161",
+    "assembly_name": "GRCh38",
+    "strand": 1,
+    "clinical_significance": [
+      "pathogenic"
+    ],
+    "start": 88103668,
+    "consequence_type": "intron_variant",
+    "source": "dbSNP",
+    "seq_region_name": "12",
+    "alleles": [
+      "A",
+      "C"
+    ],
+    "end": 88103668
+  }
+]

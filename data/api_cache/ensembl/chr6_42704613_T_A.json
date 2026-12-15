@@ -1,0 +1,20 @@
+[
+  {
+    "end": 42704613,
+    "seq_region_name": "6",
+    "assembly_name": "GRCh38",
+    "feature_type": "variation",
+    "clinical_significance": [
+      "pathogenic"
+    ],
+    "alleles": [
+      "T",
+      "A"
+    ],
+    "source": "dbSNP",
+    "consequence_type": "splice_acceptor_variant",
+    "strand": 1,
+    "start": 42704613,
+    "id": "rs2152005417"
+  }
+]

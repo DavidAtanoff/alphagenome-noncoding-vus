@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite this repository. A Zenodo DOI will be minted upon v1.0.0 release."
+title: "Calibrated Prioritization of Non-Coding Variants of Uncertain Significance with AlphaGenome Atlas and AlphaGenome 2"
+abstract: "A two-domain computational pilot benchmark using AlphaGenome Atlas and AlphaGenome 2 to prioritize non-coding ClinVar variants of uncertain significance in inherited cardiomyopathy/arrhythmia and inherited retinal dystrophy. Research only; not medical advice."
+type: software
+version: "1.0.0"
+date-released: "2026-12-15"
+license: MIT
+authors:
+  - family-names: "Atanoff"
+    given-names: "David"
+keywords:
+  - non-coding variants
+  - variants of uncertain significance
+  - AlphaGenome
+  - splice prediction
+  - cardiomyopathy
+  - retinal dystrophy
+  - computational biology
+repository-code: "https://github.com/DavidAtanoff/alphagenome-noncoding-vus"
+url: "https://github.com/DavidAtanoff/alphagenome-noncoding-vus"
+preferred-citation:
+  type: software
+  title: "Calibrated Prioritization of Non-Coding Variants of Uncertain Significance with AlphaGenome Atlas and AlphaGenome 2"
+  authors:
+    - family-names: "Atanoff"
+      given-names: "David"
+  year: 2026
+  version: "1.0.0"
+  license: MIT

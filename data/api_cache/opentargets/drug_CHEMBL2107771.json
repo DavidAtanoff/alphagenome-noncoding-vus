@@ -1,0 +1,23 @@
+{
+  "drug_id": "CHEMBL2107771",
+  "name": "RALFINAMIDE",
+  "maximum_clinical_stage": "PHASE_3",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Voltage-gated N-type calcium channel alpha-1B subunit blocker",
+      "actionType": "BLOCKER"
+    },
+    {
+      "mechanismOfAction": "Monoamine oxidase B inhibitor",
+      "actionType": "INHIBITOR"
+    },
+    {
+      "mechanismOfAction": "Sodium channel alpha subunit blocker",
+      "actionType": "BLOCKER"
+    },
+    {
+      "mechanismOfAction": "Glutamate [NMDA] receptor antagonist",
+      "actionType": "ANTAGONIST"
+    }
+  ]
+}

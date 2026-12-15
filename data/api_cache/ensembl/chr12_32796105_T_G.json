@@ -1,0 +1,35 @@
+[
+  {
+    "end": 32796105,
+    "source": "dbSNP",
+    "alleles": [
+      "T",
+      "G"
+    ],
+    "assembly_name": "GRCh38",
+    "strand": 1,
+    "seq_region_name": "12",
+    "consequence_type": "splice_donor_region_variant",
+    "id": "rs1064793905",
+    "start": 32796105,
+    "clinical_significance": [
+      "pathogenic"
+    ],
+    "feature_type": "variation"
+  },
+  {
+    "consequence_type": "splice_donor_region_variant",
+    "seq_region_name": "12",
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "start": 32796105,
+    "id": "CS0910202",
+    "strand": 1,
+    "assembly_name": "GRCh38",
+    "source": "HGMD-PUBLIC",
+    "alleles": [
+      "HGMD_MUTATION"
+    ],
+    "end": 32796105
+  }
+]

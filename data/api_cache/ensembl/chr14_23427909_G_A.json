@@ -1,0 +1,20 @@
+[
+  {
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "assembly_name": "GRCh38",
+    "strand": 1,
+    "consequence_type": "splice_polypyrimidine_tract_variant",
+    "source": "ClinVar",
+    "start": 23427909,
+    "id": "rs2502297709",
+    "clinical_significance": [
+      "likely benign"
+    ],
+    "feature_type": "variation",
+    "end": 23427909,
+    "seq_region_name": "14"
+  }
+]

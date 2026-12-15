@@ -1,0 +1,18 @@
+[
+  {
+    "strand": 1,
+    "end": 88093992,
+    "clinical_significance": [],
+    "consequence_type": "coding_sequence_variant",
+    "start": 88093971,
+    "assembly_name": "GRCh38",
+    "id": "rs1565856228",
+    "seq_region_name": "12",
+    "feature_type": "variation",
+    "alleles": [
+      "ATTACCTACATGCAATAATATT",
+      "ATTACCTACATGCAATAATATTACCTACATGCAATAATATT"
+    ],
+    "source": "dbSNP"
+  }
+]

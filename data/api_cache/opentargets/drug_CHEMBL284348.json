@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL284348",
+  "name": "DALFAMPRIDINE",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

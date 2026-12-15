@@ -1,0 +1,32 @@
+{
+  "query": "(\"MYH7\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (cardiomyopathy OR arrhythmia)",
+  "count": 123,
+  "pmids": [
+    "20301725",
+    "42889598",
+    "42746568",
+    "42698999",
+    "42630156"
+  ],
+  "titles": [
+    "Nonsyndromic Hypertrophic Cardiomyopathy Overview.",
+    "Managing a mavacamten non-responder in obstructive hypertrophic cardiomyopathy: A case report.",
+    "Potential Contribution of DES (p.Leu88Met) and MYH7 (p.Arg787His) Variants to Familial Restrictive Cardiomyopathy.",
+    "Functional Validation of a Novel Homozygous TTN Splice-Site Variant Reveals Aberrant Splicing in Hypertrophic Cardiomyopathy.",
+    "Integrated analysis of MYH6, MYH7, and MYH7B expression and their associated microRNAs in human end-stage heart failure."
+  ],
+  "journals": [
+    "",
+    "Journal of cardiology cases",
+    "Cardiology research and practice",
+    "Human mutation",
+    "Frontiers in cardiovascular medicine"
+  ],
+  "dates": [
+    "1993",
+    "2026 Oct",
+    "2026",
+    "2026",
+    "2026"
+  ]
+}

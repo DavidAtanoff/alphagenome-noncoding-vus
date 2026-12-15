@@ -1,0 +1,32 @@
+{
+  "query": "(\"ABCA4\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (retinal OR retina OR Stargardt OR \"cone-rod\" OR retinitis OR Usher OR Leber OR macular OR ocular)",
+  "count": 204,
+  "pmids": [
+    "43176351",
+    "43022838",
+    "42941794",
+    "42850292",
+    "42510768"
+  ],
+  "titles": [
+    "Closing the Diagnostic Gap in Inherited Retinal Diseases: Noncoding Variation, Functional Genomics, and Precision Therapy.",
+    "Targeting cryptic splicing variants in SDCCAG8, CEP290, and ABCA4: A translational workflow from diagnosis to ASO-based therapy.",
+    "Whole-Genome Sequencing in Diagnostics of Unsolved Cases of Inherited Retinal Diseases.",
+    "[Genetic therapies for Stargardt disease].",
+    "Genotypic and Phenotypic Insights on 11 Novel Variants in the ABCA4 Gene."
+  ],
+  "journals": [
+    "International journal of molecular sciences",
+    "Molecular therapy. Nucleic acids",
+    "International journal of molecular sciences",
+    "Die Ophthalmologie",
+    "Genes"
+  ],
+  "dates": [
+    "2026 Dec 2",
+    "2026 Dec 8",
+    "2026 Oct 12",
+    "2026 Nov",
+    "2026 Jun 23"
+  ]
+}

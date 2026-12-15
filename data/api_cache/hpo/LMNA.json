@@ -1,0 +1,2253 @@
+{
+  "gene": "LMNA",
+  "entrez_id": "4000",
+  "omim_diseases": [
+    {
+      "id": "ORPHA:168796",
+      "name": "Heart-hand syndrome, Slovenian type",
+      "mondoId": "MONDO:0012417",
+      "description": null
+    },
+    {
+      "id": "OMIM:115200",
+      "name": "Cardiomyopathy, dilated, 1A",
+      "mondoId": "MONDO:0007269",
+      "description": null
+    },
+    {
+      "id": "OMIM:176670",
+      "name": "Hutchinson-Gilford progeria syndrome",
+      "mondoId": "MONDO:0008310",
+      "description": null
+    },
+    {
+      "id": "OMIM:151660",
+      "name": "Lipodystrophy, familial partial, type 2",
+      "mondoId": "MONDO:0007906",
+      "description": null
+    },
+    {
+      "id": "OMIM:619793",
+      "name": "Restrictive dermopathy 2",
+      "mondoId": "MONDO:0030781",
+      "description": null
+    },
+    {
+      "id": "ORPHA:90153",
+      "name": "Mandibuloacral dysplasia with type A lipodystrophy",
+      "mondoId": "MONDO:0009557",
+      "description": null
+    },
+    {
+      "id": "ORPHA:98856",
+      "name": "Charcot-Marie-Tooth disease type 2B1",
+      "mondoId": "MONDO:0011569",
+      "description": null
+    },
+    {
+      "id": "ORPHA:98855",
+      "name": "Autosomal recessive Emery-Dreifuss muscular dystrophy",
+      "mondoId": "MONDO:0014676",
+      "description": null
+    },
+    {
+      "id": "ORPHA:98853",
+      "name": "Autosomal dominant Emery-Dreifuss muscular dystrophy",
+      "mondoId": "MONDO:0020336",
+      "description": null
+    },
+    {
+      "id": "OMIM:616516",
+      "name": "Emery-Dreifuss muscular dystrophy 3, autosomal recessive",
+      "mondoId": "MONDO:0014676",
+      "description": null
+    },
+    {
+      "id": "ORPHA:2348",
+      "name": "Familial partial lipodystrophy, Dunnigan type",
+      "mondoId": "MONDO:0007906",
+      "description": null
+    },
+    {
+      "id": "ORPHA:2229",
+      "name": "Dilated cardiomyopathy-hypergonadotropic hypogonadism syndrome",
+      "mondoId": "MONDO:0008915",
+      "description": null
+    },
+    {
+      "id": "ORPHA:363618",
+      "name": "LMNA-related cardiocutaneous progeria syndrome",
+      "mondoId": "MONDO:0018203",
+      "description": null
+    },
+    {
+      "id": "OMIM:613205",
+      "name": "LMNA-related congenital muscular dystrophy",
+      "mondoId": "MONDO:0013178",
+      "description": null
+    },
+    {
+      "id": "OMIM:212112",
+      "name": "Malouf syndrome",
+      "mondoId": "MONDO:0008915",
+      "description": null
+    },
+    {
+      "id": "OMIM:610140",
+      "name": "Heart-hand syndrome, Slovenian type",
+      "mondoId": "MONDO:0012417",
+      "description": null
+    },
+    {
+      "id": "ORPHA:157973",
+      "name": "Congenital muscular dystrophy due to LMNA mutation",
+      "mondoId": "MONDO:0013178",
+      "description": null
+    },
+    {
+      "id": "ORPHA:1662",
+      "name": "Restrictive dermopathy",
+      "mondoId": "MONDO:0031213",
+      "description": null
+    },
+    {
+      "id": "OMIM:181350",
+      "name": "Emery-Dreifuss muscular dystrophy 2, autosomal dominant",
+      "mondoId": "MONDO:0021569",
+      "description": null
+    },
+    {
+      "id": "OMIM:248370",
+      "name": "Mandibuloacral dysplasia",
+      "mondoId": "MONDO:0009557",
+      "description": null
+    },
+    {
+      "id": "ORPHA:79474",
+      "name": "Atypical Werner syndrome",
+      "mondoId": "MONDO:0019321",
+      "description": null
+    },
+    {
+      "id": "ORPHA:280365",
+      "name": "Autosomal semi-dominant severe lipodystrophic laminopathy",
+      "mondoId": "MONDO:0017230",
+      "description": null
+    },
+    {
+      "id": "ORPHA:740",
+      "name": "Hutchinson-Gilford progeria syndrome",
+      "mondoId": "MONDO:0008310",
+      "description": null
+    },
+    {
+      "id": "ORPHA:79084",
+      "name": "Familial partial lipodystrophy, K\u00f6bberling type",
+      "mondoId": "MONDO:0012072",
+      "description": null
+    },
+    {
+      "id": "ORPHA:300751",
+      "name": "Familial dilated cardiomyopathy with conduction defect due to LMNA mutation",
+      "mondoId": "MONDO:0007269",
+      "description": null
+    },
+    {
+      "id": "OMIM:605588",
+      "name": "Charcot-Marie-Tooth disease, axonal, type 2B1",
+      "mondoId": "MONDO:0011569",
+      "description": null
+    },
+    {
+      "id": "ORPHA:154",
+      "name": "Familial isolated dilated cardiomyopathy",
+      "mondoId": "MONDO:0700335",
+      "description": null
+    }
+  ],
+  "phenotypes": [
+    {
+      "id": "HP:0000006",
+      "name": "Autosomal dominant inheritance"
+    },
+    {
+      "id": "HP:0000007",
+      "name": "Autosomal recessive inheritance"
+    },
+    {
+      "id": "HP:0000035",
+      "name": "Abnormal testis morphology"
+    },
+    {
+      "id": "HP:0000047",
+      "name": "Hypospadias"
+    },
+    {
+      "id": "HP:0000050",
+      "name": "Hypoplastic male external genitalia"
+    },
+    {
+      "id": "HP:0000073",
+      "name": "Ureteral duplication"
+    },
+    {
+      "id": "HP:0000134",
+      "name": "Female hypogonadism"
+    },
+    {
+      "id": "HP:0000135",
+      "name": "Hypogonadism"
+    },
+    {
+      "id": "HP:0000144",
+      "name": "Decreased fertility"
+    },
+    {
+      "id": "HP:0000147",
+      "name": "Polycystic ovaries"
+    },
+    {
+      "id": "HP:0000160",
+      "name": "Narrow mouth"
+    },
+    {
+      "id": "HP:0000164",
+      "name": "Abnormality of the dentition"
+    },
+    {
+      "id": "HP:0000176",
+      "name": "Submucous cleft hard palate"
+    },
+    {
+      "id": "HP:0000200",
+      "name": "Short lingual frenulum"
+    },
+    {
+      "id": "HP:0000218",
+      "name": "High palate"
+    },
+    {
+      "id": "HP:0000233",
+      "name": "Thin vermilion border"
+    },
+    {
+      "id": "HP:0000239",
+      "name": "Large fontanelles"
+    },
+    {
+      "id": "HP:0000270",
+      "name": "Delayed cranial suture closure"
+    },
+    {
+      "id": "HP:0000272",
+      "name": "Malar flattening"
+    },
+    {
+      "id": "HP:0000275",
+      "name": "Narrow face"
+    },
+    {
+      "id": "HP:0000278",
+      "name": "Retrognathia"
+    },
+    {
+      "id": "HP:0000287",
+      "name": "Increased facial adipose tissue"
+    },
+    {
+      "id": "HP:0000293",
+      "name": "Full cheeks"
+    },
+    {
+      "id": "HP:0000308",
+      "name": "Microretrognathia"
+    },
+    {
+      "id": "HP:0000311",
+      "name": "Round face"
+    },
+    {
+      "id": "HP:0000316",
+      "name": "Hypertelorism"
+    },
+    {
+      "id": "HP:0000320",
+      "name": "Bird-like facies"
+    },
+    {
+      "id": "HP:0000331",
+      "name": "Short chin"
+    },
+    {
+      "id": "HP:0000347",
+      "name": "Micrognathia"
+    },
+    {
+      "id": "HP:0000365",
+      "name": "Hearing impairment"
+    },
+    {
+      "id": "HP:0000369",
+      "name": "Low-set ears"
+    },
+    {
+      "id": "HP:0000405",
+      "name": "Conductive hearing impairment"
+    },
+    {
+      "id": "HP:0000407",
+      "name": "Sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0000418",
+      "name": "Narrow nasal ridge"
+    },
+    {
+      "id": "HP:0000431",
+      "name": "Wide nasal bridge"
+    },
+    {
+      "id": "HP:0000436",
+      "name": "Abnormal nasal tip morphology"
+    },
+    {
+      "id": "HP:0000444",
+      "name": "Convex nasal ridge"
+    },
+    {
+      "id": "HP:0000453",
+      "name": "Choanal atresia"
+    },
+    {
+      "id": "HP:0000460",
+      "name": "Narrow nose"
+    },
+    {
+      "id": "HP:0000465",
+      "name": "Webbed neck"
+    },
+    {
+      "id": "HP:0000467",
+      "name": "Neck muscle weakness"
+    },
+    {
+      "id": "HP:0000468",
+      "name": "Increased adipose tissue around the neck"
+    },
+    {
+      "id": "HP:0000494",
+      "name": "Downslanted palpebral fissures"
+    },
+    {
+      "id": "HP:0000506",
+      "name": "Telecanthus"
+    },
+    {
+      "id": "HP:0000508",
+      "name": "Ptosis"
+    },
+    {
+      "id": "HP:0000518",
+      "name": "Cataract"
+    },
+    {
+      "id": "HP:0000519",
+      "name": "Developmental cataract"
+    },
+    {
+      "id": "HP:0000520",
+      "name": "Proptosis"
+    },
+    {
+      "id": "HP:0000534",
+      "name": "Abnormal eyebrow morphology"
+    },
+    {
+      "id": "HP:0000546",
+      "name": "Retinal degeneration"
+    },
+    {
+      "id": "HP:0000561",
+      "name": "Absent eyelashes"
+    },
+    {
+      "id": "HP:0000586",
+      "name": "Shallow orbits"
+    },
+    {
+      "id": "HP:0000621",
+      "name": "Entropion"
+    },
+    {
+      "id": "HP:0000668",
+      "name": "Hypodontia"
+    },
+    {
+      "id": "HP:0000678",
+      "name": "Dental crowding"
+    },
+    {
+      "id": "HP:0000684",
+      "name": "Delayed eruption of teeth"
+    },
+    {
+      "id": "HP:0000685",
+      "name": "Hypoplasia of teeth"
+    },
+    {
+      "id": "HP:0000695",
+      "name": "Natal tooth"
+    },
+    {
+      "id": "HP:0000765",
+      "name": "Abnormal thorax morphology"
+    },
+    {
+      "id": "HP:0000767",
+      "name": "Pectus excavatum"
+    },
+    {
+      "id": "HP:0000774",
+      "name": "Narrow chest"
+    },
+    {
+      "id": "HP:0000815",
+      "name": "Hypergonadotropic hypogonadism"
+    },
+    {
+      "id": "HP:0000819",
+      "name": "Diabetes mellitus"
+    },
+    {
+      "id": "HP:0000822",
+      "name": "Hypertension"
+    },
+    {
+      "id": "HP:0000823",
+      "name": "Delayed puberty"
+    },
+    {
+      "id": "HP:0000826",
+      "name": "Precocious puberty"
+    },
+    {
+      "id": "HP:0000831",
+      "name": "Insulin-resistant diabetes mellitus"
+    },
+    {
+      "id": "HP:0000842",
+      "name": "Hyperinsulinemia"
+    },
+    {
+      "id": "HP:0000855",
+      "name": "Insulin resistance"
+    },
+    {
+      "id": "HP:0000869",
+      "name": "Secondary amenorrhea"
+    },
+    {
+      "id": "HP:0000883",
+      "name": "Thin ribs"
+    },
+    {
+      "id": "HP:0000894",
+      "name": "Short clavicles"
+    },
+    {
+      "id": "HP:0000905",
+      "name": "Progressive clavicular acroosteolysis"
+    },
+    {
+      "id": "HP:0000912",
+      "name": "Sprengel anomaly"
+    },
+    {
+      "id": "HP:0000934",
+      "name": "Chondrocalcinosis"
+    },
+    {
+      "id": "HP:0000938",
+      "name": "Osteopenia"
+    },
+    {
+      "id": "HP:0000939",
+      "name": "Osteoporosis"
+    },
+    {
+      "id": "HP:0000953",
+      "name": "Hyperpigmentation of the skin"
+    },
+    {
+      "id": "HP:0000956",
+      "name": "Acanthosis nigricans"
+    },
+    {
+      "id": "HP:0000961",
+      "name": "Cyanosis"
+    },
+    {
+      "id": "HP:0000962",
+      "name": "Hyperkeratosis"
+    },
+    {
+      "id": "HP:0000963",
+      "name": "Thin skin"
+    },
+    {
+      "id": "HP:0000969",
+      "name": "Edema"
+    },
+    {
+      "id": "HP:0000991",
+      "name": "Xanthomatosis"
+    },
+    {
+      "id": "HP:0001007",
+      "name": "Hirsutism"
+    },
+    {
+      "id": "HP:0001015",
+      "name": "Prominent superficial veins"
+    },
+    {
+      "id": "HP:0001029",
+      "name": "Poikiloderma"
+    },
+    {
+      "id": "HP:0001034",
+      "name": "Hypermelanotic macule"
+    },
+    {
+      "id": "HP:0001058",
+      "name": "Poor wound healing"
+    },
+    {
+      "id": "HP:0001070",
+      "name": "Mottled pigmentation"
+    },
+    {
+      "id": "HP:0001072",
+      "name": "Thickened skin"
+    },
+    {
+      "id": "HP:0001156",
+      "name": "Brachydactyly"
+    },
+    {
+      "id": "HP:0001159",
+      "name": "Syndactyly"
+    },
+    {
+      "id": "HP:0001196",
+      "name": "Short umbilical cord"
+    },
+    {
+      "id": "HP:0001239",
+      "name": "Wrist flexion contracture"
+    },
+    {
+      "id": "HP:0001249",
+      "name": "Intellectual disability"
+    },
+    {
+      "id": "HP:0001252",
+      "name": "Hypotonia"
+    },
+    {
+      "id": "HP:0001263",
+      "name": "Global developmental delay"
+    },
+    {
+      "id": "HP:0001265",
+      "name": "Hyporeflexia"
+    },
+    {
+      "id": "HP:0001270",
+      "name": "Motor delay"
+    },
+    {
+      "id": "HP:0001279",
+      "name": "Syncope"
+    },
+    {
+      "id": "HP:0001284",
+      "name": "Areflexia"
+    },
+    {
+      "id": "HP:0001288",
+      "name": "Gait disturbance"
+    },
+    {
+      "id": "HP:0001297",
+      "name": "Stroke"
+    },
+    {
+      "id": "HP:0001315",
+      "name": "Diminished deep tendon reflex"
+    },
+    {
+      "id": "HP:0001324",
+      "name": "Muscle weakness"
+    },
+    {
+      "id": "HP:0001371",
+      "name": "Flexion contracture"
+    },
+    {
+      "id": "HP:0001376",
+      "name": "Limitation of joint mobility"
+    },
+    {
+      "id": "HP:0001382",
+      "name": "Joint hypermobility"
+    },
+    {
+      "id": "HP:0001385",
+      "name": "Hip dysplasia"
+    },
+    {
+      "id": "HP:0001387",
+      "name": "Joint stiffness"
+    },
+    {
+      "id": "HP:0001397",
+      "name": "Hepatic steatosis"
+    },
+    {
+      "id": "HP:0001508",
+      "name": "Failure to thrive"
+    },
+    {
+      "id": "HP:0001510",
+      "name": "Growth delay"
+    },
+    {
+      "id": "HP:0001511",
+      "name": "Fetal growth restriction"
+    },
+    {
+      "id": "HP:0001513",
+      "name": "Obesity"
+    },
+    {
+      "id": "HP:0001522",
+      "name": "Death in infancy"
+    },
+    {
+      "id": "HP:0001525",
+      "name": "Severe failure to thrive"
+    },
+    {
+      "id": "HP:0001544",
+      "name": "Prominent umbilicus"
+    },
+    {
+      "id": "HP:0001558",
+      "name": "Decreased fetal movement"
+    },
+    {
+      "id": "HP:0001561",
+      "name": "Polyhydramnios"
+    },
+    {
+      "id": "HP:0001595",
+      "name": "Abnormal hair morphology"
+    },
+    {
+      "id": "HP:0001596",
+      "name": "Alopecia"
+    },
+    {
+      "id": "HP:0001597",
+      "name": "Abnormal nail morphology"
+    },
+    {
+      "id": "HP:0001601",
+      "name": "Laryngomalacia"
+    },
+    {
+      "id": "HP:0001605",
+      "name": "Vocal cord paralysis"
+    },
+    {
+      "id": "HP:0001608",
+      "name": "Abnormality of the voice"
+    },
+    {
+      "id": "HP:0001620",
+      "name": "Abnormally high-pitched voice"
+    },
+    {
+      "id": "HP:0001622",
+      "name": "Premature birth"
+    },
+    {
+      "id": "HP:0001631",
+      "name": "Atrial septal defect"
+    },
+    {
+      "id": "HP:0001633",
+      "name": "Abnormal mitral valve morphology"
+    },
+    {
+      "id": "HP:0001634",
+      "name": "Mitral valve prolapse"
+    },
+    {
+      "id": "HP:0001635",
+      "name": "Congestive heart failure"
+    },
+    {
+      "id": "HP:0001637",
+      "name": "Abnormal myocardium morphology"
+    },
+    {
+      "id": "HP:0001638",
+      "name": "Cardiomyopathy"
+    },
+    {
+      "id": "HP:0001639",
+      "name": "Hypertrophic cardiomyopathy"
+    },
+    {
+      "id": "HP:0001643",
+      "name": "Patent ductus arteriosus"
+    },
+    {
+      "id": "HP:0001644",
+      "name": "Dilated cardiomyopathy"
+    },
+    {
+      "id": "HP:0001645",
+      "name": "Sudden cardiac death"
+    },
+    {
+      "id": "HP:0001646",
+      "name": "Abnormal aortic valve morphology"
+    },
+    {
+      "id": "HP:0001650",
+      "name": "Aortic valve stenosis"
+    },
+    {
+      "id": "HP:0001651",
+      "name": "Dextrocardia"
+    },
+    {
+      "id": "HP:0001653",
+      "name": "Mitral regurgitation"
+    },
+    {
+      "id": "HP:0001657",
+      "name": "Prolonged QT interval"
+    },
+    {
+      "id": "HP:0001658",
+      "name": "Myocardial infarction"
+    },
+    {
+      "id": "HP:0001659",
+      "name": "Aortic regurgitation"
+    },
+    {
+      "id": "HP:0001669",
+      "name": "Transposition of the great arteries"
+    },
+    {
+      "id": "HP:0001677",
+      "name": "Coronary artery atherosclerosis"
+    },
+    {
+      "id": "HP:0001678",
+      "name": "Atrioventricular block"
+    },
+    {
+      "id": "HP:0001681",
+      "name": "Angina pectoris"
+    },
+    {
+      "id": "HP:0001688",
+      "name": "Sinus bradycardia"
+    },
+    {
+      "id": "HP:0001698",
+      "name": "Pericardial effusion"
+    },
+    {
+      "id": "HP:0001709",
+      "name": "Third degree atrioventricular block"
+    },
+    {
+      "id": "HP:0001714",
+      "name": "Ventricular hypertrophy"
+    },
+    {
+      "id": "HP:0001718",
+      "name": "Mitral stenosis"
+    },
+    {
+      "id": "HP:0001727",
+      "name": "Thromboembolic stroke"
+    },
+    {
+      "id": "HP:0001733",
+      "name": "Pancreatitis"
+    },
+    {
+      "id": "HP:0001735",
+      "name": "Acute pancreatitis"
+    },
+    {
+      "id": "HP:0001744",
+      "name": "Splenomegaly"
+    },
+    {
+      "id": "HP:0001757",
+      "name": "High-frequency sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0001760",
+      "name": "Abnormal foot morphology"
+    },
+    {
+      "id": "HP:0001761",
+      "name": "Pes cavus"
+    },
+    {
+      "id": "HP:0001762",
+      "name": "Talipes equinovarus"
+    },
+    {
+      "id": "HP:0001763",
+      "name": "Pes planus"
+    },
+    {
+      "id": "HP:0001765",
+      "name": "Hammertoe"
+    },
+    {
+      "id": "HP:0001771",
+      "name": "Achilles tendon contracture"
+    },
+    {
+      "id": "HP:0001799",
+      "name": "Short nail"
+    },
+    {
+      "id": "HP:0001805",
+      "name": "Onychogryphosis"
+    },
+    {
+      "id": "HP:0001808",
+      "name": "Fragile nails"
+    },
+    {
+      "id": "HP:0001810",
+      "name": "Dystrophic toenail"
+    },
+    {
+      "id": "HP:0001824",
+      "name": "Weight loss"
+    },
+    {
+      "id": "HP:0001838",
+      "name": "Rocker bottom foot"
+    },
+    {
+      "id": "HP:0001870",
+      "name": "Acroosteolysis of distal phalanges (feet)"
+    },
+    {
+      "id": "HP:0001883",
+      "name": "Talipes"
+    },
+    {
+      "id": "HP:0001952",
+      "name": "Glucose intolerance"
+    },
+    {
+      "id": "HP:0002020",
+      "name": "Gastroesophageal reflux"
+    },
+    {
+      "id": "HP:0002035",
+      "name": "Rectal prolapse"
+    },
+    {
+      "id": "HP:0002089",
+      "name": "Pulmonary hypoplasia"
+    },
+    {
+      "id": "HP:0002092",
+      "name": "Pulmonary arterial hypertension"
+    },
+    {
+      "id": "HP:0002093",
+      "name": "Respiratory insufficiency"
+    },
+    {
+      "id": "HP:0002097",
+      "name": "Emphysema"
+    },
+    {
+      "id": "HP:0002098",
+      "name": "Respiratory distress"
+    },
+    {
+      "id": "HP:0002149",
+      "name": "Hyperuricemia"
+    },
+    {
+      "id": "HP:0002155",
+      "name": "Hypertriglyceridemia"
+    },
+    {
+      "id": "HP:0002170",
+      "name": "Intracranial hemorrhage"
+    },
+    {
+      "id": "HP:0002209",
+      "name": "Sparse scalp hair"
+    },
+    {
+      "id": "HP:0002211",
+      "name": "White forelock"
+    },
+    {
+      "id": "HP:0002216",
+      "name": "Premature graying of hair"
+    },
+    {
+      "id": "HP:0002223",
+      "name": "Absent eyebrow"
+    },
+    {
+      "id": "HP:0002230",
+      "name": "Generalized hirsutism"
+    },
+    {
+      "id": "HP:0002231",
+      "name": "Sparse body hair"
+    },
+    {
+      "id": "HP:0002232",
+      "name": "Patchy alopecia"
+    },
+    {
+      "id": "HP:0002240",
+      "name": "Hepatomegaly"
+    },
+    {
+      "id": "HP:0002289",
+      "name": "Alopecia universalis"
+    },
+    {
+      "id": "HP:0002326",
+      "name": "Transient ischemic attack"
+    },
+    {
+      "id": "HP:0002359",
+      "name": "Frequent falls"
+    },
+    {
+      "id": "HP:0002362",
+      "name": "Shuffling gait"
+    },
+    {
+      "id": "HP:0002421",
+      "name": "Poor head control"
+    },
+    {
+      "id": "HP:0002460",
+      "name": "Distal muscle weakness"
+    },
+    {
+      "id": "HP:0002486",
+      "name": "Myotonia"
+    },
+    {
+      "id": "HP:0002505",
+      "name": "Loss of ambulation"
+    },
+    {
+      "id": "HP:0002515",
+      "name": "Waddling gait"
+    },
+    {
+      "id": "HP:0002540",
+      "name": "Inability to walk"
+    },
+    {
+      "id": "HP:0002597",
+      "name": "Abnormality of the vasculature"
+    },
+    {
+      "id": "HP:0002600",
+      "name": "Hyporeflexia of lower limbs"
+    },
+    {
+      "id": "HP:0002616",
+      "name": "Aortic root aneurysm"
+    },
+    {
+      "id": "HP:0002621",
+      "name": "Atherosclerosis"
+    },
+    {
+      "id": "HP:0002645",
+      "name": "Wormian bones"
+    },
+    {
+      "id": "HP:0002650",
+      "name": "Scoliosis"
+    },
+    {
+      "id": "HP:0002669",
+      "name": "Osteosarcoma"
+    },
+    {
+      "id": "HP:0002671",
+      "name": "Basal cell carcinoma"
+    },
+    {
+      "id": "HP:0002673",
+      "name": "Coxa valga"
+    },
+    {
+      "id": "HP:0002692",
+      "name": "Hypoplastic facial bones"
+    },
+    {
+      "id": "HP:0002747",
+      "name": "Respiratory insufficiency due to muscle weakness"
+    },
+    {
+      "id": "HP:0002751",
+      "name": "Kyphoscoliosis"
+    },
+    {
+      "id": "HP:0002758",
+      "name": "Osteoarthritis"
+    },
+    {
+      "id": "HP:0002781",
+      "name": "Upper airway obstruction"
+    },
+    {
+      "id": "HP:0002797",
+      "name": "Osteolysis"
+    },
+    {
+      "id": "HP:0002804",
+      "name": "Arthrogryposis multiplex congenita"
+    },
+    {
+      "id": "HP:0002808",
+      "name": "Kyphosis"
+    },
+    {
+      "id": "HP:0002827",
+      "name": "Hip dislocation"
+    },
+    {
+      "id": "HP:0002828",
+      "name": "Multiple joint contractures"
+    },
+    {
+      "id": "HP:0002829",
+      "name": "Arthralgia"
+    },
+    {
+      "id": "HP:0002858",
+      "name": "Meningioma"
+    },
+    {
+      "id": "HP:0002875",
+      "name": "Exertional dyspnea"
+    },
+    {
+      "id": "HP:0002936",
+      "name": "Distal sensory impairment"
+    },
+    {
+      "id": "HP:0002942",
+      "name": "Thoracic kyphosis"
+    },
+    {
+      "id": "HP:0002987",
+      "name": "Elbow flexion contracture"
+    },
+    {
+      "id": "HP:0003011",
+      "name": "Abnormality of the musculature"
+    },
+    {
+      "id": "HP:0003074",
+      "name": "Hyperglycemia"
+    },
+    {
+      "id": "HP:0003076",
+      "name": "Glycosuria"
+    },
+    {
+      "id": "HP:0003077",
+      "name": "Hyperlipidemia"
+    },
+    {
+      "id": "HP:0003089",
+      "name": "Hamstring contractures"
+    },
+    {
+      "id": "HP:0003124",
+      "name": "Hypercholesterolemia"
+    },
+    {
+      "id": "HP:0003141",
+      "name": "Elevated circulating LDL-C concentration"
+    },
+    {
+      "id": "HP:0003198",
+      "name": "Myopathy"
+    },
+    {
+      "id": "HP:0003202",
+      "name": "Skeletal muscle atrophy"
+    },
+    {
+      "id": "HP:0003233",
+      "name": "Decreased circulating HDL-C concentration"
+    },
+    {
+      "id": "HP:0003236",
+      "name": "Elevated circulating creatine kinase activity"
+    },
+    {
+      "id": "HP:0003273",
+      "name": "Hip contracture"
+    },
+    {
+      "id": "HP:0003292",
+      "name": "Decreased serum leptin"
+    },
+    {
+      "id": "HP:0003306",
+      "name": "Spinal rigidity"
+    },
+    {
+      "id": "HP:0003307",
+      "name": "Hyperlordosis"
+    },
+    {
+      "id": "HP:0003325",
+      "name": "Limb-girdle muscle weakness"
+    },
+    {
+      "id": "HP:0003326",
+      "name": "Myalgia"
+    },
+    {
+      "id": "HP:0003327",
+      "name": "Axial muscle weakness"
+    },
+    {
+      "id": "HP:0003376",
+      "name": "Steppage gait"
+    },
+    {
+      "id": "HP:0003378",
+      "name": "Axonal degeneration/regeneration"
+    },
+    {
+      "id": "HP:0003380",
+      "name": "Decreased number of peripheral myelinated nerve fibers"
+    },
+    {
+      "id": "HP:0003383",
+      "name": "Onion bulb formation"
+    },
+    {
+      "id": "HP:0003384",
+      "name": "Peripheral axonal atrophy"
+    },
+    {
+      "id": "HP:0003387",
+      "name": "Decreased number of large peripheral myelinated nerve fibers"
+    },
+    {
+      "id": "HP:0003390",
+      "name": "Sensory axonal neuropathy"
+    },
+    {
+      "id": "HP:0003391",
+      "name": "Gowers sign"
+    },
+    {
+      "id": "HP:0003418",
+      "name": "Back pain"
+    },
+    {
+      "id": "HP:0003431",
+      "name": "Decreased motor nerve conduction velocity"
+    },
+    {
+      "id": "HP:0003447",
+      "name": "Axonal loss"
+    },
+    {
+      "id": "HP:0003457",
+      "name": "EMG abnormality"
+    },
+    {
+      "id": "HP:0003458",
+      "name": "EMG: myopathic abnormalities"
+    },
+    {
+      "id": "HP:0003482",
+      "name": "EMG: axonal abnormality"
+    },
+    {
+      "id": "HP:0003484",
+      "name": "Upper limb muscle weakness"
+    },
+    {
+      "id": "HP:0003551",
+      "name": "Difficulty climbing stairs"
+    },
+    {
+      "id": "HP:0003560",
+      "name": "Muscular dystrophy"
+    },
+    {
+      "id": "HP:0003577",
+      "name": "Congenital onset"
+    },
+    {
+      "id": "HP:0003581",
+      "name": "Adult onset"
+    },
+    {
+      "id": "HP:0003584",
+      "name": "Late onset"
+    },
+    {
+      "id": "HP:0003593",
+      "name": "Infantile onset"
+    },
+    {
+      "id": "HP:0003596",
+      "name": "Middle age onset"
+    },
+    {
+      "id": "HP:0003621",
+      "name": "Juvenile onset"
+    },
+    {
+      "id": "HP:0003623",
+      "name": "Neonatal onset"
+    },
+    {
+      "id": "HP:0003635",
+      "name": "Loss of subcutaneous adipose tissue in limbs"
+    },
+    {
+      "id": "HP:0003676",
+      "name": "Progressive"
+    },
+    {
+      "id": "HP:0003677",
+      "name": "Slowly progressive"
+    },
+    {
+      "id": "HP:0003690",
+      "name": "Limb muscle weakness"
+    },
+    {
+      "id": "HP:0003691",
+      "name": "Scapular winging"
+    },
+    {
+      "id": "HP:0003693",
+      "name": "Distal amyotrophy"
+    },
+    {
+      "id": "HP:0003697",
+      "name": "Scapuloperoneal amyotrophy"
+    },
+    {
+      "id": "HP:0003700",
+      "name": "Generalized amyotrophy"
+    },
+    {
+      "id": "HP:0003701",
+      "name": "Proximal muscle weakness"
+    },
+    {
+      "id": "HP:0003707",
+      "name": "Calf muscle pseudohypertrophy"
+    },
+    {
+      "id": "HP:0003712",
+      "name": "Skeletal muscle hypertrophy"
+    },
+    {
+      "id": "HP:0003717",
+      "name": "Minimal subcutaneous fat"
+    },
+    {
+      "id": "HP:0003724",
+      "name": "Shoulder girdle muscle atrophy"
+    },
+    {
+      "id": "HP:0003738",
+      "name": "Exercise-induced myalgia"
+    },
+    {
+      "id": "HP:0003758",
+      "name": "Reduced subcutaneous adipose tissue"
+    },
+    {
+      "id": "HP:0003761",
+      "name": "Calcinosis"
+    },
+    {
+      "id": "HP:0003777",
+      "name": "Pili torti"
+    },
+    {
+      "id": "HP:0003805",
+      "name": "Rimmed vacuoles"
+    },
+    {
+      "id": "HP:0004054",
+      "name": "Sclerosis of hand bone"
+    },
+    {
+      "id": "HP:0004279",
+      "name": "Short palm"
+    },
+    {
+      "id": "HP:0004308",
+      "name": "Ventricular arrhythmia"
+    },
+    {
+      "id": "HP:0004322",
+      "name": "Short stature"
+    },
+    {
+      "id": "HP:0004325",
+      "name": "Decreased body weight"
+    },
+    {
+      "id": "HP:0004326",
+      "name": "Cachexia"
+    },
+    {
+      "id": "HP:0004331",
+      "name": "Decreased skull ossification"
+    },
+    {
+      "id": "HP:0004334",
+      "name": "Dermal atrophy"
+    },
+    {
+      "id": "HP:0004349",
+      "name": "Reduced bone mineral density"
+    },
+    {
+      "id": "HP:0004361",
+      "name": "Abnormal circulating leptin concentration"
+    },
+    {
+      "id": "HP:0004380",
+      "name": "Aortic valve calcification"
+    },
+    {
+      "id": "HP:0004382",
+      "name": "Mitral valve calcification"
+    },
+    {
+      "id": "HP:0004388",
+      "name": "Microcolon"
+    },
+    {
+      "id": "HP:0004414",
+      "name": "Abnormality of the pulmonary artery"
+    },
+    {
+      "id": "HP:0004416",
+      "name": "Precocious atherosclerosis"
+    },
+    {
+      "id": "HP:0004482",
+      "name": "Relative macrocephaly"
+    },
+    {
+      "id": "HP:0004492",
+      "name": "Widely patent fontanelles and sutures"
+    },
+    {
+      "id": "HP:0004631",
+      "name": "Decreased cervical spine flexion due to contractures of posterior cervical muscles"
+    },
+    {
+      "id": "HP:0004749",
+      "name": "Atrial flutter"
+    },
+    {
+      "id": "HP:0004755",
+      "name": "Supraventricular tachycardia"
+    },
+    {
+      "id": "HP:0004756",
+      "name": "Ventricular tachycardia"
+    },
+    {
+      "id": "HP:0004757",
+      "name": "Paroxysmal atrial fibrillation"
+    },
+    {
+      "id": "HP:0004943",
+      "name": "Accelerated atherosclerosis"
+    },
+    {
+      "id": "HP:0004950",
+      "name": "Peripheral arterial stenosis"
+    },
+    {
+      "id": "HP:0004970",
+      "name": "Ascending tubular aorta aneurysm"
+    },
+    {
+      "id": "HP:0005109",
+      "name": "Abnormal Achilles tendon morphology"
+    },
+    {
+      "id": "HP:0005110",
+      "name": "Atrial fibrillation"
+    },
+    {
+      "id": "HP:0005115",
+      "name": "Supraventricular arrhythmia"
+    },
+    {
+      "id": "HP:0005150",
+      "name": "Abnormal atrioventricular conduction"
+    },
+    {
+      "id": "HP:0005155",
+      "name": "Ventricular escape rhythm"
+    },
+    {
+      "id": "HP:0005162",
+      "name": "Abnormal left ventricular function"
+    },
+    {
+      "id": "HP:0005177",
+      "name": "Premature arteriosclerosis"
+    },
+    {
+      "id": "HP:0005181",
+      "name": "Premature coronary artery atherosclerosis"
+    },
+    {
+      "id": "HP:0005253",
+      "name": "Increased anterioposterior diameter of thorax"
+    },
+    {
+      "id": "HP:0005267",
+      "name": "Premature delivery because of cervical insufficiency or membrane fragility"
+    },
+    {
+      "id": "HP:0005328",
+      "name": "Progeroid facial appearance"
+    },
+    {
+      "id": "HP:0005339",
+      "name": "Abnormality of complement system"
+    },
+    {
+      "id": "HP:0005461",
+      "name": "Craniofacial disproportion"
+    },
+    {
+      "id": "HP:0005595",
+      "name": "Generalized hyperkeratosis"
+    },
+    {
+      "id": "HP:0005659",
+      "name": "Thoracic kyphoscoliosis"
+    },
+    {
+      "id": "HP:0005978",
+      "name": "Type II diabetes mellitus"
+    },
+    {
+      "id": "HP:0005997",
+      "name": "Neck joint contracture"
+    },
+    {
+      "id": "HP:0006248",
+      "name": "Limited wrist movement"
+    },
+    {
+      "id": "HP:0006266",
+      "name": "Small placenta"
+    },
+    {
+      "id": "HP:0006267",
+      "name": "Large placenta"
+    },
+    {
+      "id": "HP:0006288",
+      "name": "Advanced eruption of teeth"
+    },
+    {
+      "id": "HP:0006335",
+      "name": "Persistence of primary teeth"
+    },
+    {
+      "id": "HP:0006391",
+      "name": "Overtubulated long bones"
+    },
+    {
+      "id": "HP:0006467",
+      "name": "Limited shoulder movement"
+    },
+    {
+      "id": "HP:0006480",
+      "name": "Spontaneous tooth loss"
+    },
+    {
+      "id": "HP:0006645",
+      "name": "Thin clavicle"
+    },
+    {
+      "id": "HP:0006671",
+      "name": "Paroxysmal atrial tachycardia"
+    },
+    {
+      "id": "HP:0006710",
+      "name": "Aplasia/Hypoplasia of the clavicles"
+    },
+    {
+      "id": "HP:0006739",
+      "name": "Squamous cell carcinoma of the skin"
+    },
+    {
+      "id": "HP:0006766",
+      "name": "Papillary renal cell carcinoma"
+    },
+    {
+      "id": "HP:0006785",
+      "name": "Limb-girdle muscular dystrophy"
+    },
+    {
+      "id": "HP:0006824",
+      "name": "Cranial nerve paralysis"
+    },
+    {
+      "id": "HP:0007002",
+      "name": "Motor axonal neuropathy"
+    },
+    {
+      "id": "HP:0007078",
+      "name": "Decreased amplitude of sensory action potentials"
+    },
+    {
+      "id": "HP:0007126",
+      "name": "Proximal amyotrophy"
+    },
+    {
+      "id": "HP:0007149",
+      "name": "Distal upper limb amyotrophy"
+    },
+    {
+      "id": "HP:0007210",
+      "name": "Lower limb amyotrophy"
+    },
+    {
+      "id": "HP:0007233",
+      "name": "Clusters of axonal regeneration"
+    },
+    {
+      "id": "HP:0007249",
+      "name": "Decreased number of small peripheral myelinated nerve fibers"
+    },
+    {
+      "id": "HP:0007394",
+      "name": "Prominent superficial blood vessels"
+    },
+    {
+      "id": "HP:0007418",
+      "name": "Alopecia totalis"
+    },
+    {
+      "id": "HP:0007485",
+      "name": "Absence of subcutaneous fat"
+    },
+    {
+      "id": "HP:0007495",
+      "name": "Prematurely aged appearance"
+    },
+    {
+      "id": "HP:0007509",
+      "name": "Patchy hypo- and hyperpigmentation"
+    },
+    {
+      "id": "HP:0007592",
+      "name": "Aplasia/Hypoplasia of the eccrine sweat glands"
+    },
+    {
+      "id": "HP:0007618",
+      "name": "Subcutaneous calcification"
+    },
+    {
+      "id": "HP:0007703",
+      "name": "Abnormal retinal pigmentation"
+    },
+    {
+      "id": "HP:0007957",
+      "name": "Corneal opacity"
+    },
+    {
+      "id": "HP:0008064",
+      "name": "Ichthyosis"
+    },
+    {
+      "id": "HP:0008065",
+      "name": "Aplasia/Hypoplasia of the skin"
+    },
+    {
+      "id": "HP:0008069",
+      "name": "Neoplasm of the skin"
+    },
+    {
+      "id": "HP:0008070",
+      "name": "Sparse hair"
+    },
+    {
+      "id": "HP:0008180",
+      "name": "Mildly elevated creatine kinase"
+    },
+    {
+      "id": "HP:0008209",
+      "name": "Premature ovarian insufficiency"
+    },
+    {
+      "id": "HP:0008244",
+      "name": "Congenital adrenal hypoplasia"
+    },
+    {
+      "id": "HP:0008283",
+      "name": "Fasting hyperinsulinemia"
+    },
+    {
+      "id": "HP:0008391",
+      "name": "Dystrophic fingernails"
+    },
+    {
+      "id": "HP:0008419",
+      "name": "Intervertebral disk degeneration"
+    },
+    {
+      "id": "HP:0008551",
+      "name": "Microtia"
+    },
+    {
+      "id": "HP:0008573",
+      "name": "Low-frequency sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0008647",
+      "name": "Pubertal developmental failure in females"
+    },
+    {
+      "id": "HP:0008739",
+      "name": "Labial pseudohypertrophy"
+    },
+    {
+      "id": "HP:0008800",
+      "name": "Limited hip movement"
+    },
+    {
+      "id": "HP:0008887",
+      "name": "Adipose tissue loss"
+    },
+    {
+      "id": "HP:0008897",
+      "name": "Postnatal growth retardation"
+    },
+    {
+      "id": "HP:0008944",
+      "name": "Distal lower limb amyotrophy"
+    },
+    {
+      "id": "HP:0008948",
+      "name": "Proximal upper limb amyotrophy"
+    },
+    {
+      "id": "HP:0008956",
+      "name": "Proximal lower limb amyotrophy"
+    },
+    {
+      "id": "HP:0008959",
+      "name": "Distal upper limb muscle weakness"
+    },
+    {
+      "id": "HP:0008968",
+      "name": "Muscle hypertrophy of the lower extremities"
+    },
+    {
+      "id": "HP:0008981",
+      "name": "Calf muscle hypertrophy"
+    },
+    {
+      "id": "HP:0008985",
+      "name": "Increased intramuscular fat"
+    },
+    {
+      "id": "HP:0008988",
+      "name": "Pelvic girdle muscle atrophy"
+    },
+    {
+      "id": "HP:0008993",
+      "name": "Increased intraabdominal fat"
+    },
+    {
+      "id": "HP:0008994",
+      "name": "Proximal lower limb muscle weakness"
+    },
+    {
+      "id": "HP:0008997",
+      "name": "Proximal upper limb muscle weakness"
+    },
+    {
+      "id": "HP:0009002",
+      "name": "Loss of truncal subcutaneous adipose tissue"
+    },
+    {
+      "id": "HP:0009027",
+      "name": "Foot dorsiflexor weakness"
+    },
+    {
+      "id": "HP:0009046",
+      "name": "Difficulty running"
+    },
+    {
+      "id": "HP:0009049",
+      "name": "Peroneal muscle atrophy"
+    },
+    {
+      "id": "HP:0009053",
+      "name": "Distal lower limb muscle weakness"
+    },
+    {
+      "id": "HP:0009060",
+      "name": "Scapular muscle atrophy"
+    },
+    {
+      "id": "HP:0009064",
+      "name": "Generalized lipodystrophy"
+    },
+    {
+      "id": "HP:0009125",
+      "name": "Lipodystrophy"
+    },
+    {
+      "id": "HP:0009129",
+      "name": "Upper limb amyotrophy"
+    },
+    {
+      "id": "HP:0009130",
+      "name": "Hand muscle atrophy"
+    },
+    {
+      "id": "HP:0009726",
+      "name": "Renal neoplasm"
+    },
+    {
+      "id": "HP:0009771",
+      "name": "Osteolytic defects of the phalanges of the hand"
+    },
+    {
+      "id": "HP:0009839",
+      "name": "Osteolytic defects of the distal phalanges of the hand"
+    },
+    {
+      "id": "HP:0009882",
+      "name": "Short distal phalanx of finger"
+    },
+    {
+      "id": "HP:0009904",
+      "name": "Prominent ear helix"
+    },
+    {
+      "id": "HP:0009924",
+      "name": "Aplasia/Hypoplasia involving the nose"
+    },
+    {
+      "id": "HP:0010219",
+      "name": "Structural foot deformity"
+    },
+    {
+      "id": "HP:0010239",
+      "name": "Aplasia of the middle phalanx of the hand"
+    },
+    {
+      "id": "HP:0010296",
+      "name": "Ankyloglossia"
+    },
+    {
+      "id": "HP:0010505",
+      "name": "Limitation of movement at ankles"
+    },
+    {
+      "id": "HP:0010648",
+      "name": "Dermal translucency"
+    },
+    {
+      "id": "HP:0010721",
+      "name": "Abnormal hair whorl"
+    },
+    {
+      "id": "HP:0010766",
+      "name": "Ectopic calcification"
+    },
+    {
+      "id": "HP:0010885",
+      "name": "Avascular necrosis"
+    },
+    {
+      "id": "HP:0011001",
+      "name": "Increased bone mineral density"
+    },
+    {
+      "id": "HP:0011040",
+      "name": "Abnormal intrahepatic bile duct morphology"
+    },
+    {
+      "id": "HP:0011079",
+      "name": "Impacted tooth"
+    },
+    {
+      "id": "HP:0011227",
+      "name": "Elevated circulating C-reactive protein concentration"
+    },
+    {
+      "id": "HP:0011354",
+      "name": "Generalized abnormality of skin"
+    },
+    {
+      "id": "HP:0011362",
+      "name": "Abnormal hair quantity"
+    },
+    {
+      "id": "HP:0011457",
+      "name": "Loss of eyelashes"
+    },
+    {
+      "id": "HP:0011461",
+      "name": "Fetal onset"
+    },
+    {
+      "id": "HP:0011462",
+      "name": "Young adult onset"
+    },
+    {
+      "id": "HP:0011463",
+      "name": "Childhood onset"
+    },
+    {
+      "id": "HP:0011675",
+      "name": "Arrhythmia"
+    },
+    {
+      "id": "HP:0011702",
+      "name": "Abnormal electrophysiology of sinoatrial node origin"
+    },
+    {
+      "id": "HP:0011705",
+      "name": "First degree atrioventricular block"
+    },
+    {
+      "id": "HP:0011706",
+      "name": "Second degree atrioventricular block"
+    },
+    {
+      "id": "HP:0011711",
+      "name": "Left anterior fascicular block"
+    },
+    {
+      "id": "HP:0011727",
+      "name": "Peroneal muscle weakness"
+    },
+    {
+      "id": "HP:0011800",
+      "name": "Midface retrusion"
+    },
+    {
+      "id": "HP:0011807",
+      "name": "Type 1 muscle fiber atrophy"
+    },
+    {
+      "id": "HP:0011832",
+      "name": "Narrow nasal tip"
+    },
+    {
+      "id": "HP:0011838",
+      "name": "Sclerodactyly"
+    },
+    {
+      "id": "HP:0011916",
+      "name": "Toe extensor amyotrophy"
+    },
+    {
+      "id": "HP:0011968",
+      "name": "Feeding difficulties"
+    },
+    {
+      "id": "HP:0012084",
+      "name": "Abnormality of skeletal muscle fiber size"
+    },
+    {
+      "id": "HP:0012100",
+      "name": "Abnormal circulating creatinine concentration"
+    },
+    {
+      "id": "HP:0012185",
+      "name": "Constrictive median neuropathy"
+    },
+    {
+      "id": "HP:0012378",
+      "name": "Fatigue"
+    },
+    {
+      "id": "HP:0012385",
+      "name": "Camptodactyly"
+    },
+    {
+      "id": "HP:0012397",
+      "name": "Aortic atherosclerotic lesion"
+    },
+    {
+      "id": "HP:0012474",
+      "name": "Carotid artery occlusion"
+    },
+    {
+      "id": "HP:0012478",
+      "name": "Temporomandibular joint ankylosis"
+    },
+    {
+      "id": "HP:0012569",
+      "name": "Delayed menarche"
+    },
+    {
+      "id": "HP:0012592",
+      "name": "Albuminuria"
+    },
+    {
+      "id": "HP:0012645",
+      "name": "Enlarged peripheral nerve"
+    },
+    {
+      "id": "HP:0012664",
+      "name": "Reduced left ventricular ejection fraction"
+    },
+    {
+      "id": "HP:0012722",
+      "name": "Heart block"
+    },
+    {
+      "id": "HP:0012723",
+      "name": "Sinoatrial block"
+    },
+    {
+      "id": "HP:0012745",
+      "name": "Short palpebral fissure"
+    },
+    {
+      "id": "HP:0012764",
+      "name": "Orthopnea"
+    },
+    {
+      "id": "HP:0012804",
+      "name": "Corneal ulceration"
+    },
+    {
+      "id": "HP:0025116",
+      "name": "Fetal distress"
+    },
+    {
+      "id": "HP:0025168",
+      "name": "Left ventricular diastolic dysfunction"
+    },
+    {
+      "id": "HP:0025169",
+      "name": "Left ventricular systolic dysfunction"
+    },
+    {
+      "id": "HP:0025258",
+      "name": "Stiff neck"
+    },
+    {
+      "id": "HP:0025354",
+      "name": "Abnormal cellular phenotype"
+    },
+    {
+      "id": "HP:0025502",
+      "name": "Overweight"
+    },
+    {
+      "id": "HP:0025708",
+      "name": "Early young adult onset"
+    },
+    {
+      "id": "HP:0030002",
+      "name": "Nocturnal lagophthalmos"
+    },
+    {
+      "id": "HP:0030051",
+      "name": "Tip-toe gait"
+    },
+    {
+      "id": "HP:0030053",
+      "name": "Stiff skin"
+    },
+    {
+      "id": "HP:0030084",
+      "name": "Clinodactyly"
+    },
+    {
+      "id": "HP:0030117",
+      "name": "Absent muscle fiber emerin"
+    },
+    {
+      "id": "HP:0030234",
+      "name": "Highly elevated creatine kinase"
+    },
+    {
+      "id": "HP:0030237",
+      "name": "Hand muscle weakness"
+    },
+    {
+      "id": "HP:0030445",
+      "name": "Pulmonary carcinoid tumor"
+    },
+    {
+      "id": "HP:0030685",
+      "name": "Decreased adiponectin level"
+    },
+    {
+      "id": "HP:0030781",
+      "name": "Increased circulating free fatty acid level"
+    },
+    {
+      "id": "HP:0030838",
+      "name": "Hip pain"
+    },
+    {
+      "id": "HP:0030880",
+      "name": "Raynaud phenomenon"
+    },
+    {
+      "id": "HP:0031185",
+      "name": "Elevated circulating NT-proBNP concentration"
+    },
+    {
+      "id": "HP:0031329",
+      "name": "Interstitial cardiac fibrosis"
+    },
+    {
+      "id": "HP:0031409",
+      "name": "Abnormal lymphocyte physiology"
+    },
+    {
+      "id": "HP:0031546",
+      "name": "Cardiac conduction abnormality"
+    },
+    {
+      "id": "HP:0031610",
+      "name": "Recurrent shoulder dislocation"
+    },
+    {
+      "id": "HP:0031936",
+      "name": "Delayed ability to walk"
+    },
+    {
+      "id": "HP:0031956",
+      "name": "Elevated circulating aspartate aminotransferase concentration"
+    },
+    {
+      "id": "HP:0031964",
+      "name": "Elevated circulating alanine aminotransferase concentration"
+    },
+    {
+      "id": "HP:0032989",
+      "name": "Delayed ability to roll over"
+    },
+    {
+      "id": "HP:0033454",
+      "name": "Tube feeding"
+    },
+    {
+      "id": "HP:0033477",
+      "name": "Abnormal circulating lipoprotein lipase concentration"
+    },
+    {
+      "id": "HP:0034391",
+      "name": "Elbow contracture"
+    },
+    {
+      "id": "HP:0034392",
+      "name": "Joint contracture"
+    },
+    {
+      "id": "HP:0034671",
+      "name": "Knee contracture"
+    },
+    {
+      "id": "HP:0034681",
+      "name": "Finger joint contracture"
+    },
+    {
+      "id": "HP:0040019",
+      "name": "Finger clinodactyly"
+    },
+    {
+      "id": "HP:0040078",
+      "name": "Axonal degeneration"
+    },
+    {
+      "id": "HP:0040160",
+      "name": "Generalized osteoporosis"
+    },
+    {
+      "id": "HP:0040189",
+      "name": "Scaling skin"
+    },
+    {
+      "id": "HP:0040217",
+      "name": "Elevated hemoglobin A1c"
+    },
+    {
+      "id": "HP:0040266",
+      "name": "Proximal upper limb muscle hypertrophy"
+    },
+    {
+      "id": "HP:0040270",
+      "name": "Impaired glucose tolerance"
+    },
+    {
+      "id": "HP:0045075",
+      "name": "Sparse eyebrow"
+    },
+    {
+      "id": "HP:0100013",
+      "name": "Neoplasm of the breast"
+    },
+    {
+      "id": "HP:0100031",
+      "name": "Neoplasm of the thyroid gland"
+    },
+    {
+      "id": "HP:0100295",
+      "name": "Muscle fiber atrophy"
+    },
+    {
+      "id": "HP:0100324",
+      "name": "Scleroderma"
+    },
+    {
+      "id": "HP:0100362",
+      "name": "Aplasia of the phalanges of the 3rd toe"
+    },
+    {
+      "id": "HP:0100490",
+      "name": "Camptodactyly of finger"
+    },
+    {
+      "id": "HP:0100526",
+      "name": "Neoplasm of the lung"
+    },
+    {
+      "id": "HP:0100578",
+      "name": "Lipoatrophy"
+    },
+    {
+      "id": "HP:0100585",
+      "name": "Telangiectasia of the skin"
+    },
+    {
+      "id": "HP:0100601",
+      "name": "Eclampsia"
+    },
+    {
+      "id": "HP:0100607",
+      "name": "Dysmenorrhea"
+    },
+    {
+      "id": "HP:0100615",
+      "name": "Ovarian neoplasm"
+    },
+    {
+      "id": "HP:0100649",
+      "name": "Neoplasm of the oral cavity"
+    },
+    {
+      "id": "HP:0100658",
+      "name": "Cellulitis"
+    },
+    {
+      "id": "HP:0100659",
+      "name": "Abnormal cerebral vascular morphology"
+    },
+    {
+      "id": "HP:0100678",
+      "name": "Premature skin wrinkling"
+    },
+    {
+      "id": "HP:0100679",
+      "name": "Lack of skin elasticity"
+    },
+    {
+      "id": "HP:0100783",
+      "name": "Breast aplasia"
+    },
+    {
+      "id": "HP:0100820",
+      "name": "Glomerulopathy"
+    },
+    {
+      "id": "HP:0100833",
+      "name": "Neoplasm of the small intestine"
+    },
+    {
+      "id": "HP:0100840",
+      "name": "Aplasia/Hypoplasia of the eyebrow"
+    },
+    {
+      "id": "HP:0200021",
+      "name": "Down-sloping shoulder"
+    },
+    {
+      "id": "HP:0200034",
+      "name": "Papule"
+    },
+    {
+      "id": "HP:0200041",
+      "name": "Skin erosion"
+    },
+    {
+      "id": "HP:0200042",
+      "name": "Skin ulcer"
+    },
+    {
+      "id": "HP:0200102",
+      "name": "Sparse or absent eyelashes"
+    }
+  ],
+  "omim_ids": "OMIM:115200;OMIM:176670;OMIM:151660;OMIM:619793;OMIM:616516;OMIM:613205;OMIM:212112;OMIM:610140;OMIM:181350;OMIM:248370;OMIM:605588",
+  "hpo_ids": "HP:0000006;HP:0000007;HP:0000035;HP:0000047;HP:0000050;HP:0000073;HP:0000134;HP:0000135;HP:0000144;HP:0000147;HP:0000160;HP:0000164;HP:0000176;HP:0000200;HP:0000218;HP:0000233;HP:0000239;HP:0000270;HP:0000272;HP:0000275;HP:0000278;HP:0000287;HP:0000293;HP:0000308;HP:0000311;HP:0000316;HP:0000320;HP:0000331;HP:0000347;HP:0000365;HP:0000369;HP:0000405;HP:0000407;HP:0000418;HP:0000431;HP:0000436;HP:0000444;HP:0000453;HP:0000460;HP:0000465;HP:0000467;HP:0000468;HP:0000494;HP:0000506;HP:0000508;HP:0000518;HP:0000519;HP:0000520;HP:0000534;HP:0000546;HP:0000561;HP:0000586;HP:0000621;HP:0000668;HP:0000678;HP:0000684;HP:0000685;HP:0000695;HP:0000765;HP:0000767;HP:0000774;HP:0000815;HP:0000819;HP:0000822;HP:0000823;HP:0000826;HP:0000831;HP:0000842;HP:0000855;HP:0000869;HP:0000883;HP:0000894;HP:0000905;HP:0000912;HP:0000934;HP:0000938;HP:0000939;HP:0000953;HP:0000956;HP:0000961;HP:0000962;HP:0000963;HP:0000969;HP:0000991;HP:0001007;HP:0001015;HP:0001029;HP:0001034;HP:0001058;HP:0001070;HP:0001072;HP:0001156;HP:0001159;HP:0001196;HP:0001239;HP:0001249;HP:0001252;HP:0001263;HP:0001265;HP:0001270;HP:0001279;HP:0001284;HP:0001288;HP:0001297;HP:0001315;HP:0001324;HP:0001371;HP:0001376;HP:0001382;HP:0001385;HP:0001387;HP:0001397;HP:0001508;HP:0001510;HP:0001511;HP:0001513;HP:0001522;HP:0001525;HP:0001544;HP:0001558;HP:0001561;HP:0001595;HP:0001596;HP:0001597;HP:0001601;HP:0001605;HP:0001608;HP:0001620;HP:0001622;HP:0001631;HP:0001633;HP:0001634;HP:0001635;HP:0001637;HP:0001638;HP:0001639;HP:0001643;HP:0001644;HP:0001645;HP:0001646;HP:0001650;HP:0001651;HP:0001653;HP:0001657;HP:0001658;HP:0001659;HP:0001669;HP:0001677;HP:0001678;HP:0001681;HP:0001688;HP:0001698;HP:0001709;HP:0001714;HP:0001718;HP:0001727;HP:0001733;HP:0001735;HP:0001744;HP:0001757;HP:0001760;HP:0001761;HP:0001762;HP:0001763;HP:0001765;HP:0001771;HP:0001799;HP:0001805;HP:0001808;HP:0001810;HP:0001824;HP:0001838;HP:0001870;HP:0001883;HP:0001952;HP:0002020;HP:0002035;HP:0002089;HP:0002092;HP:0002093;HP:0002097;HP:0002098;HP:0002149;HP:0002155;HP:0002170;HP:0002209;HP:0002211;HP:0002216;HP:0002223;HP:0002230;HP:0002231;HP:0002232;HP:0002240;HP:0002289;HP:0002326;HP:0002359;HP:0002362;HP:0002421;HP:0002460;HP:0002486;HP:0002505;HP:0002515;HP:0002540;HP:0002597;HP:0002600;HP:0002616;HP:0002621;HP:0002645;HP:0002650;HP:0002669;HP:0002671;HP:0002673;HP:0002692;HP:0002747;HP:0002751;HP:0002758;HP:0002781;HP:0002797;HP:0002804;HP:0002808;HP:0002827;HP:0002828;HP:0002829;HP:0002858;HP:0002875;HP:0002936;HP:0002942;HP:0002987;HP:0003011;HP:0003074;HP:0003076;HP:0003077;HP:0003089;HP:0003124;HP:0003141;HP:0003198;HP:0003202;HP:0003233;HP:0003236;HP:0003273;HP:0003292;HP:0003306;HP:0003307;HP:0003325;HP:0003326;HP:0003327;HP:0003376;HP:0003378;HP:0003380;HP:0003383;HP:0003384;HP:0003387;HP:0003390;HP:0003391;HP:0003418;HP:0003431;HP:0003447;HP:0003457;HP:0003458;HP:0003482;HP:0003484;HP:0003551;HP:0003560;HP:0003577;HP:0003581;HP:0003584;HP:0003593;HP:0003596;HP:0003621;HP:0003623;HP:0003635;HP:0003676;HP:0003677;HP:0003690;HP:0003691;HP:0003693;HP:0003697;HP:0003700;HP:0003701;HP:0003707;HP:0003712;HP:0003717;HP:0003724;HP:0003738;HP:0003758;HP:0003761;HP:0003777;HP:0003805;HP:0004054;HP:0004279;HP:0004308;HP:0004322;HP:0004325;HP:0004326;HP:0004331;HP:0004334;HP:0004349;HP:0004361;HP:0004380;HP:0004382;HP:0004388;HP:0004414;HP:0004416;HP:0004482;HP:0004492;HP:0004631;HP:0004749;HP:0004755;HP:0004756;HP:0004757;HP:0004943;HP:0004950;HP:0004970;HP:0005109;HP:0005110;HP:0005115;HP:0005150;HP:0005155;HP:0005162;HP:0005177;HP:0005181;HP:0005253;HP:0005267;HP:0005328;HP:0005339;HP:0005461;HP:0005595;HP:0005659;HP:0005978;HP:0005997;HP:0006248;HP:0006266;HP:0006267;HP:0006288;HP:0006335;HP:0006391;HP:0006467;HP:0006480;HP:0006645;HP:0006671;HP:0006710;HP:0006739;HP:0006766;HP:0006785;HP:0006824;HP:0007002;HP:0007078;HP:0007126;HP:0007149;HP:0007210;HP:0007233;HP:0007249;HP:0007394;HP:0007418;HP:0007485;HP:0007495;HP:0007509;HP:0007592;HP:0007618;HP:0007703;HP:0007957;HP:0008064;HP:0008065;HP:0008069;HP:0008070;HP:0008180;HP:0008209;HP:0008244;HP:0008283;HP:0008391;HP:0008419;HP:0008551;HP:0008573;HP:0008647;HP:0008739;HP:0008800;HP:0008887;HP:0008897;HP:0008944;HP:0008948;HP:0008956;HP:0008959;HP:0008968;HP:0008981;HP:0008985;HP:0008988;HP:0008993;HP:0008994;HP:0008997;HP:0009002;HP:0009027;HP:0009046;HP:0009049;HP:0009053;HP:0009060;HP:0009064;HP:0009125;HP:0009129;HP:0009130;HP:0009726;HP:0009771;HP:0009839;HP:0009882;HP:0009904;HP:0009924;HP:0010219;HP:0010239;HP:0010296;HP:0010505;HP:0010648;HP:0010721;HP:0010766;HP:0010885;HP:0011001;HP:0011040;HP:0011079;HP:0011227;HP:0011354;HP:0011362;HP:0011457;HP:0011461;HP:0011462;HP:0011463;HP:0011675;HP:0011702;HP:0011705;HP:0011706;HP:0011711;HP:0011727;HP:0011800;HP:0011807;HP:0011832;HP:0011838;HP:0011916;HP:0011968;HP:0012084;HP:0012100;HP:0012185;HP:0012378;HP:0012385;HP:0012397;HP:0012474;HP:0012478;HP:0012569;HP:0012592;HP:0012645;HP:0012664;HP:0012722;HP:0012723;HP:0012745;HP:0012764;HP:0012804;HP:0025116;HP:0025168;HP:0025169;HP:0025258;HP:0025354;HP:0025502;HP:0025708;HP:0030002;HP:0030051;HP:0030053;HP:0030084;HP:0030117;HP:0030234;HP:0030237;HP:0030445;HP:0030685;HP:0030781;HP:0030838;HP:0030880;HP:0031185;HP:0031329;HP:0031409;HP:0031546;HP:0031610;HP:0031936;HP:0031956;HP:0031964;HP:0032989;HP:0033454;HP:0033477;HP:0034391;HP:0034392;HP:0034671;HP:0034681;HP:0040019;HP:0040078;HP:0040160;HP:0040189;HP:0040217;HP:0040266;HP:0040270;HP:0045075;HP:0100013;HP:0100031;HP:0100295;HP:0100324;HP:0100362;HP:0100490;HP:0100526;HP:0100578;HP:0100585;HP:0100601;HP:0100607;HP:0100615;HP:0100649;HP:0100658;HP:0100659;HP:0100678;HP:0100679;HP:0100783;HP:0100820;HP:0100833;HP:0100840;HP:0200021;HP:0200034;HP:0200041;HP:0200042;HP:0200102",
+  "error": ""
+}

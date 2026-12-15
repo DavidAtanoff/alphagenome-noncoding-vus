@@ -1,0 +1,64 @@
+{
+  "gene": "PKP2",
+  "ensembl_id": "ENSG00000057294",
+  "approved_symbol": "PKP2",
+  "approved_name": "plakophilin 2",
+  "biotype": "protein_coding",
+  "function": "A component of desmosome cell-cell junctions which are required for positive regulation of cellular adhesion (PubMed:25208567). Regulates focal adhesion turnover resulting in changes in focal adhesion size, cell adhesion and cell spreading, potentially via transcriptional modulation of beta-integrins (PubMed:23884246). Required to maintain gingival epithelial barrier function (PubMed:34368962). Important component of the desmosome that is also required for localization of desmosome component proteins such as DSC2, DSG2 and JUP to the desmosome cell-cell junction (PubMed:22781308, PubMed:252085",
+  "disease_count": 363,
+  "top_diseases": [
+    {
+      "id": "MONDO_0016587",
+      "name": "arrhythmogenic right ventricular cardiomyopathy",
+      "score": 0.8371640081804672
+    },
+    {
+      "id": "MONDO_0004994",
+      "name": "cardiomyopathy",
+      "score": 0.6063484563136052
+    },
+    {
+      "id": "HP_0001626",
+      "name": "Abnormality of the cardiovascular system",
+      "score": 0.5725508194860085
+    },
+    {
+      "id": "MONDO_0016342",
+      "name": "familial isolated arrhythmogenic right ventricular dysplasia",
+      "score": 0.5473869767392944
+    },
+    {
+      "id": "MONDO_0004981",
+      "name": "atrial fibrillation",
+      "score": 0.5143567018114064
+    },
+    {
+      "id": "EFO_0004269",
+      "name": "cardiac arrhythmia",
+      "score": 0.47183315594330416
+    },
+    {
+      "id": "MONDO_0018901",
+      "name": "left ventricular noncompaction",
+      "score": 0.45496340473210617
+    },
+    {
+      "id": "MONDO_0005477",
+      "name": "ventricular tachycardia",
+      "score": 0.4292763971194666
+    },
+    {
+      "id": "MONDO_0005045",
+      "name": "hypertrophic cardiomyopathy",
+      "score": 0.42757546385080636
+    },
+    {
+      "id": "MONDO_0017401",
+      "name": "familial isolated arrhythmogenic ventricular dysplasia, left dominant form",
+      "score": 0.3695798546847018
+    }
+  ],
+  "drug_count": 0,
+  "drug_candidates": [],
+  "error": ""
+}

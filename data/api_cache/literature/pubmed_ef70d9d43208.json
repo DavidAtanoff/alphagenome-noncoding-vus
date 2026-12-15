@@ -1,0 +1,32 @@
+{
+  "query": "(\"USH2A\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (retinal OR retina OR Stargardt OR \"cone-rod\" OR retinitis OR Usher OR Leber OR macular OR ocular)",
+  "count": 93,
+  "pmids": [
+    "43176351",
+    "43115519",
+    "42986169",
+    "42941794",
+    "42495084"
+  ],
+  "titles": [
+    "Closing the Diagnostic Gap in Inherited Retinal Diseases: Noncoding Variation, Functional Genomics, and Precision Therapy.",
+    "Modeling and Therapeutic Strategies for USH2A: Lessons for Large-Gene Retinopathies.",
+    "Static Perimetry-OCT Topographical Overlay Findings in the RUSH2A Study.",
+    "Whole-Genome Sequencing in Diagnostics of Unsolved Cases of Inherited Retinal Diseases.",
+    "Diagnostic yield and variant spectrum of whole-exome sequencing in Iranian probands with congenital and early-onset ocular disorders."
+  ],
+  "journals": [
+    "International journal of molecular sciences",
+    "Human mutation",
+    "Translational vision science & technology",
+    "International journal of molecular sciences",
+    "Molecular genetics and metabolism reports"
+  ],
+  "dates": [
+    "2026 Dec 2",
+    "2026",
+    "2026 Nov 2",
+    "2026 Oct 12",
+    "2026 Sep"
+  ]
+}

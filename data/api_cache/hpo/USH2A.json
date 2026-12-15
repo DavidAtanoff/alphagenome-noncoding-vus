@@ -1,0 +1,231 @@
+{
+  "gene": "USH2A",
+  "entrez_id": "7399",
+  "omim_diseases": [
+    {
+      "id": "OMIM:613809",
+      "name": "Retinitis pigmentosa 39",
+      "mondoId": "MONDO:0013436",
+      "description": null
+    },
+    {
+      "id": "OMIM:276901",
+      "name": "Usher syndrome, type IIA",
+      "mondoId": "MONDO:0010169",
+      "description": null
+    },
+    {
+      "id": "ORPHA:231178",
+      "name": "Usher syndrome type 2",
+      "mondoId": "MONDO:0016484",
+      "description": null
+    },
+    {
+      "id": "ORPHA:791",
+      "name": "Retinitis pigmentosa",
+      "mondoId": "MONDO:0019200",
+      "description": null
+    }
+  ],
+  "phenotypes": [
+    {
+      "id": "HP:0000007",
+      "name": "Autosomal recessive inheritance"
+    },
+    {
+      "id": "HP:0000359",
+      "name": "Abnormality of the inner ear"
+    },
+    {
+      "id": "HP:0000405",
+      "name": "Conductive hearing impairment"
+    },
+    {
+      "id": "HP:0000407",
+      "name": "Sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0000501",
+      "name": "Glaucoma"
+    },
+    {
+      "id": "HP:0000505",
+      "name": "Visual impairment"
+    },
+    {
+      "id": "HP:0000510",
+      "name": "Rod-cone dystrophy"
+    },
+    {
+      "id": "HP:0000512",
+      "name": "Abnormal electroretinogram"
+    },
+    {
+      "id": "HP:0000518",
+      "name": "Cataract"
+    },
+    {
+      "id": "HP:0000543",
+      "name": "Optic disc pallor"
+    },
+    {
+      "id": "HP:0000545",
+      "name": "Myopia"
+    },
+    {
+      "id": "HP:0000546",
+      "name": "Retinal degeneration"
+    },
+    {
+      "id": "HP:0000551",
+      "name": "Color vision defect"
+    },
+    {
+      "id": "HP:0000563",
+      "name": "Keratoconus"
+    },
+    {
+      "id": "HP:0000572",
+      "name": "Visual loss"
+    },
+    {
+      "id": "HP:0000575",
+      "name": "Scotoma"
+    },
+    {
+      "id": "HP:0000602",
+      "name": "Ophthalmoplegia"
+    },
+    {
+      "id": "HP:0000613",
+      "name": "Photophobia"
+    },
+    {
+      "id": "HP:0000618",
+      "name": "Blindness"
+    },
+    {
+      "id": "HP:0000639",
+      "name": "Nystagmus"
+    },
+    {
+      "id": "HP:0000648",
+      "name": "Optic atrophy"
+    },
+    {
+      "id": "HP:0000662",
+      "name": "Nyctalopia"
+    },
+    {
+      "id": "HP:0000716",
+      "name": "Depression"
+    },
+    {
+      "id": "HP:0000739",
+      "name": "Anxiety"
+    },
+    {
+      "id": "HP:0000842",
+      "name": "Hyperinsulinemia"
+    },
+    {
+      "id": "HP:0001105",
+      "name": "Retinal atrophy"
+    },
+    {
+      "id": "HP:0001123",
+      "name": "Visual field defect"
+    },
+    {
+      "id": "HP:0001133",
+      "name": "Constriction of peripheral visual field"
+    },
+    {
+      "id": "HP:0001751",
+      "name": "Abnormal vestibular function"
+    },
+    {
+      "id": "HP:0002141",
+      "name": "Gait imbalance"
+    },
+    {
+      "id": "HP:0002360",
+      "name": "Sleep disturbance"
+    },
+    {
+      "id": "HP:0007663",
+      "name": "Reduced visual acuity"
+    },
+    {
+      "id": "HP:0007675",
+      "name": "Progressive night blindness"
+    },
+    {
+      "id": "HP:0007703",
+      "name": "Abnormal retinal pigmentation"
+    },
+    {
+      "id": "HP:0007730",
+      "name": "Iris hypopigmentation"
+    },
+    {
+      "id": "HP:0007737",
+      "name": "Spicular pigmentation of the retina"
+    },
+    {
+      "id": "HP:0007787",
+      "name": "Posterior subcapsular cataract"
+    },
+    {
+      "id": "HP:0007843",
+      "name": "Attenuation of retinal blood vessels"
+    },
+    {
+      "id": "HP:0007994",
+      "name": "Peripheral visual field loss"
+    },
+    {
+      "id": "HP:0008046",
+      "name": "Abnormal retinal vascular morphology"
+    },
+    {
+      "id": "HP:0008527",
+      "name": "Congenital sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0011505",
+      "name": "Cystoid macular edema"
+    },
+    {
+      "id": "HP:0012378",
+      "name": "Fatigue"
+    },
+    {
+      "id": "HP:0012426",
+      "name": "Optic disc drusen"
+    },
+    {
+      "id": "HP:0030466",
+      "name": "Abnormal full-field electroretinogram"
+    },
+    {
+      "id": "HP:0030488",
+      "name": "Abnormal central response of multifocal electroretinogram"
+    },
+    {
+      "id": "HP:0030610",
+      "name": "Photoreceptor outer segment loss on macular OCT"
+    },
+    {
+      "id": "HP:0030786",
+      "name": "Photopsia"
+    },
+    {
+      "id": "HP:0032036",
+      "name": "Reduced contrast sensitivity"
+    }
+  ],
+  "omim_ids": "OMIM:613809;OMIM:276901",
+  "hpo_ids": "HP:0000007;HP:0000359;HP:0000405;HP:0000407;HP:0000501;HP:0000505;HP:0000510;HP:0000512;HP:0000518;HP:0000543;HP:0000545;HP:0000546;HP:0000551;HP:0000563;HP:0000572;HP:0000575;HP:0000602;HP:0000613;HP:0000618;HP:0000639;HP:0000648;HP:0000662;HP:0000716;HP:0000739;HP:0000842;HP:0001105;HP:0001123;HP:0001133;HP:0001751;HP:0002141;HP:0002360;HP:0007663;HP:0007675;HP:0007703;HP:0007730;HP:0007737;HP:0007787;HP:0007843;HP:0007994;HP:0008046;HP:0008527;HP:0011505;HP:0012378;HP:0012426;HP:0030466;HP:0030488;HP:0030610;HP:0030786;HP:0032036",
+  "error": ""
+}

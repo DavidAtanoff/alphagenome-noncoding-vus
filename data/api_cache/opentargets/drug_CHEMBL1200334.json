@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL1200334",
+  "name": "MORICIZINE HYDROCHLORIDE",
+  "maximum_clinical_stage": "PHASE_2",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Sodium channel alpha subunit blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

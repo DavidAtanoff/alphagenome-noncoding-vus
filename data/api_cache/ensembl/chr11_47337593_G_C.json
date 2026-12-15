@@ -1,0 +1,21 @@
+[
+  {
+    "feature_type": "variation",
+    "seq_region_name": "11",
+    "end": 47337593,
+    "consequence_type": "splice_polypyrimidine_tract_variant",
+    "alleles": [
+      "G",
+      "A",
+      "C"
+    ],
+    "strand": 1,
+    "assembly_name": "GRCh38",
+    "clinical_significance": [
+      "likely benign"
+    ],
+    "id": "rs2095883798",
+    "start": 47337593,
+    "source": "dbSNP"
+  }
+]

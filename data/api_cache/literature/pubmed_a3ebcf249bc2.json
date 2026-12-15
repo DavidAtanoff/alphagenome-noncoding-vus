@@ -1,0 +1,32 @@
+{
+  "query": "\"rs757719317\" OR \"chr12:32821535\" OR \"c.1840-6G>A\"",
+  "count": 168,
+  "pmids": [
+    "43113679",
+    "42941826",
+    "42907760",
+    "42893946",
+    "42888892"
+  ],
+  "titles": [
+    "Chromosome-level genome assembly of the Poitevin stickleback (Pungitius vulgaris).",
+    "Mapping Genetic Modifiers Affecting Photoreceptor Degeneration and Axial Length in Eyes from Homozygous Mfrp(rd6) Mice.",
+    "A large palindromic segmental duplication on mouse chromosome 12 marks an evolutionarily fragile genomic interval.",
+    "Comparative analysis of chromosome interaction networks in 12 human cell types using Hi-C.",
+    "Genomic Islands of Divergence Reveal Signature of Selection on the Alternate Homeolog in Upper Fraser River Sockeye Run-Timing Groups."
+  ],
+  "journals": [
+    "Scientific data",
+    "International journal of molecular sciences",
+    "BMC genomics",
+    "Yi chuan = Hereditas",
+    "Molecular ecology"
+  ],
+  "dates": [
+    "2026 Aug 19",
+    "2026 Oct 13",
+    "2026 Jul 27",
+    "2026 Oct",
+    "2026 Oct"
+  ]
+}

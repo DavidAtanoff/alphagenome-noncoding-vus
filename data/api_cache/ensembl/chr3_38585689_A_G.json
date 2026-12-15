@@ -1,0 +1,36 @@
+[
+  {
+    "clinical_significance": [
+      "pathogenic"
+    ],
+    "alleles": [
+      "A",
+      "T"
+    ],
+    "end": 38585689,
+    "seq_region_name": "3",
+    "assembly_name": "GRCh38",
+    "feature_type": "variation",
+    "start": 38585689,
+    "strand": 1,
+    "id": "rs2061653258",
+    "consequence_type": "splice_donor_variant",
+    "source": "dbSNP"
+  },
+  {
+    "alleles": [
+      "ACCAC",
+      "AC"
+    ],
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "assembly_name": "GRCh38",
+    "seq_region_name": "3",
+    "end": 38585693,
+    "id": "rs2061653285",
+    "strand": 1,
+    "start": 38585689,
+    "consequence_type": "splice_region_variant",
+    "source": "dbSNP"
+  }
+]

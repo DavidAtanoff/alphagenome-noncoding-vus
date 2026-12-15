@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL113461",
+  "name": "TEDISAMIL",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

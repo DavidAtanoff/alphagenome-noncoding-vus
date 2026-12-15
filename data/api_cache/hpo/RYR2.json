@@ -1,0 +1,111 @@
+{
+  "gene": "RYR2",
+  "entrez_id": "6262",
+  "omim_diseases": [
+    {
+      "id": "OMIM:604772",
+      "name": "Ventricular tachycardia, catecholaminergic polymorphic, 1, with or without atrial dysfunction and/or dilated cardiomyopathy",
+      "mondoId": "MONDO:0011484",
+      "description": null
+    },
+    {
+      "id": "OMIM:115000",
+      "name": "Ventricular arrhythmias due to cardiac ryanodine receptor calcium release deficiency syndrome",
+      "mondoId": "MONDO:0020745",
+      "description": null
+    }
+  ],
+  "phenotypes": [
+    {
+      "id": "HP:0000006",
+      "name": "Autosomal dominant inheritance"
+    },
+    {
+      "id": "HP:0001250",
+      "name": "Seizure"
+    },
+    {
+      "id": "HP:0001279",
+      "name": "Syncope"
+    },
+    {
+      "id": "HP:0001644",
+      "name": "Dilated cardiomyopathy"
+    },
+    {
+      "id": "HP:0001645",
+      "name": "Sudden cardiac death"
+    },
+    {
+      "id": "HP:0001663",
+      "name": "Ventricular fibrillation"
+    },
+    {
+      "id": "HP:0001664",
+      "name": "Torsade de pointes"
+    },
+    {
+      "id": "HP:0001678",
+      "name": "Atrioventricular block"
+    },
+    {
+      "id": "HP:0003621",
+      "name": "Juvenile onset"
+    },
+    {
+      "id": "HP:0004756",
+      "name": "Ventricular tachycardia"
+    },
+    {
+      "id": "HP:0004757",
+      "name": "Paroxysmal atrial fibrillation"
+    },
+    {
+      "id": "HP:0004758",
+      "name": "Effort-induced polymorphic ventricular tachycardia"
+    },
+    {
+      "id": "HP:0006673",
+      "name": "Reduced systolic function"
+    },
+    {
+      "id": "HP:0006696",
+      "name": "Polymorphic and polytopic ventricular extrasystoles"
+    },
+    {
+      "id": "HP:0011462",
+      "name": "Young adult onset"
+    },
+    {
+      "id": "HP:0011463",
+      "name": "Childhood onset"
+    },
+    {
+      "id": "HP:0011664",
+      "name": "Left ventricular noncompaction cardiomyopathy"
+    },
+    {
+      "id": "HP:0011704",
+      "name": "Sick sinus syndrome"
+    },
+    {
+      "id": "HP:0025478",
+      "name": "Atrial standstill"
+    },
+    {
+      "id": "HP:0031628",
+      "name": "Aborted sudden cardiac death"
+    },
+    {
+      "id": "HP:0034039",
+      "name": "Ventricular couplet"
+    },
+    {
+      "id": "HP:0034040",
+      "name": "Bidirectional ventricular tachycardia"
+    }
+  ],
+  "omim_ids": "OMIM:604772;OMIM:115000",
+  "hpo_ids": "HP:0000006;HP:0001250;HP:0001279;HP:0001644;HP:0001645;HP:0001663;HP:0001664;HP:0001678;HP:0003621;HP:0004756;HP:0004757;HP:0004758;HP:0006673;HP:0006696;HP:0011462;HP:0011463;HP:0011664;HP:0011704;HP:0025478;HP:0031628;HP:0034039;HP:0034040",
+  "error": ""
+}

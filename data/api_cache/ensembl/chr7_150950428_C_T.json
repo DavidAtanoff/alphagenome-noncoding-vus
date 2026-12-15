@@ -1,0 +1,20 @@
+[
+  {
+    "end": 150950428,
+    "seq_region_name": "7",
+    "feature_type": "variation",
+    "start": 150950428,
+    "source": "ClinVar",
+    "clinical_significance": [
+      "likely benign"
+    ],
+    "id": "rs2486027461",
+    "assembly_name": "GRCh38",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "strand": 1,
+    "consequence_type": "splice_region_variant"
+  }
+]

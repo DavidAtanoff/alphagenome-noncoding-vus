@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL4594497",
+  "name": "SEPOFARSEN",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "CEP290 mRNA positive modulator",
+      "actionType": "POSITIVE MODULATOR"
+    }
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "RYR2": [
+    {
+      "drug_name": "PROCAINE",
+      "approved": true,
+      "interaction_score": 0.4480644453478883,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "CARVEDILOL",
+      "approved": true,
+      "interaction_score": 0.3153046096892548,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "SURAMIN",
+      "approved": true,
+      "interaction_score": 0.2837741487203293,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "ADENOSINE TRIPHOSPHATE",
+      "approved": true,
+      "interaction_score": 0.2503889547532317,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "CAFFEINE",
+      "approved": true,
+      "interaction_score": 0.1373100719614496,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "VK-II-86",
+      "approved": false,
+      "interaction_score": 4.256612230804939,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "CERIVASTATIN",
+      "approved": false,
+      "interaction_score": 2.128306115402469,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "RYANODINE",
+      "approved": false,
+      "interaction_score": 1.418870743601646,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "RUTHENIUM RED",
+      "approved": false,
+      "interaction_score": 0.4256612230804938,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "MG2+",
+      "approved": false,
+      "interaction_score": 0.3274317100619184,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "CA2+",
+      "approved": false,
+      "interaction_score": 0.1038198105074375,
+      "evidence_score": 1
+    }
+  ],
+  "LMNA": [
+    {
+      "drug_name": "HISTAMINE",
+      "approved": true,
+      "interaction_score": 0.9754736362261319,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "LONAFARNIB",
+      "approved": true,
+      "interaction_score": 0.8361202596223987,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "G-1",
+      "approved": false,
+      "interaction_score": 1.300631514968175,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "CHEMBL:CHEMBL328710",
+      "approved": false,
+      "interaction_score": 1.064153057701234,
+      "evidence_score": 1
+    }
+  ],
+  "MYH7": [
+    {
+      "drug_name": "MAVACAMTEN",
+      "approved": true,
+      "interaction_score": 3.468350706581802,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "DANICAMTIV",
+      "approved": false,
+      "interaction_score": 2.229654025659729,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "OMECAMTIV MECARBIL",
+      "approved": false,
+      "interaction_score": 1.950947272452263,
+      "evidence_score": 1
+    }
+  ],
+  "SCN5A": [
+    {
+      "drug_name": "BENZONATATE",
+      "approved": true,
+      "interaction_score": 1.486436017106486,
+      "evidence_score": 4
+    },
+    {
+      "drug_name": "INDECAINIDE",
+      "approved": true,
+      "interaction_score": 1.114827012829865,
+      "evidence_score": 3
+    },
+    {
+      "drug_name": "MORICIZINE",
+      "approved": true,
+      "interaction_score": 0.7432180085532433,
+      "evidence_score": 4
+    },
+    {
+      "drug_name": "HEXYLCAINE",
+      "approved": true,
+      "interaction_score": 0.7432180085532433,
+      "evidence_score": 4
+    },
+    {
+      "drug_name": "PILSICAINIDE",
+      "approved": true,
+      "interaction_score": 0.5574135064149325,
+      "evidence_score": 3
+    },
+    {
+      "drug_name": "TOCAINIDE",
+      "approved": true,
+      "interaction_score": 0.5574135064149325,
+      "evidence_score": 3
+    },
+    {
+      "drug_name": "PRILOCAINE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.3716090042766216,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "TOCAINIDE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.3716090042766216,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "BENPROPERINE",
+      "approved": true,
+      "interaction_score": 0.3716090042766216,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "FOSPHENYTOIN",
+      "approved": true,
+      "interaction_score": 0.2477393361844144,
+      "evidence_score": 4
+    },
+    {
+      "drug_name": "APRINDINE",
+      "approved": true,
+      "interaction_score": 0.2477393361844144,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "DIBUCAINE",
+      "approved": true,
+      "interaction_score": 0.2123480024437838,
+      "evidence_score": 4
+    },
+    {
+      "drug_name": "DISOPYRAMIDE",
+      "approved": true,
+      "interaction_score": 0.1858045021383108,
+      "evidence_score": 4
+    },
+    {
+      "drug_name": "FLECAINIDE ACETATE",
+      "approved": true,
+      "interaction_score": 0.1858045021383108,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "ETHOTOIN",
+      "approved": true,
+      "interaction_score": 0.1858045021383108,
+      "evidence_score": 5
+    },
+    {
+      "drug_name": "PRENYLAMINE",
+      "approved": true,
+      "interaction_score": 0.1858045021383108,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "LOMERIZINE",
+      "approved": true,
+      "interaction_score": 0.1858045021383108,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "PRILOCAINE",
+      "approved": true,
+      "interaction_score": 0.1689131837621007,
+      "evidence_score": 5
+    },
+    {
+      "drug_name": "PROPAFENONE",
+      "approved": true,
+      "interaction_score": 0.1689131837621007,
+      "evidence_score": 5
+    },
+    {
+      "drug_name": "MEPHENYTOIN",
+      "approved": true,
+      "interaction_score": 0.1689131837621007,
+      "evidence_score": 5
+    },
+    {
+      "drug_name": "LIDOCAINE",
+      "approved": true,
+      "interaction_score": 0.1625789393710219,
+      "evidence_score": 7
+    },
+    {
+      "drug_name": "PROCAINAMIDE",
+      "approved": true,
+      "interaction_score": 0.1592610018328378,
+      "evidence_score": 3
+    },
+    {
+      "drug_name": "MEXILETINE",
+      "approved": true,
+      "interaction_score": 0.1486436017106486,
+      "evidence_score": 4
+    },
+    {
+      "drug_name": "RANOLAZINE",
+      "approved": true,
+      "interaction_score": 0.1393533766037331,
+      "evidence_score": 3
+    },
+    {
+      "drug_name": "PERHEXILINE MALEATE",
+      "approved": true,
+      "interaction_score": 0.1238696680922072,
+      "evidence_score": 1
+    }
+  ],
+  "KCNQ1": [
+    {
+      "drug_name": "AJMALINE",
+      "approved": true,
+      "interaction_score": 0.5710089577909064,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "INDAPAMIDE",
+      "approved": true,
+      "interaction_score": 0.5075635180363613,
+      "evidence_score": 4
+    },
+    {
+      "drug_name": "EZOGABINE",
+      "approved": true,
+      "interaction_score": 0.4568071662327251,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "EXENATIDE",
+      "approved": true,
+      "interaction_score": 0.4568071662327251,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "BEPRIDIL",
+      "approved": true,
+      "interaction_score": 0.1903363192636355,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "REPAGLINIDE",
+      "approved": true,
+      "interaction_score": 0.134355048891978,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "MEFENAMIC ACID",
+      "approved": true,
+      "interaction_score": 0.08157270825584377,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "ANHYDROUS TACROLIMUS",
+      "approved": true,
+      "interaction_score": 0.067177524445989,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "EPIRUBICIN",
+      "approved": true,
+      "interaction_score": 0.06344543975454517,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "PYRITHIONE ZINC",
+      "approved": true,
+      "interaction_score": 0.06344543975454517,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "FLUPIRTINE",
+      "approved": true,
+      "interaction_score": 0.06010620608325331,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "IBRUTINIB",
+      "approved": true,
+      "interaction_score": 0.05311711235264246,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "DALFAMPRIDINE",
+      "approved": true,
+      "interaction_score": 0.05075635180363613,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "INSULIN, REGULAR, HUMAN",
+      "approved": true,
+      "interaction_score": 0.04392376598391588,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "OXALIPLATIN",
+      "approved": true,
+      "interaction_score": 0.03744321034694468,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "CELECOXIB",
+      "approved": true,
+      "interaction_score": 0.03460660350247918,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "GUANIDINE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.02855044788954532,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "AMIFAMPRIDINE PHOSPHATE",
+      "approved": true,
+      "interaction_score": 0.02855044788954532,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "AMIFAMPRIDINE",
+      "approved": true,
+      "interaction_score": 0.02719090275194792,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "INDOMETHACIN",
+      "approved": true,
+      "interaction_score": 0.02482647642569158,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "FLUOROURACIL",
+      "approved": true,
+      "interaction_score": 0.01655098428379439,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "ML277",
+      "approved": false,
+      "interaction_score": 2.284035831163625,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "DOLASETRON MESYLATE",
+      "approved": false,
+      "interaction_score": 2.284035831163625,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "JNJ303",
+      "approved": false,
+      "interaction_score": 1.142017915581812,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "IKS124",
+      "approved": false,
+      "interaction_score": 1.142017915581812,
+      "evidence_score": 1
+    }
+  ],
+  "KCNH2": [
+    {
+      "drug_name": "OMARIGLIPTIN",
+      "approved": true,
+      "interaction_score": 0.1219342045282664,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "IBUTILIDE",
+      "approved": true,
+      "interaction_score": 0.08709586037733319,
+      "evidence_score": 5
+    },
+    {
+      "drug_name": "SOTALOL HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.08128946968551098,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "DISOPYRAMIDE",
+      "approved": true,
+      "interaction_score": 0.07620887783016654,
+      "evidence_score": 5
+    },
+    {
+      "drug_name": "BETRIXABAN",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "METHAPYRILENE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "CHLORPHENIRAMINE MALEATE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "BENZTROPINE MESYLATE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "CYPROHEPTADINE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "DEXBROMPHENIRAMINE MALEATE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "CITALOPRAM HYDROBROMIDE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "FLECAINIDE ACETATE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "PYRILAMINE MALEATE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "FLUPHENAZINE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "AJMALINE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "AMIODARONE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.06096710226413324,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "CISAPRIDE",
+      "approved": true,
+      "interaction_score": 0.04877368181130659,
+      "evidence_score": 4
+    },
+    {
+      "drug_name": "DOFETILIDE",
+      "approved": true,
+      "interaction_score": 0.04741885731654807,
+      "evidence_score": 7
+    },
+    {
+      "drug_name": "BUSPIRONE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.04064473484275549,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "BISOPROLOL",
+      "approved": true,
+      "interaction_score": 0.04064473484275549,
+      "evidence_score": 2
+    },
+    {
+      "drug_name": "CLOMIPRAMINE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.04064473484275549,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "PERHEXILINE MALEATE",
+      "approved": true,
+      "interaction_score": 0.04064473484275549,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "LOPERAMIDE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.04064473484275549,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "OXYBUTYNIN CHLORIDE",
+      "approved": true,
+      "interaction_score": 0.04064473484275549,
+      "evidence_score": 1
+    },
+    {
+      "drug_name": "DESIPRAMINE HYDROCHLORIDE",
+      "approved": true,
+      "interaction_score": 0.04064473484275549,
+      "evidence_score": 1
+    }
+  ],
+  "PKP2": [
+    {
+      "drug_name": "ACIVICIN",
+      "approved": false,
+      "interaction_score": 3.601748810681102,
+      "evidence_score": 1
+    }
+  ],
+  "MYBPC3": [
+    {
+      "drug_name": "OMECAMTIV MECARBIL",
+      "approved": false,
+      "interaction_score": 5.852841817356791,
+      "evidence_score": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "query": "(\"CEP290\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (retinal OR retina OR Stargardt OR \"cone-rod\" OR retinitis OR Usher OR Leber OR macular OR ocular)",
+  "count": 89,
+  "pmids": [
+    "43176351",
+    "43062977",
+    "43022838",
+    "42941794",
+    "42545071"
+  ],
+  "titles": [
+    "Closing the Diagnostic Gap in Inherited Retinal Diseases: Noncoding Variation, Functional Genomics, and Precision Therapy.",
+    "Targeted antisense oligonucleotide mediated exon skipping therapies for a recurrent CEP290 mutation.",
+    "Targeting cryptic splicing variants in SDCCAG8, CEP290, and ABCA4: A translational workflow from diagnosis to ASO-based therapy.",
+    "Whole-Genome Sequencing in Diagnostics of Unsolved Cases of Inherited Retinal Diseases.",
+    "Identification of a Duplication in the RP17 Locus in an Individual With Pathogenic CEP290 Variants: Implications for RP17 Variant Classification."
+  ],
+  "journals": [
+    "International journal of molecular sciences",
+    "Human molecular genetics",
+    "Molecular therapy. Nucleic acids",
+    "International journal of molecular sciences",
+    "Investigative ophthalmology & visual science"
+  ],
+  "dates": [
+    "2026 Dec 2",
+    "2026 Nov 19",
+    "2026 Dec 8",
+    "2026 Oct 12",
+    "2026 Aug 3"
+  ]
+}

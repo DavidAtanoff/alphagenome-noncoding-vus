@@ -1,0 +1,20 @@
+[
+  {
+    "consequence_type": "intron_variant",
+    "seq_region_name": "11",
+    "clinical_significance": [
+      "likely benign"
+    ],
+    "feature_type": "variation",
+    "start": 2572122,
+    "id": "rs2493671966",
+    "assembly_name": "GRCh38",
+    "strand": 1,
+    "source": "ClinVar",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "end": 2572122
+  }
+]

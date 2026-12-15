@@ -1,0 +1,83 @@
+{
+  "gene": "MYH7",
+  "ensembl_id": "ENSG00000092054",
+  "approved_symbol": "MYH7",
+  "approved_name": "myosin heavy chain 7",
+  "biotype": "protein_coding",
+  "function": "Myosins are actin-based motor molecules with ATPase activity essential for muscle contraction. Forms regular bipolar thick filaments that, together with actin thin filaments, constitute the fundamental contractile unit of skeletal and cardiac muscle. .",
+  "disease_count": 424,
+  "top_diseases": [
+    {
+      "id": "MONDO_0005045",
+      "name": "hypertrophic cardiomyopathy",
+      "score": 0.8948262444119436
+    },
+    {
+      "id": "MONDO_0008409",
+      "name": "congenital myopathy 7A, myosin storage, autosomal dominant",
+      "score": 0.8008933616666984
+    },
+    {
+      "id": "MONDO_0018901",
+      "name": "left ventricular noncompaction",
+      "score": 0.7948283251437616
+    },
+    {
+      "id": "MONDO_0008050",
+      "name": "MYH7-related skeletal myopathy",
+      "score": 0.7789121527255193
+    },
+    {
+      "id": "MONDO_0004994",
+      "name": "cardiomyopathy",
+      "score": 0.7695922687891137
+    },
+    {
+      "id": "MONDO_0008647",
+      "name": "hypertrophic cardiomyopathy 1",
+      "score": 0.7603303380512406
+    },
+    {
+      "id": "MONDO_0005021",
+      "name": "dilated cardiomyopathy",
+      "score": 0.7240695435487126
+    },
+    {
+      "id": "MONDO_0700335",
+      "name": "familial isolated dilated cardiomyopathy",
+      "score": 0.7139192535354734
+    },
+    {
+      "id": "MONDO_0009708",
+      "name": "myopathy, myosin storage, autosomal recessive",
+      "score": 0.7099673795778834
+    },
+    {
+      "id": "MONDO_0005336",
+      "name": "myopathy",
+      "score": 0.6724161261155516
+    }
+  ],
+  "drug_count": 3,
+  "drug_candidates": [
+    {
+      "drug_id": "CHEMBL4594304",
+      "drug_name": "DANICAMTIV",
+      "drug_max_stage": "PHASE_2_3",
+      "target_max_stage": "PHASE_2_3"
+    },
+    {
+      "drug_id": "CHEMBL1800955",
+      "drug_name": "OMECAMTIV MECARBIL",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL4297517",
+      "drug_name": "MAVACAMTEN",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    }
+  ],
+  "error": ""
+}

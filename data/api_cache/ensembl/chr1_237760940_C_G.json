@@ -1,0 +1,52 @@
+[
+  {
+    "source": "dbSNP",
+    "consequence_type": "splice_polypyrimidine_tract_variant",
+    "id": "rs1441024017",
+    "start": 237760940,
+    "strand": 1,
+    "feature_type": "variation",
+    "seq_region_name": "1",
+    "assembly_name": "GRCh38",
+    "end": 237760940,
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "clinical_significance": [
+      "likely benign"
+    ]
+  },
+  {
+    "end": 237760942,
+    "feature_type": "variation",
+    "seq_region_name": "1",
+    "assembly_name": "GRCh38",
+    "alleles": [
+      "CCC",
+      "-"
+    ],
+    "clinical_significance": [],
+    "consequence_type": "splice_polypyrimidine_tract_variant",
+    "source": "dbSNP",
+    "strand": 1,
+    "start": 237760940,
+    "id": "rs1573842983"
+  },
+  {
+    "strand": 1,
+    "start": 237760940,
+    "id": "rs1693381681",
+    "consequence_type": "splice_polypyrimidine_tract_variant",
+    "source": "dbSNP",
+    "alleles": [
+      "CCC",
+      "CCCC"
+    ],
+    "clinical_significance": [],
+    "end": 237760942,
+    "feature_type": "variation",
+    "seq_region_name": "1",
+    "assembly_name": "GRCh38"
+  }
+]

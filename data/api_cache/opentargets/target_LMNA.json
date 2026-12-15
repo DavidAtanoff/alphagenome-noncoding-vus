@@ -1,0 +1,64 @@
+{
+  "gene": "LMNA",
+  "ensembl_id": "ENSG00000160789",
+  "approved_symbol": "LMNA",
+  "approved_name": "lamin A/C",
+  "biotype": "protein_coding",
+  "function": "[Lamin-A/C]: Lamins are intermediate filament proteins that assemble into a filamentous meshwork, and which constitute the major components of the nuclear lamina, a fibrous layer on the nucleoplasmic side of the inner nuclear membrane (PubMed:10080180, PubMed:10580070, PubMed:10587585, PubMed:10814726, PubMed:11799477, PubMed:12075506, PubMed:12927431, PubMed:15317753, PubMed:18551513, PubMed:18611980, PubMed:2188730, PubMed:22431096, PubMed:2344612, PubMed:23666920, PubMed:24741066, PubMed:31434876, PubMed:31548606, PubMed:37788673, PubMed:37832547). Lamins provide a framework for the nuclear",
+  "disease_count": 5423,
+  "top_diseases": [
+    {
+      "id": "MONDO_0005021",
+      "name": "dilated cardiomyopathy",
+      "score": 0.8586352773278505
+    },
+    {
+      "id": "MONDO_0021569",
+      "name": "Emery-Dreifuss muscular dystrophy 2, autosomal dominant",
+      "score": 0.852220855966819
+    },
+    {
+      "id": "MONDO_0007906",
+      "name": "familial partial lipodystrophy, Dunnigan type",
+      "score": 0.8450191929191854
+    },
+    {
+      "id": "MONDO_0008310",
+      "name": "Hutchinson-Gilford progeria syndrome",
+      "score": 0.8285236549866938
+    },
+    {
+      "id": "MONDO_0013178",
+      "name": "congenital muscular dystrophy due to LMNA mutation",
+      "score": 0.8138311881752766
+    },
+    {
+      "id": "MONDO_0009557",
+      "name": "mandibuloacral dysplasia with type A lipodystrophy",
+      "score": 0.8039149514340269
+    },
+    {
+      "id": "MONDO_0007269",
+      "name": "dilated cardiomyopathy 1A",
+      "score": 0.7959119369651754
+    },
+    {
+      "id": "MONDO_0016830",
+      "name": "Emery-Dreifuss muscular dystrophy",
+      "score": 0.7906266819846416
+    },
+    {
+      "id": "MONDO_0011569",
+      "name": "Charcot-Marie-Tooth disease type 2B1",
+      "score": 0.7836050605523258
+    },
+    {
+      "id": "MONDO_0008915",
+      "name": "dilated cardiomyopathy-hypergonadotropic hypogonadism syndrome",
+      "score": 0.7783837831380507
+    }
+  ],
+  "drug_count": 0,
+  "drug_candidates": [],
+  "error": ""
+}

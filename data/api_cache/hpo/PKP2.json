@@ -1,0 +1,119 @@
+{
+  "gene": "PKP2",
+  "entrez_id": "5318",
+  "omim_diseases": [
+    {
+      "id": "OMIM:609040",
+      "name": "Arrhythmogenic right ventricular dysplasia, familial, 9",
+      "mondoId": "MONDO:0012180",
+      "description": null
+    },
+    {
+      "id": "ORPHA:130",
+      "name": "Brugada syndrome",
+      "mondoId": "MONDO:0015263",
+      "description": null
+    }
+  ],
+  "phenotypes": [
+    {
+      "id": "HP:0000006",
+      "name": "Autosomal dominant inheritance"
+    },
+    {
+      "id": "HP:0001279",
+      "name": "Syncope"
+    },
+    {
+      "id": "HP:0001645",
+      "name": "Sudden cardiac death"
+    },
+    {
+      "id": "HP:0001649",
+      "name": "Tachycardia"
+    },
+    {
+      "id": "HP:0001663",
+      "name": "Ventricular fibrillation"
+    },
+    {
+      "id": "HP:0001695",
+      "name": "Cardiac arrest"
+    },
+    {
+      "id": "HP:0001962",
+      "name": "Palpitations"
+    },
+    {
+      "id": "HP:0002094",
+      "name": "Dyspnea"
+    },
+    {
+      "id": "HP:0004308",
+      "name": "Ventricular arrhythmia"
+    },
+    {
+      "id": "HP:0004751",
+      "name": "Paroxysmal ventricular tachycardia"
+    },
+    {
+      "id": "HP:0004755",
+      "name": "Supraventricular tachycardia"
+    },
+    {
+      "id": "HP:0004756",
+      "name": "Ventricular tachycardia"
+    },
+    {
+      "id": "HP:0006677",
+      "name": "Prolonged QRS complex"
+    },
+    {
+      "id": "HP:0006682",
+      "name": "Premature ventricular contraction"
+    },
+    {
+      "id": "HP:0006698",
+      "name": "Dilatation of the ventricular cavity"
+    },
+    {
+      "id": "HP:0011462",
+      "name": "Young adult onset"
+    },
+    {
+      "id": "HP:0011663",
+      "name": "Right ventricular cardiomyopathy"
+    },
+    {
+      "id": "HP:0011704",
+      "name": "Sick sinus syndrome"
+    },
+    {
+      "id": "HP:0011705",
+      "name": "First degree atrioventricular block"
+    },
+    {
+      "id": "HP:0011712",
+      "name": "Complete right bundle branch block"
+    },
+    {
+      "id": "HP:0011715",
+      "name": "Trifascicular block"
+    },
+    {
+      "id": "HP:0012251",
+      "name": "ST segment elevation"
+    },
+    {
+      "id": "HP:0034304",
+      "name": "Epsilon wave"
+    },
+    {
+      "id": "HP:0034364",
+      "name": "Fibrofatty replacement of right ventricular myocardium"
+    }
+  ],
+  "omim_ids": "OMIM:609040",
+  "hpo_ids": "HP:0000006;HP:0001279;HP:0001645;HP:0001649;HP:0001663;HP:0001695;HP:0001962;HP:0002094;HP:0004308;HP:0004751;HP:0004755;HP:0004756;HP:0006677;HP:0006682;HP:0006698;HP:0011462;HP:0011663;HP:0011704;HP:0011705;HP:0011712;HP:0011715;HP:0012251;HP:0034304;HP:0034364",
+  "error": ""
+}

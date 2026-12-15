@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL1196",
+  "name": "PROPARACAINE",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Sodium channel alpha subunit blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

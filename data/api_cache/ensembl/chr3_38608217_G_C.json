@@ -1,0 +1,22 @@
+[
+  {
+    "feature_type": "variation",
+    "end": 38608217,
+    "seq_region_name": "3",
+    "alleles": [
+      "G",
+      "A",
+      "C"
+    ],
+    "assembly_name": "GRCh38",
+    "strand": 1,
+    "consequence_type": "splice_region_variant",
+    "source": "dbSNP",
+    "start": 38608217,
+    "id": "rs766127222",
+    "clinical_significance": [
+      "uncertain significance",
+      "likely pathogenic"
+    ]
+  }
+]

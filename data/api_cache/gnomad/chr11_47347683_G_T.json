@@ -1,0 +1,18 @@
+{
+  "data": {
+    "variant": {
+      "variantId": "11-47347683-G-T",
+      "rsids": [],
+      "exome": {
+        "ac": 0,
+        "an": 1418900,
+        "af": 0
+      },
+      "genome": null,
+      "joint": {
+        "ac": 0,
+        "an": 1571160
+      }
+    }
+  }
+}

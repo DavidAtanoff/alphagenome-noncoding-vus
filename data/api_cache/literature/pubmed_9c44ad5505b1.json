@@ -1,0 +1,32 @@
+{
+  "query": "(\"KCNH2\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (cardiomyopathy OR arrhythmia)",
+  "count": 74,
+  "pmids": [
+    "42623840",
+    "42619934",
+    "42463060",
+    "42362171",
+    "42134106"
+  ],
+  "titles": [
+    "Functional characterization of zebrafish Kcnh2a splice variants reveals distinct gating properties.",
+    "Splicing Factor SF3B2 Regulates Cardiomyocyte Calcium Handling Through Alternative Splicing of Cardiac Ion Channel Genes.",
+    "Redefining cardiovascular safety: A dual-pathway, mechanistic in silico screen for the detection of trafficking-mediated and \"hidden\" cardiotoxicity.",
+    "Off-target inhibition of PKA RII by crizotinib leads to reduced hERG expression and acquired QT prolongation.",
+    "Mutations in a-kinase anchoring protein 9\u00a0disrupt \u03b2-adrenergic modulation of delayed rectifier potassium current in long QT syndrome."
+  ],
+  "journals": [
+    "Biochemical and biophysical research communications",
+    "bioRxiv : the preprint server for biology",
+    "Journal of pharmacological and toxicological methods",
+    "Heart rhythm",
+    "Mutation research. Reviews in mutation research"
+  ],
+  "dates": [
+    "2026 Oct 8",
+    "2026 Jul 28",
+    "2026 Aug",
+    "2026 Dec",
+    "2026 Jul-Dec"
+  ]
+}

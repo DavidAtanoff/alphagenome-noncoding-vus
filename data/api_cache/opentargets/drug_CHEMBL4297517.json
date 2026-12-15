@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL4297517",
+  "name": "MAVACAMTEN",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Cardiac myosin inhibitor",
+      "actionType": "INHIBITOR"
+    }
+  ]
+}

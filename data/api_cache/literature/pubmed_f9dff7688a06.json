@@ -1,0 +1,32 @@
+{
+  "query": "\"rs1060499873\" OR \"chr1:156139079\" OR \"c.1969-1G>A\"",
+  "count": 537,
+  "pmids": [
+    "43109754",
+    "43084286",
+    "43026452",
+    "42973296",
+    "42933991"
+  ],
+  "titles": [
+    "OvFilter: Unique k-mer guided overlap verification for long-read assembly in repetitive genomic regions.",
+    "Association analysis of KIAA0825 and SESN3 gene polymorphisms with liver performance in Landes geese.",
+    "NLRP3 genetic variation and haplotype patterns in Iraqi Kurdish adults with seropositive rheumatoid arthritis and healthy controls: a case-control study.",
+    "SDHC Gene is a Potential Player in the Pathogenesis of Congenital Heart Disease and Neurodevelopmental Disorder by Promoting eNOS Signaling, Suppressing Inflammation and Improving Angiogenic Endothelial Function.",
+    "Functional Effects of IGF2BP2 Genetic Variants on Growth Traits in Sheep."
+  ],
+  "journals": [
+    "Bioinformatics (Oxford, England)",
+    "British poultry science",
+    "Clinical rheumatology",
+    "Current medicinal chemistry",
+    "Animal genetics"
+  ],
+  "dates": [
+    "2026 Nov 30",
+    "2026 Nov 25",
+    "2026 Nov 14",
+    "2026 Oct 22",
+    "2026 Dec"
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "gene": "KCNQ1",
+  "entrez_id": "3784",
+  "omim_diseases": [
+    {
+      "id": "ORPHA:90647",
+      "name": "Jervell and Lange-Nielsen syndrome",
+      "mondoId": "MONDO:0002441",
+      "description": null
+    },
+    {
+      "id": "OMIM:130650",
+      "name": "Beckwith-Wiedemann syndrome",
+      "mondoId": "MONDO:0007534",
+      "description": null
+    },
+    {
+      "id": "OMIM:607554",
+      "name": "Atrial fibrillation, familial, 3",
+      "mondoId": "MONDO:0011857",
+      "description": null
+    },
+    {
+      "id": "OMIM:609621",
+      "name": "Short QT syndrome 2",
+      "mondoId": "MONDO:0012313",
+      "description": null
+    },
+    {
+      "id": "OMIM:220400",
+      "name": "Jervell and Lange-Nielsen syndrome 1",
+      "mondoId": "MONDO:0024540",
+      "description": null
+    },
+    {
+      "id": "ORPHA:334",
+      "name": "Hereditary atrial fibrillation",
+      "mondoId": "MONDO:0018054",
+      "description": null
+    },
+    {
+      "id": "ORPHA:51083",
+      "name": "Congenital short QT syndrome",
+      "mondoId": "MONDO:0000453",
+      "description": null
+    },
+    {
+      "id": "OMIM:192500",
+      "name": "Long QT syndrome 1",
+      "mondoId": "MONDO:0100316",
+      "description": null
+    }
+  ],
+  "phenotypes": [
+    {
+      "id": "HP:0000006",
+      "name": "Autosomal dominant inheritance"
+    },
+    {
+      "id": "HP:0000007",
+      "name": "Autosomal recessive inheritance"
+    },
+    {
+      "id": "HP:0000028",
+      "name": "Cryptorchidism"
+    },
+    {
+      "id": "HP:0000076",
+      "name": "Vesicoureteral reflux"
+    },
+    {
+      "id": "HP:0000105",
+      "name": "Enlarged kidney"
+    },
+    {
+      "id": "HP:0000121",
+      "name": "Nephrocalcinosis"
+    },
+    {
+      "id": "HP:0000150",
+      "name": "Gonadoblastoma"
+    },
+    {
+      "id": "HP:0000158",
+      "name": "Macroglossia"
+    },
+    {
+      "id": "HP:0000239",
+      "name": "Large fontanelles"
+    },
+    {
+      "id": "HP:0000269",
+      "name": "Prominent occiput"
+    },
+    {
+      "id": "HP:0000280",
+      "name": "Coarse facial features"
+    },
+    {
+      "id": "HP:0000364",
+      "name": "Hearing abnormality"
+    },
+    {
+      "id": "HP:0000520",
+      "name": "Proptosis"
+    },
+    {
+      "id": "HP:0000787",
+      "name": "Kidney stone"
+    },
+    {
+      "id": "HP:0000803",
+      "name": "Renal cortical cysts"
+    },
+    {
+      "id": "HP:0001052",
+      "name": "Nevus flammeus"
+    },
+    {
+      "id": "HP:0001250",
+      "name": "Seizure"
+    },
+    {
+      "id": "HP:0001279",
+      "name": "Syncope"
+    },
+    {
+      "id": "HP:0001305",
+      "name": "Dandy-Walker malformation"
+    },
+    {
+      "id": "HP:0001528",
+      "name": "Hemihypertrophy"
+    },
+    {
+      "id": "HP:0001539",
+      "name": "Omphalocele"
+    },
+    {
+      "id": "HP:0001540",
+      "name": "Diastasis recti"
+    },
+    {
+      "id": "HP:0001548",
+      "name": "Overgrowth"
+    },
+    {
+      "id": "HP:0001638",
+      "name": "Cardiomyopathy"
+    },
+    {
+      "id": "HP:0001640",
+      "name": "Cardiomegaly"
+    },
+    {
+      "id": "HP:0001645",
+      "name": "Sudden cardiac death"
+    },
+    {
+      "id": "HP:0001657",
+      "name": "Prolonged QT interval"
+    },
+    {
+      "id": "HP:0001658",
+      "name": "Myocardial infarction"
+    },
+    {
+      "id": "HP:0001662",
+      "name": "Bradycardia"
+    },
+    {
+      "id": "HP:0001663",
+      "name": "Ventricular fibrillation"
+    },
+    {
+      "id": "HP:0001664",
+      "name": "Torsade de pointes"
+    },
+    {
+      "id": "HP:0001678",
+      "name": "Atrioventricular block"
+    },
+    {
+      "id": "HP:0001727",
+      "name": "Thromboembolic stroke"
+    },
+    {
+      "id": "HP:0001891",
+      "name": "Iron deficiency anemia"
+    },
+    {
+      "id": "HP:0001907",
+      "name": "Thromboembolism"
+    },
+    {
+      "id": "HP:0001962",
+      "name": "Palpitations"
+    },
+    {
+      "id": "HP:0001998",
+      "name": "Neonatal hypoglycemia"
+    },
+    {
+      "id": "HP:0002094",
+      "name": "Dyspnea"
+    },
+    {
+      "id": "HP:0002240",
+      "name": "Hepatomegaly"
+    },
+    {
+      "id": "HP:0002321",
+      "name": "Vertigo"
+    },
+    {
+      "id": "HP:0002667",
+      "name": "Nephroblastoma"
+    },
+    {
+      "id": "HP:0002884",
+      "name": "Hepatoblastoma"
+    },
+    {
+      "id": "HP:0003247",
+      "name": "Overgrowth of external genitalia"
+    },
+    {
+      "id": "HP:0003546",
+      "name": "Exercise intolerance"
+    },
+    {
+      "id": "HP:0003577",
+      "name": "Congenital onset"
+    },
+    {
+      "id": "HP:0003596",
+      "name": "Middle age onset"
+    },
+    {
+      "id": "HP:0003621",
+      "name": "Juvenile onset"
+    },
+    {
+      "id": "HP:0004308",
+      "name": "Ventricular arrhythmia"
+    },
+    {
+      "id": "HP:0004754",
+      "name": "Permanent atrial fibrillation"
+    },
+    {
+      "id": "HP:0004757",
+      "name": "Paroxysmal atrial fibrillation"
+    },
+    {
+      "id": "HP:0005110",
+      "name": "Atrial fibrillation"
+    },
+    {
+      "id": "HP:0005184",
+      "name": "Prolonged QTc interval"
+    },
+    {
+      "id": "HP:0005487",
+      "name": "Prominent metopic ridge"
+    },
+    {
+      "id": "HP:0005616",
+      "name": "Accelerated skeletal maturation"
+    },
+    {
+      "id": "HP:0006277",
+      "name": "Pancreatic hyperplasia"
+    },
+    {
+      "id": "HP:0006744",
+      "name": "Adrenocortical carcinoma"
+    },
+    {
+      "id": "HP:0007185",
+      "name": "Loss of consciousness"
+    },
+    {
+      "id": "HP:0008186",
+      "name": "Adrenocortical cytomegaly"
+    },
+    {
+      "id": "HP:0008523",
+      "name": "Posterior helix pit"
+    },
+    {
+      "id": "HP:0008527",
+      "name": "Congenital sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0008619",
+      "name": "Bilateral sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0011462",
+      "name": "Young adult onset"
+    },
+    {
+      "id": "HP:0011463",
+      "name": "Childhood onset"
+    },
+    {
+      "id": "HP:0011476",
+      "name": "Profound sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0011675",
+      "name": "Arrhythmia"
+    },
+    {
+      "id": "HP:0011800",
+      "name": "Midface retrusion"
+    },
+    {
+      "id": "HP:0012232",
+      "name": "Shortened QT interval"
+    },
+    {
+      "id": "HP:0012378",
+      "name": "Fatigue"
+    },
+    {
+      "id": "HP:0030973",
+      "name": "Postexertional symptom exacerbation"
+    },
+    {
+      "id": "HP:0032165",
+      "name": "Placental mesenchymal dysplasia"
+    },
+    {
+      "id": "HP:0100749",
+      "name": "Chest pain"
+    }
+  ],
+  "omim_ids": "OMIM:130650;OMIM:607554;OMIM:609621;OMIM:220400;OMIM:192500",
+  "hpo_ids": "HP:0000006;HP:0000007;HP:0000028;HP:0000076;HP:0000105;HP:0000121;HP:0000150;HP:0000158;HP:0000239;HP:0000269;HP:0000280;HP:0000364;HP:0000520;HP:0000787;HP:0000803;HP:0001052;HP:0001250;HP:0001279;HP:0001305;HP:0001528;HP:0001539;HP:0001540;HP:0001548;HP:0001638;HP:0001640;HP:0001645;HP:0001657;HP:0001658;HP:0001662;HP:0001663;HP:0001664;HP:0001678;HP:0001727;HP:0001891;HP:0001907;HP:0001962;HP:0001998;HP:0002094;HP:0002240;HP:0002321;HP:0002667;HP:0002884;HP:0003247;HP:0003546;HP:0003577;HP:0003596;HP:0003621;HP:0004308;HP:0004754;HP:0004757;HP:0005110;HP:0005184;HP:0005487;HP:0005616;HP:0006277;HP:0006744;HP:0007185;HP:0008186;HP:0008523;HP:0008527;HP:0008619;HP:0011462;HP:0011463;HP:0011476;HP:0011675;HP:0011800;HP:0012232;HP:0012378;HP:0030973;HP:0032165;HP:0100749",
+  "error": ""
+}

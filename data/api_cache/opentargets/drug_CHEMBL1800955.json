@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL1800955",
+  "name": "OMECAMTIV MECARBIL",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Cardiac myosin activator",
+      "actionType": "ACTIVATOR"
+    }
+  ]
+}

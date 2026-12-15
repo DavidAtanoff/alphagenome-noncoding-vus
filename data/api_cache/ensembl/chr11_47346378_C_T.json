@@ -1,0 +1,36 @@
+[
+  {
+    "start": 47346369,
+    "source": "dbSNP",
+    "clinical_significance": [],
+    "id": "rs1185423991",
+    "alleles": [
+      "CCCTGTGTCCC",
+      "C"
+    ],
+    "assembly_name": "GRCh38",
+    "strand": 1,
+    "consequence_type": "splice_acceptor_variant",
+    "end": 47346379,
+    "seq_region_name": "11",
+    "feature_type": "variation"
+  },
+  {
+    "assembly_name": "GRCh38",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "strand": 1,
+    "consequence_type": "splice_region_variant",
+    "start": 47346378,
+    "source": "dbSNP",
+    "clinical_significance": [
+      "likely pathogenic"
+    ],
+    "id": "rs1468812059",
+    "feature_type": "variation",
+    "end": 47346378,
+    "seq_region_name": "11"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "gene": "RYR2",
+  "ensembl_id": "ENSG00000198626",
+  "approved_symbol": "RYR2",
+  "approved_name": "ryanodine receptor 2",
+  "biotype": "protein_coding",
+  "function": "Cytosolic calcium-activated calcium channel that mediates the release of Ca(2+) from the sarcoplasmic reticulum into the cytosol and thereby plays a key role in triggering cardiac muscle contraction. Aberrant channel activation can lead to cardiac arrhythmia. In cardiac myocytes, calcium release is triggered by increased Ca(2+) cytosolic levels due to activation of the L-type calcium channel CACNA1C. The calcium channel activity is modulated by formation of heterotetramers with RYR3. Required for cellular calcium ion homeostasis. Required for embryonic heart development. {ECO:0000269|PubMed:10",
+  "disease_count": 1050,
+  "top_diseases": [
+    {
+      "id": "MONDO_0011484",
+      "name": "catecholaminergic polymorphic ventricular tachycardia 1",
+      "score": 0.8327502466591321
+    },
+    {
+      "id": "MONDO_0020745",
+      "name": "ventricular arrhythmias due to cardiac ryanodine receptor calcium release deficiency syndrome",
+      "score": 0.7391888455230062
+    },
+    {
+      "id": "MONDO_0017990",
+      "name": "catecholaminergic polymorphic ventricular tachycardia",
+      "score": 0.7314242516653164
+    },
+    {
+      "id": "MONDO_0016587",
+      "name": "arrhythmogenic right ventricular cardiomyopathy",
+      "score": 0.661693650705632
+    },
+    {
+      "id": "HP_0001626",
+      "name": "Abnormality of the cardiovascular system",
+      "score": 0.5496411091615212
+    },
+    {
+      "id": "MONDO_0004994",
+      "name": "cardiomyopathy",
+      "score": 0.5493480899009607
+    },
+    {
+      "id": "HP_0000924",
+      "name": "Abnormality of the skeletal system",
+      "score": 0.4548619009624144
+    },
+    {
+      "id": "HP_0001657",
+      "name": "Prolonged QT interval",
+      "score": 0.4480662040306513
+    },
+    {
+      "id": "EFO_0009959",
+      "name": "diverticular disease",
+      "score": 0.4414816612021715
+    },
+    {
+      "id": "EFO_0005670",
+      "name": "smoking initiation",
+      "score": 0.4291028180010105
+    }
+  ],
+  "drug_count": 0,
+  "drug_candidates": [],
+  "error": ""
+}

@@ -1,0 +1,32 @@
+{
+  "query": "(\"PRPH2\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (retinal OR retina OR Stargardt OR \"cone-rod\" OR retinitis OR Usher OR Leber OR macular OR ocular)",
+  "count": 32,
+  "pmids": [
+    "41764073",
+    "41210588",
+    "41047250",
+    "40880019",
+    "39908130"
+  ],
+  "titles": [
+    "Exogenous photoreceptor-specific N-glycosylated PROM1 rescues retinal degeneration in patient and mouse models.",
+    "Prime editing for the investigation of aberrant splicing defect associated with a pathogenic PRPH2 variant.",
+    "Long-read sequencing uncovers novel pathogenic duplications in the PRPH2 gene in patients with macular dystrophy.",
+    "Genetic and bioinformatic analysis of RHO and PRPH2 variants in north Indian retinitis pigmentosa\u00a0patients.",
+    "Characterizing the Genetic Basis for Inherited Retinal Disease: Lessons Learned From the Foundation Fighting Blindness Clinical Consortium's Gene Poll."
+  ],
+  "journals": [
+    "Molecular therapy : the journal of the American Society of Gene Therapy",
+    "Molecular therapy. Nucleic acids",
+    "Ophthalmic genetics",
+    "Japanese journal of ophthalmology",
+    "Investigative ophthalmology & visual science"
+  ],
+  "dates": [
+    "2026 Jun 3",
+    "2025 Dec 9",
+    "2026 Feb",
+    "2026 Mar",
+    "2025 Feb 3"
+  ]
+}

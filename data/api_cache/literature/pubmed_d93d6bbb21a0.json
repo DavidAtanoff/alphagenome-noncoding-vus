@@ -1,0 +1,32 @@
+{
+  "query": "(\"PKP2\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (cardiomyopathy OR arrhythmia)",
+  "count": 42,
+  "pmids": [
+    "42283673",
+    "41906570",
+    "41535644",
+    "40736537",
+    "40236443"
+  ],
+  "titles": [
+    "Reclassification of Exercise-Induced Arrhythmogenic Cardiomyopathy: Detection of a Pathogenic PKP2 Variant in a Male Athlete.",
+    "Arrhythmogenic Cardiomyopathy: Exercise and Divergent Phenotypes in a Family With a Pathogenic PKP2 Variant.",
+    "Novel PKP2 compound heterozygous mutations causing neonatal early-onset arrhythmogenic cardiomyopathy: insights into the synergistic pathogenicity of biallelic inactivation.",
+    "Genomic and molecular evidence that the LncRNA DSP-AS1 modulates desmoplakin expression.",
+    "Genomic and molecular evidence that the lncRNA DSP-AS1 modulates Desmoplakin expression."
+  ],
+  "journals": [
+    "JACC. Case reports",
+    "JACC. Case reports",
+    "Functional & integrative genomics",
+    "Human genetics",
+    "medRxiv : the preprint server for health sciences"
+  ],
+  "dates": [
+    "2026 Jul 15",
+    "2026 Mar 25",
+    "2026 Jan 15",
+    "2025 Aug",
+    "2025 Mar 31"
+  ]
+}

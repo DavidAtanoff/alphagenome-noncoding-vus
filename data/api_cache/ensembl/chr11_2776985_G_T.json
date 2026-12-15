@@ -1,0 +1,69 @@
+[
+  {
+    "strand": 1,
+    "start": 2776985,
+    "id": "rs397508098",
+    "consequence_type": "splice_acceptor_variant",
+    "source": "dbSNP",
+    "clinical_significance": [
+      "not provided"
+    ],
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "end": 2776985,
+    "seq_region_name": "11",
+    "assembly_name": "GRCh38",
+    "feature_type": "variation"
+  },
+  {
+    "alleles": [
+      "HGMD_MUTATION"
+    ],
+    "clinical_significance": [],
+    "end": 2776985,
+    "feature_type": "variation",
+    "seq_region_name": "11",
+    "assembly_name": "GRCh38",
+    "start": 2776985,
+    "strand": 1,
+    "id": "CS003072",
+    "consequence_type": "splice_acceptor_variant",
+    "source": "HGMD-PUBLIC"
+  },
+  {
+    "alleles": [
+      "HGMD_MUTATION"
+    ],
+    "clinical_significance": [],
+    "feature_type": "variation",
+    "seq_region_name": "11",
+    "assembly_name": "GRCh38",
+    "end": 2776985,
+    "id": "CS097244",
+    "start": 2776985,
+    "strand": 1,
+    "source": "HGMD-PUBLIC",
+    "consequence_type": "splice_acceptor_variant"
+  },
+  {
+    "consequence_type": "splice_acceptor_variant",
+    "source": "dbSNP",
+    "id": "rs794728562",
+    "start": 2776985,
+    "strand": 1,
+    "feature_type": "variation",
+    "seq_region_name": "11",
+    "assembly_name": "GRCh38",
+    "end": 2776986,
+    "alleles": [
+      "GG",
+      "G"
+    ],
+    "clinical_significance": [
+      "likely pathogenic",
+      "pathogenic"
+    ]
+  }
+]

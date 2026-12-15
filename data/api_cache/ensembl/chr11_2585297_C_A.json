@@ -1,0 +1,20 @@
+[
+  {
+    "consequence_type": "stop_gained",
+    "seq_region_name": "11",
+    "feature_type": "variation",
+    "clinical_significance": [
+      "likely pathogenic"
+    ],
+    "start": 2585297,
+    "id": "rs1564825392",
+    "strand": 1,
+    "assembly_name": "GRCh38",
+    "alleles": [
+      "C",
+      "A"
+    ],
+    "source": "dbSNP",
+    "end": 2585297
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "query": "\"rs267607543\" OR \"chr1:156137033\" OR \"c.1488+5G>T\"",
+  "count": 11548468,
+  "pmids": [
+    "43192035",
+    "43192012",
+    "43191982",
+    "43191962",
+    "43191933"
+  ],
+  "titles": [
+    "RegSDE-Comm: Neural Stochastic Differential Equation-Based Dynamic Spatial Accessibility Modeling for Spatial Cell-Cell Communication Inference.",
+    "TEMPO: Order-Aware Temporal Memory and Progressive Multi-scale Fusion for Medical Time Series Classification.",
+    "Background-free and laser-ionization minimized single-shot fs-EFISH in luminous pulsed plasmas.",
+    "Universal modal-noise limit for multimode photonic systems.",
+    "One-Year Cerebral Atrophy Progression in Patients With Dutch-Type Hereditary and Sporadic Cerebral Amyloid Angiopathy."
+  ],
+  "journals": [
+    "IEEE transactions on neural networks and learning systems",
+    "IEEE journal of biomedical and health informatics",
+    "Optics letters",
+    "Optics letters",
+    "Neurology"
+  ],
+  "dates": [
+    "2026 Dec 15",
+    "2026 Dec 15",
+    "2026 Dec 15",
+    "2026 Dec 15",
+    "2027 Jan 12"
+  ]
+}

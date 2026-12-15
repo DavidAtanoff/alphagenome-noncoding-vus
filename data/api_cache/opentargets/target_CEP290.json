@@ -1,0 +1,71 @@
+{
+  "gene": "CEP290",
+  "ensembl_id": "ENSG00000198707",
+  "approved_symbol": "CEP290",
+  "approved_name": "centrosomal protein 290",
+  "biotype": "protein_coding",
+  "function": "Involved in early and late steps in cilia formation. Its association with CCP110 is required for inhibition of primary cilia formation by CCP110 (PubMed:18694559). May play a role in early ciliogenesis in the disappearance of centriolar satellites and in the transition of primary ciliar vesicles (PCVs) to capped ciliary vesicles (CCVs). Required for the centrosomal recruitment of RAB8A and for the targeting of centriole satellite proteins to centrosomes such as of PCM1 (PubMed:24421332). Required for the correct localization of ciliary and phototransduction proteins in retinal photoreceptor ce",
+  "disease_count": 1208,
+  "top_diseases": [
+    {
+      "id": "MONDO_0012432",
+      "name": "Joubert syndrome 5",
+      "score": 0.8240660897041109
+    },
+    {
+      "id": "MONDO_0012723",
+      "name": "Leber congenital amaurosis 10",
+      "score": 0.8106468852021123
+    },
+    {
+      "id": "MONDO_0012433",
+      "name": "Senior-Loken syndrome 6",
+      "score": 0.8077953673835939
+    },
+    {
+      "id": "MONDO_0012626",
+      "name": "Meckel syndrome, type 4",
+      "score": 0.8017059531222983
+    },
+    {
+      "id": "MONDO_0018998",
+      "name": "Leber congenital amaurosis",
+      "score": 0.7749259948132351
+    },
+    {
+      "id": "MONDO_0018921",
+      "name": "Meckel syndrome",
+      "score": 0.7674133029739664
+    },
+    {
+      "id": "MONDO_0014442",
+      "name": "Bardet-Biedl syndrome 14",
+      "score": 0.7560327029157249
+    },
+    {
+      "id": "MONDO_0018772",
+      "name": "Joubert syndrome",
+      "score": 0.7511088932380375
+    },
+    {
+      "id": "MONDO_0017842",
+      "name": "Senior-Loken syndrome",
+      "score": 0.6812050729132106
+    },
+    {
+      "id": "MONDO_0009480",
+      "name": "Joubert syndrome with oculorenal defect",
+      "score": 0.678991431936394
+    }
+  ],
+  "drug_count": 1,
+  "drug_candidates": [
+    {
+      "drug_id": "CHEMBL4594497",
+      "drug_name": "SEPOFARSEN",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    }
+  ],
+  "error": ""
+}

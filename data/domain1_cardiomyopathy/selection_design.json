@@ -1,0 +1,175 @@
+{
+  "calibration": [
+    {
+      "gene": "MYBPC3",
+      "stage": "positive",
+      "parsed": 64,
+      "selected": 2
+    },
+    {
+      "gene": "MYH7",
+      "stage": "positive",
+      "parsed": 16,
+      "selected": 2
+    },
+    {
+      "gene": "LMNA",
+      "stage": "positive",
+      "parsed": 31,
+      "selected": 2
+    },
+    {
+      "gene": "SCN5A",
+      "stage": "positive",
+      "parsed": 49,
+      "selected": 2
+    },
+    {
+      "gene": "KCNQ1",
+      "stage": "positive",
+      "parsed": 20,
+      "selected": 2
+    },
+    {
+      "gene": "KCNH2",
+      "stage": "positive",
+      "parsed": 34,
+      "selected": 2
+    },
+    {
+      "gene": "RYR2",
+      "stage": "positive",
+      "note": "no parsed P/LP noncoding SNV"
+    },
+    {
+      "gene": "PKP2",
+      "stage": "positive",
+      "parsed": 37,
+      "selected": 2
+    },
+    {
+      "gene": "MYBPC3",
+      "stage": "benign",
+      "pool_queried": 12,
+      "rare_pool": 12,
+      "selected": 2,
+      "selected_afs": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "gene": "MYH7",
+      "stage": "benign",
+      "pool_queried": 12,
+      "rare_pool": 12,
+      "selected": 2,
+      "selected_afs": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "gene": "LMNA",
+      "stage": "benign",
+      "pool_queried": 12,
+      "rare_pool": 11,
+      "selected": 2,
+      "selected_afs": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "gene": "SCN5A",
+      "stage": "benign",
+      "pool_queried": 12,
+      "rare_pool": 12,
+      "selected": 2,
+      "selected_afs": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "gene": "KCNQ1",
+      "stage": "benign",
+      "pool_queried": 12,
+      "rare_pool": 12,
+      "selected": 2,
+      "selected_afs": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "gene": "KCNH2",
+      "stage": "benign",
+      "pool_queried": 12,
+      "rare_pool": 12,
+      "selected": 2,
+      "selected_afs": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "gene": "RYR2",
+      "stage": "benign",
+      "note": "skipped: no matched pathogenic controls"
+    },
+    {
+      "gene": "PKP2",
+      "stage": "benign",
+      "pool_queried": 12,
+      "rare_pool": 12,
+      "selected": 2,
+      "selected_afs": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "vus": [
+    {
+      "gene": "MYBPC3",
+      "parsed_total": 30,
+      "selected": 30
+    },
+    {
+      "gene": "MYH7",
+      "parsed_total": 30,
+      "selected": 30
+    },
+    {
+      "gene": "LMNA",
+      "parsed_total": 21,
+      "selected": 21
+    },
+    {
+      "gene": "SCN5A",
+      "parsed_total": 24,
+      "selected": 24
+    },
+    {
+      "gene": "KCNQ1",
+      "parsed_total": 19,
+      "selected": 19
+    },
+    {
+      "gene": "KCNH2",
+      "parsed_total": 27,
+      "selected": 27
+    },
+    {
+      "gene": "RYR2",
+      "parsed_total": 30,
+      "selected": 30
+    },
+    {
+      "gene": "PKP2",
+      "parsed_total": 18,
+      "selected": 18
+    }
+  ]
+}

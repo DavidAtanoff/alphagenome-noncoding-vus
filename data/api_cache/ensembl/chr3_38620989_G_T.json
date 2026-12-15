@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rs41311081",
+    "clinical_significance": [
+      "benign"
+    ],
+    "source": "dbSNP",
+    "start": 38620989,
+    "consequence_type": "intron_variant",
+    "assembly_name": "GRCh38",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "strand": 1,
+    "seq_region_name": "3",
+    "end": 38620989,
+    "feature_type": "variation"
+  }
+]

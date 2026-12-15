@@ -1,0 +1,54 @@
+[
+  {
+    "clinical_significance": [
+      "likely pathogenic",
+      "pathogenic"
+    ],
+    "id": "rs794728464",
+    "start": 150947513,
+    "source": "dbSNP",
+    "consequence_type": "splice_region_variant",
+    "strand": 1,
+    "alleles": [
+      "GCCTGC",
+      "GCCTGCCTGC"
+    ],
+    "assembly_name": "GRCh38",
+    "seq_region_name": "7",
+    "end": 150947518,
+    "feature_type": "variation"
+  },
+  {
+    "source": "dbSNP",
+    "start": 150947517,
+    "id": "rs1800949012",
+    "clinical_significance": [
+      "pathogenic"
+    ],
+    "strand": 1,
+    "alleles": [
+      "G",
+      "C"
+    ],
+    "assembly_name": "GRCh38",
+    "consequence_type": "splice_region_variant",
+    "end": 150947517,
+    "seq_region_name": "7",
+    "feature_type": "variation"
+  },
+  {
+    "end": 150947517,
+    "seq_region_name": "7",
+    "feature_type": "variation",
+    "start": 150947517,
+    "source": "HGMD-PUBLIC",
+    "clinical_significance": [],
+    "id": "CS168468",
+    "assembly_name": "GRCh38",
+    "alleles": [
+      "HGMD_MUTATION"
+    ],
+    "strand": 1,
+    "consequence_type": "splice_region_variant"
+  }
+]

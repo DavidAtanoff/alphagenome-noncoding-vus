@@ -1,0 +1,19 @@
+{
+  "drug_id": "CHEMBL471",
+  "name": "SOTALOL",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Beta-1 adrenergic receptor antagonist",
+      "actionType": "ANTAGONIST"
+    },
+    {
+      "mechanismOfAction": "HERG blocker",
+      "actionType": "BLOCKER"
+    },
+    {
+      "mechanismOfAction": "Beta-2 adrenergic receptor antagonist",
+      "actionType": "ANTAGONIST"
+    }
+  ]
+}

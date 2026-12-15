@@ -1,0 +1,38 @@
+[
+  {
+    "consequence_type": "splice_acceptor_variant",
+    "seq_region_name": "1",
+    "clinical_significance": [
+      "pathogenic"
+    ],
+    "feature_type": "variation",
+    "id": "rs1660844326",
+    "start": 94051671,
+    "strand": 1,
+    "assembly_name": "GRCh38",
+    "end": 94051863,
+    "alleles": [
+      "TACCAAGGAAGTGGGGTTCCATAGTCTCCTAAAAATAGAGACAAATAAACAGAGAAAGTCGAAGGAGTCTCCCTATCCTACCTTACCGCAGTTCTATAAGATCTAGAGTTTATTTACCTGAACCTCAAATTGTAACTATAGATATTTGCAGTTATTATTACATGGCTATTCTCAGGCTCCCAGAAAGACTACC",
+      "TACC"
+    ],
+    "source": "dbSNP"
+  },
+  {
+    "assembly_name": "GRCh38",
+    "strand": 1,
+    "end": 94051699,
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "source": "dbSNP",
+    "clinical_significance": [
+      "likely pathogenic"
+    ],
+    "feature_type": "variation",
+    "id": "rs1660845664",
+    "start": 94051699,
+    "consequence_type": "splice_acceptor_variant",
+    "seq_region_name": "1"
+  }
+]

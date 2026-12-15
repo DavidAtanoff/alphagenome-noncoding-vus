@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL1200728",
+  "name": "GUANIDINE HYDROCHLORIDE",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "query": "\"chr1:237759854\" OR \"c.11402+2T>G\"",
+  "count": 2133163,
+  "pmids": [
+    "43192059",
+    "43192041",
+    "43192027",
+    "43192012",
+    "43192001"
+  ],
+  "titles": [
+    "Ecological Momentary Interventions Targeting 24-Hour Movement Behaviors in Adolescents: Systematic Review and Meta-Analysis.",
+    "Characterizing exposure to particulate matter and terpenes during cannabis production.",
+    "Unified Relational Graph Learning for Molecular Representation under Property Cliffs.",
+    "TEMPO: Order-Aware Temporal Memory and Progressive Multi-scale Fusion for Medical Time Series Classification.",
+    "Mobile Health Applications for Tobacco Use Treatment: Systematic Search and Quality Evaluation."
+  ],
+  "journals": [
+    "Journal of medical Internet research",
+    "Journal of occupational and environmental hygiene",
+    "IEEE transactions on pattern analysis and machine intelligence",
+    "IEEE journal of biomedical and health informatics",
+    "JMIR mHealth and uHealth"
+  ],
+  "dates": [
+    "2026 Dec 15",
+    "2026 Dec 15",
+    "2026 Dec 15",
+    "2026 Dec 15",
+    "2026 Dec 15"
+  ]
+}

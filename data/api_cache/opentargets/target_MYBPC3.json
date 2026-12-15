@@ -1,0 +1,64 @@
+{
+  "gene": "MYBPC3",
+  "ensembl_id": "ENSG00000134571",
+  "approved_symbol": "MYBPC3",
+  "approved_name": "myosin binding protein C3",
+  "biotype": "protein_coding",
+  "function": "Thick filament-associated protein located in the crossbridge region of vertebrate striated muscle a bands. In vitro it binds MHC, F- actin and native thin filaments, and modifies the activity of actin- activated myosin ATPase. It may modulate muscle contraction or may play a more structural role.",
+  "disease_count": 904,
+  "top_diseases": [
+    {
+      "id": "MONDO_0005045",
+      "name": "hypertrophic cardiomyopathy",
+      "score": 0.8481680730045138
+    },
+    {
+      "id": "MONDO_0007268",
+      "name": "hypertrophic cardiomyopathy 4",
+      "score": 0.8450800480400812
+    },
+    {
+      "id": "MONDO_0014163",
+      "name": "left ventricular noncompaction 10",
+      "score": 0.7973406266224615
+    },
+    {
+      "id": "MONDO_0004994",
+      "name": "cardiomyopathy",
+      "score": 0.7899122113427203
+    },
+    {
+      "id": "MONDO_0800368",
+      "name": "cardiomyopathy, dilated, 1MM",
+      "score": 0.7407766212336492
+    },
+    {
+      "id": "Orphanet_99739",
+      "name": "Rare familial disorder with hypertrophic cardiomyopathy",
+      "score": 0.7029795963507972
+    },
+    {
+      "id": "MONDO_0018901",
+      "name": "left ventricular noncompaction",
+      "score": 0.6641308402466737
+    },
+    {
+      "id": "MONDO_0700335",
+      "name": "familial isolated dilated cardiomyopathy",
+      "score": 0.6443298726083209
+    },
+    {
+      "id": "MONDO_0005021",
+      "name": "dilated cardiomyopathy",
+      "score": 0.5947841577398285
+    },
+    {
+      "id": "MONDO_0004981",
+      "name": "atrial fibrillation",
+      "score": 0.5943794615194917
+    }
+  ],
+  "drug_count": 0,
+  "drug_candidates": [],
+  "error": ""
+}

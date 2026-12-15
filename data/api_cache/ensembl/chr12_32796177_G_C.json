@@ -1,0 +1,35 @@
+[
+  {
+    "start": 32796177,
+    "strand": 1,
+    "id": "rs1199142919",
+    "source": "dbSNP",
+    "consequence_type": "stop_gained",
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "clinical_significance": [
+      "pathogenic"
+    ],
+    "end": 32796177,
+    "feature_type": "variation",
+    "assembly_name": "GRCh38",
+    "seq_region_name": "12"
+  },
+  {
+    "alleles": [
+      "HGMD_MUTATION"
+    ],
+    "clinical_significance": [],
+    "end": 32796177,
+    "feature_type": "variation",
+    "seq_region_name": "12",
+    "assembly_name": "GRCh38",
+    "strand": 1,
+    "start": 32796177,
+    "id": "CM061175",
+    "consequence_type": "coding_sequence_variant",
+    "source": "HGMD-PUBLIC"
+  }
+]

@@ -1,0 +1,669 @@
+{
+  "gene": "MYH7",
+  "entrez_id": "4625",
+  "omim_diseases": [
+    {
+      "id": "ORPHA:324604",
+      "name": "Classic multiminicore myopathy",
+      "mondoId": "MONDO:0017939",
+      "description": null
+    },
+    {
+      "id": "ORPHA:59135",
+      "name": "Laing distal myopathy",
+      "mondoId": "MONDO:0008050",
+      "description": null
+    },
+    {
+      "id": "OMIM:613426",
+      "name": "Cardiomyopathy, dilated, 1S",
+      "mondoId": "MONDO:0013262",
+      "description": null
+    },
+    {
+      "id": "OMIM:160500",
+      "name": "Myopathy, distal, 1",
+      "mondoId": "MONDO:0008050",
+      "description": null
+    },
+    {
+      "id": "ORPHA:1880",
+      "name": "Ebstein malformation of the tricuspid valve",
+      "mondoId": "MONDO:0009144",
+      "description": null
+    },
+    {
+      "id": "OMIM:255160",
+      "name": "Myopathy, myosin storage, autosomal recessive",
+      "mondoId": "MONDO:0009708",
+      "description": null
+    },
+    {
+      "id": "OMIM:192600",
+      "name": "Cardiomyopathy, familial hypertrophic 1",
+      "mondoId": "MONDO:0008647",
+      "description": null
+    },
+    {
+      "id": "ORPHA:154",
+      "name": "Familial isolated dilated cardiomyopathy",
+      "mondoId": "MONDO:0700335",
+      "description": null
+    },
+    {
+      "id": "OMIM:608358",
+      "name": "Congenital myopathy 7A, myosin storage, autosomal dominant",
+      "mondoId": "MONDO:0008409",
+      "description": null
+    }
+  ],
+  "phenotypes": [
+    {
+      "id": "HP:0000006",
+      "name": "Autosomal dominant inheritance"
+    },
+    {
+      "id": "HP:0000007",
+      "name": "Autosomal recessive inheritance"
+    },
+    {
+      "id": "HP:0000218",
+      "name": "High palate"
+    },
+    {
+      "id": "HP:0000303",
+      "name": "Mandibular prognathia"
+    },
+    {
+      "id": "HP:0000308",
+      "name": "Microretrognathia"
+    },
+    {
+      "id": "HP:0000407",
+      "name": "Sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0000467",
+      "name": "Neck muscle weakness"
+    },
+    {
+      "id": "HP:0000961",
+      "name": "Cyanosis"
+    },
+    {
+      "id": "HP:0000969",
+      "name": "Edema"
+    },
+    {
+      "id": "HP:0001195",
+      "name": "Single umbilical artery"
+    },
+    {
+      "id": "HP:0001265",
+      "name": "Hyporeflexia"
+    },
+    {
+      "id": "HP:0001288",
+      "name": "Gait disturbance"
+    },
+    {
+      "id": "HP:0001290",
+      "name": "Generalized hypotonia"
+    },
+    {
+      "id": "HP:0001297",
+      "name": "Stroke"
+    },
+    {
+      "id": "HP:0001324",
+      "name": "Muscle weakness"
+    },
+    {
+      "id": "HP:0001385",
+      "name": "Hip dysplasia"
+    },
+    {
+      "id": "HP:0001430",
+      "name": "Abnormal calf musculature morphology"
+    },
+    {
+      "id": "HP:0001508",
+      "name": "Failure to thrive"
+    },
+    {
+      "id": "HP:0001620",
+      "name": "Abnormally high-pitched voice"
+    },
+    {
+      "id": "HP:0001622",
+      "name": "Premature birth"
+    },
+    {
+      "id": "HP:0001631",
+      "name": "Atrial septal defect"
+    },
+    {
+      "id": "HP:0001634",
+      "name": "Mitral valve prolapse"
+    },
+    {
+      "id": "HP:0001635",
+      "name": "Congestive heart failure"
+    },
+    {
+      "id": "HP:0001639",
+      "name": "Hypertrophic cardiomyopathy"
+    },
+    {
+      "id": "HP:0001643",
+      "name": "Patent ductus arteriosus"
+    },
+    {
+      "id": "HP:0001644",
+      "name": "Dilated cardiomyopathy"
+    },
+    {
+      "id": "HP:0001645",
+      "name": "Sudden cardiac death"
+    },
+    {
+      "id": "HP:0001647",
+      "name": "Bicuspid aortic valve"
+    },
+    {
+      "id": "HP:0001653",
+      "name": "Mitral regurgitation"
+    },
+    {
+      "id": "HP:0001658",
+      "name": "Myocardial infarction"
+    },
+    {
+      "id": "HP:0001667",
+      "name": "Right ventricular hypertrophy"
+    },
+    {
+      "id": "HP:0001670",
+      "name": "Asymmetric septal hypertrophy"
+    },
+    {
+      "id": "HP:0001671",
+      "name": "Abnormal cardiac septum morphology"
+    },
+    {
+      "id": "HP:0001680",
+      "name": "Coarctation of aorta"
+    },
+    {
+      "id": "HP:0001682",
+      "name": "Subvalvular aortic stenosis"
+    },
+    {
+      "id": "HP:0001699",
+      "name": "Sudden death"
+    },
+    {
+      "id": "HP:0001708",
+      "name": "Right ventricular failure"
+    },
+    {
+      "id": "HP:0001727",
+      "name": "Thromboembolic stroke"
+    },
+    {
+      "id": "HP:0001761",
+      "name": "Pes cavus"
+    },
+    {
+      "id": "HP:0001763",
+      "name": "Pes planus"
+    },
+    {
+      "id": "HP:0001962",
+      "name": "Palpitations"
+    },
+    {
+      "id": "HP:0002058",
+      "name": "Myopathic facies"
+    },
+    {
+      "id": "HP:0002091",
+      "name": "Restrictive ventilatory defect"
+    },
+    {
+      "id": "HP:0002092",
+      "name": "Pulmonary arterial hypertension"
+    },
+    {
+      "id": "HP:0002093",
+      "name": "Respiratory insufficiency"
+    },
+    {
+      "id": "HP:0002094",
+      "name": "Dyspnea"
+    },
+    {
+      "id": "HP:0002194",
+      "name": "Delayed gross motor development"
+    },
+    {
+      "id": "HP:0002421",
+      "name": "Poor head control"
+    },
+    {
+      "id": "HP:0002460",
+      "name": "Distal muscle weakness"
+    },
+    {
+      "id": "HP:0002505",
+      "name": "Loss of ambulation"
+    },
+    {
+      "id": "HP:0002515",
+      "name": "Waddling gait"
+    },
+    {
+      "id": "HP:0002527",
+      "name": "Falls"
+    },
+    {
+      "id": "HP:0002637",
+      "name": "Cerebral ischemia"
+    },
+    {
+      "id": "HP:0002650",
+      "name": "Scoliosis"
+    },
+    {
+      "id": "HP:0002792",
+      "name": "Reduced vital capacity"
+    },
+    {
+      "id": "HP:0002828",
+      "name": "Multiple joint contractures"
+    },
+    {
+      "id": "HP:0002875",
+      "name": "Exertional dyspnea"
+    },
+    {
+      "id": "HP:0002877",
+      "name": "Nocturnal hypoventilation"
+    },
+    {
+      "id": "HP:0002938",
+      "name": "Lumbar hyperlordosis"
+    },
+    {
+      "id": "HP:0002943",
+      "name": "Thoracic scoliosis"
+    },
+    {
+      "id": "HP:0003198",
+      "name": "Myopathy"
+    },
+    {
+      "id": "HP:0003200",
+      "name": "Ragged-red muscle fibers"
+    },
+    {
+      "id": "HP:0003236",
+      "name": "Elevated circulating creatine kinase activity"
+    },
+    {
+      "id": "HP:0003306",
+      "name": "Spinal rigidity"
+    },
+    {
+      "id": "HP:0003323",
+      "name": "Progressive muscle weakness"
+    },
+    {
+      "id": "HP:0003324",
+      "name": "Generalized muscle weakness"
+    },
+    {
+      "id": "HP:0003325",
+      "name": "Limb-girdle muscle weakness"
+    },
+    {
+      "id": "HP:0003326",
+      "name": "Myalgia"
+    },
+    {
+      "id": "HP:0003327",
+      "name": "Axial muscle weakness"
+    },
+    {
+      "id": "HP:0003445",
+      "name": "EMG: neuropathic changes"
+    },
+    {
+      "id": "HP:0003457",
+      "name": "EMG abnormality"
+    },
+    {
+      "id": "HP:0003458",
+      "name": "EMG: myopathic abnormalities"
+    },
+    {
+      "id": "HP:0003547",
+      "name": "Shoulder girdle muscle weakness"
+    },
+    {
+      "id": "HP:0003551",
+      "name": "Difficulty climbing stairs"
+    },
+    {
+      "id": "HP:0003560",
+      "name": "Muscular dystrophy"
+    },
+    {
+      "id": "HP:0003581",
+      "name": "Adult onset"
+    },
+    {
+      "id": "HP:0003593",
+      "name": "Infantile onset"
+    },
+    {
+      "id": "HP:0003621",
+      "name": "Juvenile onset"
+    },
+    {
+      "id": "HP:0003677",
+      "name": "Slowly progressive"
+    },
+    {
+      "id": "HP:0003687",
+      "name": "Centrally nucleated skeletal muscle fibers"
+    },
+    {
+      "id": "HP:0003691",
+      "name": "Scapular winging"
+    },
+    {
+      "id": "HP:0003697",
+      "name": "Scapuloperoneal amyotrophy"
+    },
+    {
+      "id": "HP:0003700",
+      "name": "Generalized amyotrophy"
+    },
+    {
+      "id": "HP:0003701",
+      "name": "Proximal muscle weakness"
+    },
+    {
+      "id": "HP:0003704",
+      "name": "Scapuloperoneal weakness"
+    },
+    {
+      "id": "HP:0003707",
+      "name": "Calf muscle pseudohypertrophy"
+    },
+    {
+      "id": "HP:0003722",
+      "name": "Neck flexor weakness"
+    },
+    {
+      "id": "HP:0003724",
+      "name": "Shoulder girdle muscle atrophy"
+    },
+    {
+      "id": "HP:0003749",
+      "name": "Pelvic girdle muscle weakness"
+    },
+    {
+      "id": "HP:0003789",
+      "name": "Minicore myopathy"
+    },
+    {
+      "id": "HP:0003803",
+      "name": "Type 1 muscle fiber predominance"
+    },
+    {
+      "id": "HP:0003805",
+      "name": "Rimmed vacuoles"
+    },
+    {
+      "id": "HP:0004306",
+      "name": "Abnormal endocardium morphology"
+    },
+    {
+      "id": "HP:0004308",
+      "name": "Ventricular arrhythmia"
+    },
+    {
+      "id": "HP:0004322",
+      "name": "Short stature"
+    },
+    {
+      "id": "HP:0004420",
+      "name": "Arterial thrombosis"
+    },
+    {
+      "id": "HP:0004696",
+      "name": "Talipes cavus equinovarus"
+    },
+    {
+      "id": "HP:0004756",
+      "name": "Ventricular tachycardia"
+    },
+    {
+      "id": "HP:0004889",
+      "name": "Intermittent episodes of respiratory insufficiency due to muscle weakness"
+    },
+    {
+      "id": "HP:0004971",
+      "name": "Pulmonary artery hypoplasia"
+    },
+    {
+      "id": "HP:0005110",
+      "name": "Atrial fibrillation"
+    },
+    {
+      "id": "HP:0005180",
+      "name": "Tricuspid regurgitation"
+    },
+    {
+      "id": "HP:0005991",
+      "name": "Limited neck flexion"
+    },
+    {
+      "id": "HP:0007126",
+      "name": "Proximal amyotrophy"
+    },
+    {
+      "id": "HP:0008180",
+      "name": "Mildly elevated creatine kinase"
+    },
+    {
+      "id": "HP:0008316",
+      "name": "Abnormal mitochondria in muscle tissue"
+    },
+    {
+      "id": "HP:0008981",
+      "name": "Calf muscle hypertrophy"
+    },
+    {
+      "id": "HP:0008994",
+      "name": "Proximal lower limb muscle weakness"
+    },
+    {
+      "id": "HP:0009027",
+      "name": "Foot dorsiflexor weakness"
+    },
+    {
+      "id": "HP:0009031",
+      "name": "Amyotrophy of ankle musculature"
+    },
+    {
+      "id": "HP:0009046",
+      "name": "Difficulty running"
+    },
+    {
+      "id": "HP:0009053",
+      "name": "Distal lower limb muscle weakness"
+    },
+    {
+      "id": "HP:0009055",
+      "name": "Generalized limb muscle atrophy"
+    },
+    {
+      "id": "HP:0009058",
+      "name": "Increased muscle lipid content"
+    },
+    {
+      "id": "HP:0009077",
+      "name": "Weakness of long finger extensor muscles"
+    },
+    {
+      "id": "HP:0010316",
+      "name": "Ebstein anomaly of the tricuspid valve"
+    },
+    {
+      "id": "HP:0010628",
+      "name": "Facial palsy"
+    },
+    {
+      "id": "HP:0010741",
+      "name": "Pedal edema"
+    },
+    {
+      "id": "HP:0011399",
+      "name": "Tibialis anterior muscle atrophy"
+    },
+    {
+      "id": "HP:0011463",
+      "name": "Childhood onset"
+    },
+    {
+      "id": "HP:0011575",
+      "name": "Imperforate tricuspid valve"
+    },
+    {
+      "id": "HP:0011675",
+      "name": "Arrhythmia"
+    },
+    {
+      "id": "HP:0011682",
+      "name": "Perimembranous ventricular septal defect"
+    },
+    {
+      "id": "HP:0011703",
+      "name": "Sinus tachycardia"
+    },
+    {
+      "id": "HP:0011712",
+      "name": "Complete right bundle branch block"
+    },
+    {
+      "id": "HP:0011916",
+      "name": "Toe extensor amyotrophy"
+    },
+    {
+      "id": "HP:0012378",
+      "name": "Fatigue"
+    },
+    {
+      "id": "HP:0012418",
+      "name": "Hypoxemia"
+    },
+    {
+      "id": "HP:0012507",
+      "name": "Weakness of orbicularis oculi muscle"
+    },
+    {
+      "id": "HP:0012664",
+      "name": "Reduced left ventricular ejection fraction"
+    },
+    {
+      "id": "HP:0012764",
+      "name": "Orthopnea"
+    },
+    {
+      "id": "HP:0025169",
+      "name": "Left ventricular systolic dysfunction"
+    },
+    {
+      "id": "HP:0025710",
+      "name": "Late young adult onset"
+    },
+    {
+      "id": "HP:0030051",
+      "name": "Tip-toe gait"
+    },
+    {
+      "id": "HP:0030091",
+      "name": "Absent muscle fiber merosin"
+    },
+    {
+      "id": "HP:0030319",
+      "name": "Weakness of facial musculature"
+    },
+    {
+      "id": "HP:0030680",
+      "name": "Abnormal cardiovascular system morphology"
+    },
+    {
+      "id": "HP:0030682",
+      "name": "Left ventricular noncompaction"
+    },
+    {
+      "id": "HP:0030848",
+      "name": "Elevated jugular venous pressure"
+    },
+    {
+      "id": "HP:0031295",
+      "name": "Left atrial enlargement"
+    },
+    {
+      "id": "HP:0031329",
+      "name": "Interstitial cardiac fibrosis"
+    },
+    {
+      "id": "HP:0031659",
+      "name": "Fourth heart sound"
+    },
+    {
+      "id": "HP:0031667",
+      "name": "Holosystolic murmur"
+    },
+    {
+      "id": "HP:0033567",
+      "name": "Right axis deviation"
+    },
+    {
+      "id": "HP:0034192",
+      "name": "Pulmonary thromboembolism"
+    },
+    {
+      "id": "HP:0100295",
+      "name": "Muscle fiber atrophy"
+    },
+    {
+      "id": "HP:0100306",
+      "name": "Muscle fiber hyaline bodies"
+    },
+    {
+      "id": "HP:0100578",
+      "name": "Lipoatrophy"
+    },
+    {
+      "id": "HP:0100613",
+      "name": "Death in early adulthood"
+    },
+    {
+      "id": "HP:0100749",
+      "name": "Chest pain"
+    },
+    {
+      "id": "HP:0200128",
+      "name": "Biventricular hypertrophy"
+    }
+  ],
+  "omim_ids": "OMIM:613426;OMIM:160500;OMIM:255160;OMIM:192600;OMIM:608358",
+  "hpo_ids": "HP:0000006;HP:0000007;HP:0000218;HP:0000303;HP:0000308;HP:0000407;HP:0000467;HP:0000961;HP:0000969;HP:0001195;HP:0001265;HP:0001288;HP:0001290;HP:0001297;HP:0001324;HP:0001385;HP:0001430;HP:0001508;HP:0001620;HP:0001622;HP:0001631;HP:0001634;HP:0001635;HP:0001639;HP:0001643;HP:0001644;HP:0001645;HP:0001647;HP:0001653;HP:0001658;HP:0001667;HP:0001670;HP:0001671;HP:0001680;HP:0001682;HP:0001699;HP:0001708;HP:0001727;HP:0001761;HP:0001763;HP:0001962;HP:0002058;HP:0002091;HP:0002092;HP:0002093;HP:0002094;HP:0002194;HP:0002421;HP:0002460;HP:0002505;HP:0002515;HP:0002527;HP:0002637;HP:0002650;HP:0002792;HP:0002828;HP:0002875;HP:0002877;HP:0002938;HP:0002943;HP:0003198;HP:0003200;HP:0003236;HP:0003306;HP:0003323;HP:0003324;HP:0003325;HP:0003326;HP:0003327;HP:0003445;HP:0003457;HP:0003458;HP:0003547;HP:0003551;HP:0003560;HP:0003581;HP:0003593;HP:0003621;HP:0003677;HP:0003687;HP:0003691;HP:0003697;HP:0003700;HP:0003701;HP:0003704;HP:0003707;HP:0003722;HP:0003724;HP:0003749;HP:0003789;HP:0003803;HP:0003805;HP:0004306;HP:0004308;HP:0004322;HP:0004420;HP:0004696;HP:0004756;HP:0004889;HP:0004971;HP:0005110;HP:0005180;HP:0005991;HP:0007126;HP:0008180;HP:0008316;HP:0008981;HP:0008994;HP:0009027;HP:0009031;HP:0009046;HP:0009053;HP:0009055;HP:0009058;HP:0009077;HP:0010316;HP:0010628;HP:0010741;HP:0011399;HP:0011463;HP:0011575;HP:0011675;HP:0011682;HP:0011703;HP:0011712;HP:0011916;HP:0012378;HP:0012418;HP:0012507;HP:0012664;HP:0012764;HP:0025169;HP:0025710;HP:0030051;HP:0030091;HP:0030319;HP:0030680;HP:0030682;HP:0030848;HP:0031295;HP:0031329;HP:0031659;HP:0031667;HP:0033567;HP:0034192;HP:0100295;HP:0100306;HP:0100578;HP:0100613;HP:0100749;HP:0200128",
+  "error": ""
+}

@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL3301611",
+  "name": "AMIFAMPRIDINE PHOSPHATE",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

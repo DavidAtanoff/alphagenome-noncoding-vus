@@ -1,0 +1,551 @@
+{
+  "gene": "SCN5A",
+  "ensembl_id": "ENSG00000183873",
+  "approved_symbol": "SCN5A",
+  "approved_name": "sodium voltage-gated channel alpha subunit 5",
+  "biotype": "protein_coding",
+  "function": "Pore-forming subunit of Nav1.5, a voltage-gated sodium (Nav) channel that directly mediates the depolarizing phase of action potentials in excitable membranes (PubMed:33712541, PubMed:40768348). Navs, also called VGSCs (voltage-gated sodium channels) or VDSCs (voltage-dependent sodium channels), operate by switching between closed and open conformations depending on the voltage difference across the membrane. In the open conformation they allow Na(+) ions to selectively pass through the pore, along their electrochemical gradient (PubMed:33712541, PubMed:40768348). The influx of Na(+) ions prov",
+  "disease_count": 1341,
+  "top_diseases": [
+    {
+      "id": "MONDO_0011001",
+      "name": "Brugada syndrome 1",
+      "score": 0.8448241456694502
+    },
+    {
+      "id": "MONDO_0011377",
+      "name": "long QT syndrome 3",
+      "score": 0.8444872802359037
+    },
+    {
+      "id": "MONDO_0007240",
+      "name": "progressive familial heart block, type 1A",
+      "score": 0.8014099406134171
+    },
+    {
+      "id": "MONDO_0013530",
+      "name": "atrial fibrillation, familial, 10",
+      "score": 0.7979738765522384
+    },
+    {
+      "id": "MONDO_0015263",
+      "name": "Brugada syndrome",
+      "score": 0.7960037419965833
+    },
+    {
+      "id": "MONDO_0011003",
+      "name": "dilated cardiomyopathy 1E",
+      "score": 0.7931112678885411
+    },
+    {
+      "id": "EFO_0004269",
+      "name": "cardiac arrhythmia",
+      "score": 0.7897620388653563
+    },
+    {
+      "id": "MONDO_0004981",
+      "name": "atrial fibrillation",
+      "score": 0.7870969914510096
+    },
+    {
+      "id": "MONDO_0024562",
+      "name": "sick sinus syndrome 1",
+      "score": 0.7750354257802662
+    },
+    {
+      "id": "EFO_0005303",
+      "name": "sudden infant death syndrome",
+      "score": 0.7741684205067247
+    }
+  ],
+  "drug_count": 81,
+  "drug_candidates": [
+    {
+      "drug_id": "CHEMBL1075",
+      "drug_name": "MORICIZINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL1200334",
+      "drug_name": "MORICIZINE HYDROCHLORIDE",
+      "drug_max_stage": "PHASE_2",
+      "target_max_stage": "PHASE_2"
+    },
+    {
+      "drug_id": "CHEMBL698",
+      "drug_name": "TETRACAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL2107771",
+      "drug_name": "RALFINAMIDE",
+      "drug_max_stage": "PHASE_3",
+      "target_max_stage": "PHASE_3"
+    },
+    {
+      "drug_id": "CHEMBL2107383",
+      "drug_name": "VERNAKALANT HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1762",
+      "drug_name": "TOCAINIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL569",
+      "drug_name": "PROCAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL370805",
+      "drug_name": "COCAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1196",
+      "drug_name": "PROPARACAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1200409",
+      "drug_name": "LIDOCAINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1200841",
+      "drug_name": "PROCAINE HYDROCHLORIDE",
+      "drug_max_stage": "PHASE_3",
+      "target_max_stage": "PHASE_3"
+    },
+    {
+      "drug_id": "CHEMBL919",
+      "drug_name": "FOSPHENYTOIN SODIUM",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL315985",
+      "drug_name": "ESLICARBAZEPINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL605",
+      "drug_name": "PROCAINAMIDE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1404",
+      "drug_name": "RANOLAZINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1889140",
+      "drug_name": "ROPIVACAINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL744",
+      "drug_name": "RILUZOLE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL184412",
+      "drug_name": "DRONEDARONE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL2111112",
+      "drug_name": "VERNAKALANT",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL3545040",
+      "drug_name": "AZD7009",
+      "drug_max_stage": "PHASE_2",
+      "target_max_stage": "PHASE_2"
+    },
+    {
+      "drug_id": "CHEMBL1179047",
+      "drug_name": "CHLOROPROCAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL900",
+      "drug_name": "ORPHENADRINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL918",
+      "drug_name": "PHENACEMIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1201020",
+      "drug_name": "DISOPYRAMIDE PHOSPHATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1611",
+      "drug_name": "PHENYTOIN SODIUM",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1242",
+      "drug_name": "PHENAZOPYRIDINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL1087",
+      "drug_name": "MEPIVACAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL79",
+      "drug_name": "LIDOCAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL1201023",
+      "drug_name": "ORPHENADRINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL640",
+      "drug_name": "PROCAINAMIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL315838",
+      "drug_name": "ENCAINIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL1086",
+      "drug_name": "DIBUCAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL2107762",
+      "drug_name": "NERISPIRDINE",
+      "drug_max_stage": "PHASE_2",
+      "target_max_stage": "PHASE_2"
+    },
+    {
+      "drug_id": "CHEMBL1068",
+      "drug_name": "OXCARBAZEPINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1200606",
+      "drug_name": "MEXILETINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL856",
+      "drug_name": "PRIMIDONE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1200395",
+      "drug_name": "ORPHENADRINE CITRATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1200",
+      "drug_name": "BENOXINATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1195",
+      "drug_name": "PROPOXYCAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1200822",
+      "drug_name": "FLECAINIDE ACETATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL2106155",
+      "drug_name": "ENCAINIDE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL1201063",
+      "drug_name": "PROPAFENONE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1200437",
+      "drug_name": "QUINIDINE GLUCONATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1077896",
+      "drug_name": "ROPIVACAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1095",
+      "drug_name": "ETHOTOIN",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL108",
+      "drug_name": "CARBAMAZEPINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL631",
+      "drug_name": "PROPAFENONE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1200819",
+      "drug_name": "ARTICAINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL220492",
+      "drug_name": "TOPIRAMATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL16",
+      "drug_name": "PHENYTOIN",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1201336",
+      "drug_name": "FOSPHENYTOIN",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL3989949",
+      "drug_name": "CENOBAMATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1200478",
+      "drug_name": "DYCLONINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1200586",
+      "drug_name": "PRILOCAINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL741",
+      "drug_name": "LAMOTRIGINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1294",
+      "drug_name": "QUINIDINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL652",
+      "drug_name": "FLECAINIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1200654",
+      "drug_name": "BENOXINATE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL1093",
+      "drug_name": "ARTICAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL3678076",
+      "drug_name": "EVENAMIDE",
+      "drug_max_stage": "PHASE_3",
+      "target_max_stage": "PHASE_3"
+    },
+    {
+      "drug_id": "CHEMBL1200440",
+      "drug_name": "MEPIVACAINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_3"
+    },
+    {
+      "drug_id": "CHEMBL529437",
+      "drug_name": "COCAINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL558",
+      "drug_name": "MEXILETINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL3707183",
+      "drug_name": "QUINIDINE SULFATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL58323",
+      "drug_name": "LACOSAMIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL750",
+      "drug_name": "ZONISAMIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL492",
+      "drug_name": "ETIDOCAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1201754",
+      "drug_name": "RUFINAMIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL24072",
+      "drug_name": "PRENYLAMINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL1255654",
+      "drug_name": "TETRACAINE HYDROCHLORIDE",
+      "drug_max_stage": "PHASE_3",
+      "target_max_stage": "PHASE_3"
+    },
+    {
+      "drug_id": "CHEMBL1197",
+      "drug_name": "HEXYLCAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL861",
+      "drug_name": "MEPHENYTOIN",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1201217",
+      "drug_name": "DYCLONINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1194",
+      "drug_name": "PRILOCAINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL3545169",
+      "drug_name": "AZD1305",
+      "drug_max_stage": "PHASE_2",
+      "target_max_stage": "PHASE_2"
+    },
+    {
+      "drug_id": "CHEMBL1201729",
+      "drug_name": "DRONEDARONE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1201242",
+      "drug_name": "INDECAINIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL87992",
+      "drug_name": "ESLICARBAZEPINE ACETATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL1200464",
+      "drug_name": "PROPARACAINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_3"
+    },
+    {
+      "drug_id": "CHEMBL3545209",
+      "drug_name": "NKTR-171",
+      "drug_max_stage": "IND",
+      "target_max_stage": "IND"
+    },
+    {
+      "drug_id": "CHEMBL517",
+      "drug_name": "DISOPYRAMIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    }
+  ],
+  "error": ""
+}

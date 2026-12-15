@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL473",
+  "name": "DOFETILIDE",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "HERG blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "query": "(\"KCNQ1\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (cardiomyopathy OR arrhythmia)",
+  "count": 123,
+  "pmids": [
+    "43174444",
+    "43140652",
+    "42619934",
+    "42134106",
+    "42126717"
+  ],
+  "titles": [
+    "Long QT Syndrome Type 1 in a Patient with Ischaemic Cardiomyopathy: Diagnostic Uncertainty and Therapeutic Dilemmas-A Case Report.",
+    "Chronic upregulation of the slow delayed rectifier potassium current mediates the antiarrhythmic effect of Wenxin Keli in the aging heart.",
+    "Splicing Factor SF3B2 Regulates Cardiomyocyte Calcium Handling Through Alternative Splicing of Cardiac Ion Channel Genes.",
+    "Mutations in a-kinase anchoring protein 9\u00a0disrupt \u03b2-adrenergic modulation of delayed rectifier potassium current in long QT syndrome.",
+    "Low Dose Amitriptyline-Induced Electrical Storm Unmasking a Novel SCN5A and KCNQ1 Compound Genotype: Insights from Family Cascade Screening."
+  ],
+  "journals": [
+    "Diagnostics (Basel, Switzerland)",
+    "Frontiers in pharmacology",
+    "bioRxiv : the preprint server for biology",
+    "Mutation research. Reviews in mutation research",
+    "Cardiovascular toxicology"
+  ],
+  "dates": [
+    "2026 Dec 1",
+    "2026",
+    "2026 Jul 28",
+    "2026 Jul-Dec",
+    "2026 May 13"
+  ]
+}

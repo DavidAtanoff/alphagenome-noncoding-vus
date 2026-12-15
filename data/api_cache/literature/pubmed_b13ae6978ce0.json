@@ -1,0 +1,32 @@
+{
+  "query": "\"rs730880628\" OR \"chr11:47347683\" OR \"c.822-3C>A\"",
+  "count": 228,
+  "pmids": [
+    "43156887",
+    "42974016",
+    "42973620",
+    "42635325",
+    "42589218"
+  ],
+  "titles": [
+    "Case report: When quality control goes wrong - an incidental finding of Hb E compound heterozygosity with Filipino \u03b2(0)-thalassemia deletion in a commercial EQA material mistaken as Hb E homozygote.",
+    "Single-molecule real-time (SMRT) sequencing technology shows advantages in the clinical diagnosis of complex thalassemia.",
+    "Tissue-specific moderate DNA methylation alterations featuring hypomethylation in microRNA regulatory regions associated with advanced carotid atherosclerosis.",
+    "Genetic Markers of Early Skeletal Muscle Loss in Adolescent and Young Adult Cancer Patients Treated with Anthracyclines.",
+    "Komagataella phaffii Encodes Two Functional Pho4 Transcription Factors."
+  ],
+  "journals": [
+    "Frontiers in genetics",
+    "Frontiers in medicine",
+    "Frontiers in cell and developmental biology",
+    "Journal of adolescent and young adult oncology",
+    "International journal of molecular sciences"
+  ],
+  "dates": [
+    "2026",
+    "2026",
+    "2026",
+    "2026 Aug 24",
+    "2026 Jul 23"
+  ]
+}

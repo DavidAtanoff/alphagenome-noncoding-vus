@@ -1,0 +1,84 @@
+{
+  "calibration": [
+    {
+      "gene": "ABCA4",
+      "stage": "positive",
+      "parsed": 65,
+      "selected": 2
+    },
+    {
+      "gene": "ABCA4",
+      "stage": "benign",
+      "pool_queried": 10,
+      "rare_pool": 6,
+      "selected": 2
+    },
+    {
+      "gene": "CEP290",
+      "stage": "positive",
+      "parsed": 63,
+      "selected": 2
+    },
+    {
+      "gene": "CEP290",
+      "stage": "benign",
+      "pool_queried": 10,
+      "rare_pool": 10,
+      "selected": 2
+    },
+    {
+      "gene": "USH2A",
+      "stage": "positive",
+      "parsed": 57,
+      "selected": 2
+    },
+    {
+      "gene": "USH2A",
+      "stage": "benign",
+      "pool_queried": 10,
+      "rare_pool": 9,
+      "selected": 2
+    },
+    {
+      "gene": "PRPH2",
+      "stage": "positive",
+      "parsed": 12,
+      "selected": 2
+    },
+    {
+      "gene": "PRPH2",
+      "stage": "benign",
+      "pool_queried": 10,
+      "rare_pool": 4,
+      "selected": 2
+    }
+  ],
+  "vus": [
+    {
+      "gene": "ABCA4",
+      "parsed_total": 53,
+      "selected": 20
+    },
+    {
+      "gene": "CEP290",
+      "parsed_total": 44,
+      "selected": 20
+    },
+    {
+      "gene": "USH2A",
+      "parsed_total": 40,
+      "selected": 20
+    },
+    {
+      "gene": "PRPH2",
+      "parsed_total": 8,
+      "selected": 8
+    }
+  ],
+  "genes": {
+    "ABCA4": "ENSG00000198691",
+    "CEP290": "ENSG00000198707",
+    "USH2A": "ENSG00000042781",
+    "PRPH2": "ENSG00000112619"
+  }
+}

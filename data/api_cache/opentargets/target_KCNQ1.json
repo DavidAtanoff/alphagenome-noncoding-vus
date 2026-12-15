@@ -1,0 +1,107 @@
+{
+  "gene": "KCNQ1",
+  "ensembl_id": "ENSG00000053918",
+  "approved_symbol": "KCNQ1",
+  "approved_name": "potassium voltage-gated channel subfamily Q member 1",
+  "biotype": "protein_coding",
+  "function": "Pore-forming subunit of the voltage-gated potassium (Kv) channel involved in the regulation of cardiomyocyte excitability and important in normal development and functions of myocardium, inner ear, stomach and colon (PubMed:10646604, PubMed:25441029). Associates with KCNE beta subunits that modulates current kinetics (PubMed:10646604, PubMed:11101505, PubMed:19687231, PubMed:8900283, PubMed:9108097, PubMed:9312006). Induces a voltage-dependent current by rapidly activating and slowly deactivating potassium-selective outward current (PubMed:10646604, PubMed:11101505, PubMed:25441029, PubMed:890",
+  "disease_count": 2479,
+  "top_diseases": [
+    {
+      "id": "MONDO_0100316",
+      "name": "long QT syndrome 1",
+      "score": 0.8570390550378197
+    },
+    {
+      "id": "MONDO_0024540",
+      "name": "Jervell and Lange-Nielsen syndrome 1",
+      "score": 0.7935887081280802
+    },
+    {
+      "id": "MONDO_0011857",
+      "name": "atrial fibrillation, familial, 3",
+      "score": 0.7363415939706188
+    },
+    {
+      "id": "HP_0001657",
+      "name": "Prolonged QT interval",
+      "score": 0.7349758180936515
+    },
+    {
+      "id": "MONDO_0012313",
+      "name": "short QT syndrome type 2",
+      "score": 0.7150756269567404
+    },
+    {
+      "id": "MONDO_0002441",
+      "name": "Jervell and Lange-Nielsen syndrome",
+      "score": 0.7104669592073003
+    },
+    {
+      "id": "EFO_0004269",
+      "name": "cardiac arrhythmia",
+      "score": 0.7059579028662143
+    },
+    {
+      "id": "MONDO_0019171",
+      "name": "familial long QT syndrome",
+      "score": 0.6936402509292754
+    },
+    {
+      "id": "MONDO_0000453",
+      "name": "short QT syndrome",
+      "score": 0.6757829746643057
+    },
+    {
+      "id": "MONDO_0005148",
+      "name": "type 2 diabetes mellitus",
+      "score": 0.6411809693774078
+    }
+  ],
+  "drug_count": 7,
+  "drug_candidates": [
+    {
+      "drug_id": "CHEMBL354077",
+      "drug_name": "AMIFAMPRIDINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL3301611",
+      "drug_name": "AMIFAMPRIDINE PHOSPHATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL284348",
+      "drug_name": "DALFAMPRIDINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL41355",
+      "drug_name": "EZOGABINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL1200728",
+      "drug_name": "GUANIDINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL113461",
+      "drug_name": "TEDISAMIL",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL2107762",
+      "drug_name": "NERISPIRDINE",
+      "drug_max_stage": "PHASE_2",
+      "target_max_stage": "PHASE_2"
+    }
+  ],
+  "error": ""
+}

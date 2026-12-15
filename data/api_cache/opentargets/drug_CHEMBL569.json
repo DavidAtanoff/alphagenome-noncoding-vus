@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL569",
+  "name": "PROCAINE",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Sodium channel alpha subunit blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

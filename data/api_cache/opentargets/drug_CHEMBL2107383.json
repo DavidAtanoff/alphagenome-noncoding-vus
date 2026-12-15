@@ -1,0 +1,27 @@
+{
+  "drug_id": "CHEMBL2107383",
+  "name": "VERNAKALANT HYDROCHLORIDE",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Kir3.1/Kir3.4 blocker",
+      "actionType": "BLOCKER"
+    },
+    {
+      "mechanismOfAction": "Voltage-gated potassium channel subunit Kv1.5 blocker",
+      "actionType": "BLOCKER"
+    },
+    {
+      "mechanismOfAction": "HERG blocker",
+      "actionType": "BLOCKER"
+    },
+    {
+      "mechanismOfAction": "Voltage-gated potassium channel subunit Kv4.3 blocker",
+      "actionType": "BLOCKER"
+    },
+    {
+      "mechanismOfAction": "Sodium channel protein type V alpha subunit blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

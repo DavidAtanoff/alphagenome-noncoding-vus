@@ -1,0 +1,32 @@
+{
+  "query": "\"chr14:23418208\" OR \"c.4169+2T>A\"",
+  "count": 113,
+  "pmids": [
+    "43175855",
+    "43116279",
+    "43088477",
+    "42898155",
+    "42653468"
+  ],
+  "titles": [
+    "Genome-Wide Association Analysis of Growth and Body Conformation Traits in Ganxi Goats Using Whole-Genome Resequencing.",
+    "A Case Report of Suspected Achondrogenesis Type 1A with Novel TRIP11 Variant: Parental Carrier Detection and Targeted Prenatal Exclusion in a Subsequent Pregnancy.",
+    "Methylation Profile of microRNA Genes in Patients with Chronic Obstructive Pulmonary Disease.",
+    "Identifying a CATSPERB Variants in unexplained male infertility through familial exome sequencing.",
+    "Non-Coding SNPs Regulate Bovine Muscle Satellite Cell Proliferation and Differentiation by Modulating PENK Expression."
+  ],
+  "journals": [
+    "Animals : an open access journal from MDPI",
+    "Journal of reproduction & infertility",
+    "Current issues in molecular biology",
+    "BioImpacts : BI",
+    "International journal of molecular sciences"
+  ],
+  "dates": [
+    "2026 Nov 29",
+    "2026 Apr-Jun",
+    "2026 Nov 6",
+    "2026",
+    "2026 Aug 20"
+  ]
+}

@@ -1,0 +1,29 @@
+# Runtime caches and outputs created by the pipeline
+cache/
+results/
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets and local environment
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+credentials.*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

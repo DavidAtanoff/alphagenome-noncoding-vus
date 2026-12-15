@@ -1,0 +1,32 @@
+{
+  "query": "(\"SCN5A\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (cardiomyopathy OR arrhythmia)",
+  "count": 213,
+  "pmids": [
+    "43055076",
+    "42963515",
+    "42787793",
+    "42764720",
+    "42619934"
+  ],
+  "titles": [
+    "SCN5A cardiomyopathy presenting with ventricular arrhythmia and conduction disease: A novel splice variant.",
+    "Extracorporeal membrane oxygenation for refractory arrhythmia in a neonate carrying an SCN5A variant: a case report.",
+    "SCN5A U12-Type Minor Intron Variant Causes Cryptic Splicing and Cardiac Arrhythmia Disease.",
+    "Spatial heterogeneity of APD under long QT conditions: characterization and relationship to sinus activation sequence.",
+    "Splicing Factor SF3B2 Regulates Cardiomyocyte Calcium Handling Through Alternative Splicing of Cardiac Ion Channel Genes."
+  ],
+  "journals": [
+    "HeartRhythm case reports",
+    "The Egyptian heart journal : (EHJ) : official bulletin of the Egyptian Society of Cardiology",
+    "Human mutation",
+    "Cardiovascular research",
+    "bioRxiv : the preprint server for biology"
+  ],
+  "dates": [
+    "2026 Nov",
+    "2026 Oct 30",
+    "2026",
+    "2026 Nov 26",
+    "2026 Jul 28"
+  ]
+}

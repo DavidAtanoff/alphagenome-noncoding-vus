@@ -1,0 +1,19 @@
+{
+  "drug_id": "CHEMBL3545169",
+  "name": "AZD1305",
+  "maximum_clinical_stage": "PHASE_2",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "HERG blocker",
+      "actionType": "BLOCKER"
+    },
+    {
+      "mechanismOfAction": "Sodium channel protein type V alpha subunit blocker",
+      "actionType": "BLOCKER"
+    },
+    {
+      "mechanismOfAction": "Voltage-gated L-type calcium channel blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

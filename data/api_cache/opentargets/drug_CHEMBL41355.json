@@ -1,0 +1,11 @@
+{
+  "drug_id": "CHEMBL41355",
+  "name": "EZOGABINE",
+  "maximum_clinical_stage": "APPROVAL",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "KCNQ (Kv7) potassium channel opener",
+      "actionType": "OPENER"
+    }
+  ]
+}

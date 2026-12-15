@@ -1,0 +1,15 @@
+{
+  "drug_id": "CHEMBL2107762",
+  "name": "NERISPIRDINE",
+  "maximum_clinical_stage": "PHASE_2",
+  "mechanisms": [
+    {
+      "mechanismOfAction": "Voltage-gated potassium channel blocker",
+      "actionType": "BLOCKER"
+    },
+    {
+      "mechanismOfAction": "Sodium channel alpha subunit blocker",
+      "actionType": "BLOCKER"
+    }
+  ]
+}

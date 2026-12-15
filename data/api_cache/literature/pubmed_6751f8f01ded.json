@@ -1,0 +1,32 @@
+{
+  "query": "\"chr14:23418209\" OR \"c.4169+1G>C\"",
+  "count": 3485400,
+  "pmids": [
+    "43192011",
+    "43191992",
+    "43191982",
+    "43191975",
+    "43191958"
+  ],
+  "titles": [
+    "ActiveMel-KG: Executable Temporal Validity and Knowledge-Guided Agentic Reasoning for Auditing MAPK-Inhibitor Prognosis in Advanced Melanoma.",
+    "Reduced-order neural forecasting of measured optical-turbulence profiles.",
+    "Background-free and laser-ionization minimized single-shot fs-EFISH in luminous pulsed plasmas.",
+    "Polarization singularity engineering for tunable optical Hilbert transformation.",
+    "Polarization-independent perfect reflection in dimer metasurfaces via degenerate guided-mode resonance induced by Brillouin-zone folding."
+  ],
+  "journals": [
+    "IEEE journal of biomedical and health informatics",
+    "Optics letters",
+    "Optics letters",
+    "Optics letters",
+    "Optics letters"
+  ],
+  "dates": [
+    "2026 Dec 15",
+    "2026 Dec 15",
+    "2026 Dec 15",
+    "2026 Dec 15",
+    "2026 Dec 15"
+  ]
+}

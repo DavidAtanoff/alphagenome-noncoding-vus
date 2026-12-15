@@ -1,0 +1,64 @@
+{
+  "gene": "USH2A",
+  "ensembl_id": "ENSG00000042781",
+  "approved_symbol": "USH2A",
+  "approved_name": "usherin",
+  "biotype": "protein_coding",
+  "function": "Involved in hearing and vision as member of the USH2 complex. In the inner ear, required for the maintenance of the hair bundle ankle formation, which connects growing stereocilia in developing cochlear hair cells. In retina photoreceptors, the USH2 complex is required for the maintenance of periciliary membrane complex that seems to play a role in regulating intracellular protein transport. .",
+  "disease_count": 589,
+  "top_diseases": [
+    {
+      "id": "MONDO_0010169",
+      "name": "Usher syndrome type 2A",
+      "score": 0.8397353026911969
+    },
+    {
+      "id": "MONDO_0019200",
+      "name": "retinitis pigmentosa",
+      "score": 0.837611394315235
+    },
+    {
+      "id": "MONDO_0019501",
+      "name": "Usher syndrome",
+      "score": 0.7500260732583418
+    },
+    {
+      "id": "MONDO_0016484",
+      "name": "Usher syndrome type 2",
+      "score": 0.7364481985469219
+    },
+    {
+      "id": "MONDO_0019118",
+      "name": "inherited retinal dystrophy",
+      "score": 0.6220604816371067
+    },
+    {
+      "id": "MONDO_0005283",
+      "name": "retinal disorder",
+      "score": 0.5824481133828553
+    },
+    {
+      "id": "Orphanet_96210",
+      "name": "Rare genetic deafness",
+      "score": 0.5553538404947543
+    },
+    {
+      "id": "MONDO_0003847",
+      "name": "hereditary disease",
+      "score": 0.5275465145895375
+    },
+    {
+      "id": "MONDO_0015993",
+      "name": "cone-rod dystrophy",
+      "score": 0.5245771681417136
+    },
+    {
+      "id": "MONDO_0007500",
+      "name": "ear malformation",
+      "score": 0.5050390843123047
+    }
+  ],
+  "drug_count": 0,
+  "drug_candidates": [],
+  "error": ""
+}

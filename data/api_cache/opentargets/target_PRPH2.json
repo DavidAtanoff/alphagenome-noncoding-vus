@@ -1,0 +1,64 @@
+{
+  "gene": "PRPH2",
+  "ensembl_id": "ENSG00000112619",
+  "approved_symbol": "PRPH2",
+  "approved_name": "peripherin 2",
+  "biotype": "protein_coding",
+  "function": "Essential for retina photoreceptor outer segment disk morphogenesis, may also play a role with ROM1 in the maintenance of outer segment disk structure (By similarity). Required for the maintenance of retinal outer nuclear layer thickness (By similarity). Required for the correct development and organization of the photoreceptor inner segment (By similarity). .",
+  "disease_count": 1604,
+  "top_diseases": [
+    {
+      "id": "MONDO_0019200",
+      "name": "retinitis pigmentosa",
+      "score": 0.8300335479066746
+    },
+    {
+      "id": "MONDO_0008210",
+      "name": "patterned macular dystrophy 1",
+      "score": 0.7661288926054469
+    },
+    {
+      "id": "MONDO_0024561",
+      "name": "vitelliform macular dystrophy 3",
+      "score": 0.7463519497936241
+    },
+    {
+      "id": "MONDO_0013137",
+      "name": "choroidal dystrophy, central areolar 2",
+      "score": 0.7282925815081932
+    },
+    {
+      "id": "Orphanet_99001",
+      "name": "Butterfly-shaped pigment dystrophy",
+      "score": 0.7173327938591013
+    },
+    {
+      "id": "MONDO_0005283",
+      "name": "retinal disorder",
+      "score": 0.686010418390391
+    },
+    {
+      "id": "MONDO_0019353",
+      "name": "Stargardt disease",
+      "score": 0.6516217976857357
+    },
+    {
+      "id": "MONDO_0015993",
+      "name": "cone-rod dystrophy",
+      "score": 0.6280577293851073
+    },
+    {
+      "id": "MONDO_0003004",
+      "name": "macular degeneration",
+      "score": 0.6029797428468471
+    },
+    {
+      "id": "HP_0007754",
+      "name": "Macular dystrophy",
+      "score": 0.6010679423532096
+    }
+  ],
+  "drug_count": 0,
+  "drug_candidates": [],
+  "error": ""
+}

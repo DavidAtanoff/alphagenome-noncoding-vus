@@ -1,0 +1,32 @@
+{
+  "query": "(\"LMNA\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (cardiomyopathy OR arrhythmia)",
+  "count": 102,
+  "pmids": [
+    "43141419",
+    "42991618",
+    "42958366",
+    "42825316",
+    "42619471"
+  ],
+  "titles": [
+    "Case Report: Fatal LMNA-related cardiomyopathy in a young woman with familial partial lipodystrophy type 2 treated with metreleptin.",
+    "A splice-altering synonymous LMNA variant in left ventricular non-compaction associated with progressive conduction disease, ventricular ectopy, and systolic decline over 13 years-a case report.",
+    "Preliminary functional characterization of the LMNA c.929\u00a0A\u2009>\u2009G (p.Gln310Arg) variant identified in a patient with dilated cardiomyopathy.",
+    "Cardiologist-Delivered Genetic Testing in 482 Patients With Cardiomyopathy: The Infrastructure Needed for Mainstream Testing at Scale.",
+    "Clinical Presentation and Prognosis of Pathogenic Variants in Young-Onset Atrial Fibrillation."
+  ],
+  "journals": [
+    "Frontiers in endocrinology",
+    "European heart journal. Case reports",
+    "Hereditas",
+    "Circulation. Genomic and precision medicine",
+    "Journal of cardiovascular electrophysiology"
+  ],
+  "dates": [
+    "2026",
+    "2026 Nov",
+    "2026 Aug 1",
+    "2026 Dec",
+    "2026 Oct"
+  ]
+}

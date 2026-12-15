@@ -1,0 +1,481 @@
+{
+  "gene": "SCN5A",
+  "entrez_id": "6331",
+  "omim_diseases": [
+    {
+      "id": "OMIM:614022",
+      "name": "Atrial fibrillation, familial, 10",
+      "mondoId": "MONDO:0013530",
+      "description": null
+    },
+    {
+      "id": "OMIM:601154",
+      "name": "Cardiomyopathy, dilated, 1E",
+      "mondoId": "MONDO:0011003",
+      "description": null
+    },
+    {
+      "id": "OMIM:601144",
+      "name": "Brugada syndrome 1",
+      "mondoId": "MONDO:0011001",
+      "description": null
+    },
+    {
+      "id": "OMIM:603830",
+      "name": "Long QT syndrome 3",
+      "mondoId": "MONDO:0011377",
+      "description": null
+    },
+    {
+      "id": "OMIM:603829",
+      "name": "Ventricular fibrillation, familial, 1",
+      "mondoId": "MONDO:0011376",
+      "description": null
+    },
+    {
+      "id": "OMIM:113900",
+      "name": "Progressive familial heart block, type IA",
+      "mondoId": "MONDO:0007240",
+      "description": null
+    },
+    {
+      "id": "ORPHA:1344",
+      "name": "Isolated atrial standstill",
+      "mondoId": "MONDO:0015281",
+      "description": null
+    },
+    {
+      "id": "ORPHA:871",
+      "name": "Hereditary progressive cardiac conduction defect",
+      "mondoId": "MONDO:0019490",
+      "description": null
+    },
+    {
+      "id": "ORPHA:334",
+      "name": "Hereditary atrial fibrillation",
+      "mondoId": "MONDO:0018054",
+      "description": null
+    },
+    {
+      "id": "OMIM:608567",
+      "name": "Sick sinus syndrome 1",
+      "mondoId": "MONDO:0024562",
+      "description": null
+    },
+    {
+      "id": "OMIM:272120",
+      "name": "Sudden infant death syndrome",
+      "mondoId": "",
+      "description": null
+    },
+    {
+      "id": "ORPHA:154",
+      "name": "Familial isolated dilated cardiomyopathy",
+      "mondoId": "MONDO:0700335",
+      "description": null
+    },
+    {
+      "id": "ORPHA:130",
+      "name": "Brugada syndrome",
+      "mondoId": "MONDO:0015263",
+      "description": null
+    }
+  ],
+  "phenotypes": [
+    {
+      "id": "HP:0000006",
+      "name": "Autosomal dominant inheritance"
+    },
+    {
+      "id": "HP:0000007",
+      "name": "Autosomal recessive inheritance"
+    },
+    {
+      "id": "HP:0000407",
+      "name": "Sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0000969",
+      "name": "Edema"
+    },
+    {
+      "id": "HP:0001260",
+      "name": "Dysarthria"
+    },
+    {
+      "id": "HP:0001279",
+      "name": "Syncope"
+    },
+    {
+      "id": "HP:0001297",
+      "name": "Stroke"
+    },
+    {
+      "id": "HP:0001371",
+      "name": "Flexion contracture"
+    },
+    {
+      "id": "HP:0001426",
+      "name": "Non-Mendelian inheritance"
+    },
+    {
+      "id": "HP:0001627",
+      "name": "Abnormal heart morphology"
+    },
+    {
+      "id": "HP:0001635",
+      "name": "Congestive heart failure"
+    },
+    {
+      "id": "HP:0001638",
+      "name": "Cardiomyopathy"
+    },
+    {
+      "id": "HP:0001644",
+      "name": "Dilated cardiomyopathy"
+    },
+    {
+      "id": "HP:0001645",
+      "name": "Sudden cardiac death"
+    },
+    {
+      "id": "HP:0001649",
+      "name": "Tachycardia"
+    },
+    {
+      "id": "HP:0001657",
+      "name": "Prolonged QT interval"
+    },
+    {
+      "id": "HP:0001658",
+      "name": "Myocardial infarction"
+    },
+    {
+      "id": "HP:0001662",
+      "name": "Bradycardia"
+    },
+    {
+      "id": "HP:0001663",
+      "name": "Ventricular fibrillation"
+    },
+    {
+      "id": "HP:0001664",
+      "name": "Torsade de pointes"
+    },
+    {
+      "id": "HP:0001678",
+      "name": "Atrioventricular block"
+    },
+    {
+      "id": "HP:0001688",
+      "name": "Sinus bradycardia"
+    },
+    {
+      "id": "HP:0001695",
+      "name": "Cardiac arrest"
+    },
+    {
+      "id": "HP:0001699",
+      "name": "Sudden death"
+    },
+    {
+      "id": "HP:0001712",
+      "name": "Left ventricular hypertrophy"
+    },
+    {
+      "id": "HP:0001727",
+      "name": "Thromboembolic stroke"
+    },
+    {
+      "id": "HP:0001789",
+      "name": "Hydrops fetalis"
+    },
+    {
+      "id": "HP:0001790",
+      "name": "Nonimmune hydrops fetalis"
+    },
+    {
+      "id": "HP:0001907",
+      "name": "Thromboembolism"
+    },
+    {
+      "id": "HP:0001962",
+      "name": "Palpitations"
+    },
+    {
+      "id": "HP:0002018",
+      "name": "Nausea"
+    },
+    {
+      "id": "HP:0002027",
+      "name": "Abdominal pain"
+    },
+    {
+      "id": "HP:0002047",
+      "name": "Malignant hyperthermia"
+    },
+    {
+      "id": "HP:0002094",
+      "name": "Dyspnea"
+    },
+    {
+      "id": "HP:0002140",
+      "name": "Ischemic stroke"
+    },
+    {
+      "id": "HP:0002301",
+      "name": "Hemiplegia"
+    },
+    {
+      "id": "HP:0002315",
+      "name": "Headache"
+    },
+    {
+      "id": "HP:0002321",
+      "name": "Vertigo"
+    },
+    {
+      "id": "HP:0002381",
+      "name": "Aphasia"
+    },
+    {
+      "id": "HP:0002875",
+      "name": "Exertional dyspnea"
+    },
+    {
+      "id": "HP:0003198",
+      "name": "Myopathy"
+    },
+    {
+      "id": "HP:0003202",
+      "name": "Skeletal muscle atrophy"
+    },
+    {
+      "id": "HP:0003457",
+      "name": "EMG abnormality"
+    },
+    {
+      "id": "HP:0003546",
+      "name": "Exercise intolerance"
+    },
+    {
+      "id": "HP:0003560",
+      "name": "Muscular dystrophy"
+    },
+    {
+      "id": "HP:0003577",
+      "name": "Congenital onset"
+    },
+    {
+      "id": "HP:0003581",
+      "name": "Adult onset"
+    },
+    {
+      "id": "HP:0003596",
+      "name": "Middle age onset"
+    },
+    {
+      "id": "HP:0003621",
+      "name": "Juvenile onset"
+    },
+    {
+      "id": "HP:0004308",
+      "name": "Ventricular arrhythmia"
+    },
+    {
+      "id": "HP:0004749",
+      "name": "Atrial flutter"
+    },
+    {
+      "id": "HP:0004751",
+      "name": "Paroxysmal ventricular tachycardia"
+    },
+    {
+      "id": "HP:0004754",
+      "name": "Permanent atrial fibrillation"
+    },
+    {
+      "id": "HP:0004755",
+      "name": "Supraventricular tachycardia"
+    },
+    {
+      "id": "HP:0004756",
+      "name": "Ventricular tachycardia"
+    },
+    {
+      "id": "HP:0004757",
+      "name": "Paroxysmal atrial fibrillation"
+    },
+    {
+      "id": "HP:0005110",
+      "name": "Atrial fibrillation"
+    },
+    {
+      "id": "HP:0005133",
+      "name": "Right ventricular dilatation"
+    },
+    {
+      "id": "HP:0005155",
+      "name": "Ventricular escape rhythm"
+    },
+    {
+      "id": "HP:0005170",
+      "name": "Complete heart block with broad QRS complexes"
+    },
+    {
+      "id": "HP:0005172",
+      "name": "Left posterior fascicular block"
+    },
+    {
+      "id": "HP:0005180",
+      "name": "Tricuspid regurgitation"
+    },
+    {
+      "id": "HP:0005184",
+      "name": "Prolonged QTc interval"
+    },
+    {
+      "id": "HP:0005949",
+      "name": "Apneic episodes in infancy"
+    },
+    {
+      "id": "HP:0006673",
+      "name": "Reduced systolic function"
+    },
+    {
+      "id": "HP:0006682",
+      "name": "Premature ventricular contraction"
+    },
+    {
+      "id": "HP:0006699",
+      "name": "Premature atrial contractions"
+    },
+    {
+      "id": "HP:0011462",
+      "name": "Young adult onset"
+    },
+    {
+      "id": "HP:0011463",
+      "name": "Childhood onset"
+    },
+    {
+      "id": "HP:0011675",
+      "name": "Arrhythmia"
+    },
+    {
+      "id": "HP:0011688",
+      "name": "Supraventricular tachycardia with an accessory connection mediated pathway"
+    },
+    {
+      "id": "HP:0011704",
+      "name": "Sick sinus syndrome"
+    },
+    {
+      "id": "HP:0011705",
+      "name": "First degree atrioventricular block"
+    },
+    {
+      "id": "HP:0011707",
+      "name": "Mobitz I atrioventricular block"
+    },
+    {
+      "id": "HP:0011710",
+      "name": "Bundle branch block"
+    },
+    {
+      "id": "HP:0011711",
+      "name": "Left anterior fascicular block"
+    },
+    {
+      "id": "HP:0011712",
+      "name": "Complete right bundle branch block"
+    },
+    {
+      "id": "HP:0011713",
+      "name": "Left bundle branch block"
+    },
+    {
+      "id": "HP:0011715",
+      "name": "Trifascicular block"
+    },
+    {
+      "id": "HP:0011841",
+      "name": "Ventricular flutter"
+    },
+    {
+      "id": "HP:0012248",
+      "name": "Prolonged PR interval"
+    },
+    {
+      "id": "HP:0012251",
+      "name": "ST segment elevation"
+    },
+    {
+      "id": "HP:0012378",
+      "name": "Fatigue"
+    },
+    {
+      "id": "HP:0012664",
+      "name": "Reduced left ventricular ejection fraction"
+    },
+    {
+      "id": "HP:0012722",
+      "name": "Heart block"
+    },
+    {
+      "id": "HP:0012764",
+      "name": "Orthopnea"
+    },
+    {
+      "id": "HP:0025169",
+      "name": "Left ventricular systolic dysfunction"
+    },
+    {
+      "id": "HP:0025478",
+      "name": "Atrial standstill"
+    },
+    {
+      "id": "HP:0030682",
+      "name": "Left ventricular noncompaction"
+    },
+    {
+      "id": "HP:0030973",
+      "name": "Postexertional symptom exacerbation"
+    },
+    {
+      "id": "HP:0031295",
+      "name": "Left atrial enlargement"
+    },
+    {
+      "id": "HP:0031546",
+      "name": "Cardiac conduction abnormality"
+    },
+    {
+      "id": "HP:0031595",
+      "name": "Abnormal P wave"
+    },
+    {
+      "id": "HP:0033122",
+      "name": "Absent P wave"
+    },
+    {
+      "id": "HP:0034198",
+      "name": "Second trimester onset"
+    },
+    {
+      "id": "HP:0100578",
+      "name": "Lipoatrophy"
+    },
+    {
+      "id": "HP:0100749",
+      "name": "Chest pain"
+    },
+    {
+      "id": "HP:0410174",
+      "name": "Increased circulating troponin T concentration"
+    }
+  ],
+  "omim_ids": "OMIM:614022;OMIM:601154;OMIM:601144;OMIM:603830;OMIM:603829;OMIM:113900;OMIM:608567;OMIM:272120",
+  "hpo_ids": "HP:0000006;HP:0000007;HP:0000407;HP:0000969;HP:0001260;HP:0001279;HP:0001297;HP:0001371;HP:0001426;HP:0001627;HP:0001635;HP:0001638;HP:0001644;HP:0001645;HP:0001649;HP:0001657;HP:0001658;HP:0001662;HP:0001663;HP:0001664;HP:0001678;HP:0001688;HP:0001695;HP:0001699;HP:0001712;HP:0001727;HP:0001789;HP:0001790;HP:0001907;HP:0001962;HP:0002018;HP:0002027;HP:0002047;HP:0002094;HP:0002140;HP:0002301;HP:0002315;HP:0002321;HP:0002381;HP:0002875;HP:0003198;HP:0003202;HP:0003457;HP:0003546;HP:0003560;HP:0003577;HP:0003581;HP:0003596;HP:0003621;HP:0004308;HP:0004749;HP:0004751;HP:0004754;HP:0004755;HP:0004756;HP:0004757;HP:0005110;HP:0005133;HP:0005155;HP:0005170;HP:0005172;HP:0005180;HP:0005184;HP:0005949;HP:0006673;HP:0006682;HP:0006699;HP:0011462;HP:0011463;HP:0011675;HP:0011688;HP:0011704;HP:0011705;HP:0011707;HP:0011710;HP:0011711;HP:0011712;HP:0011713;HP:0011715;HP:0011841;HP:0012248;HP:0012251;HP:0012378;HP:0012664;HP:0012722;HP:0012764;HP:0025169;HP:0025478;HP:0030682;HP:0030973;HP:0031295;HP:0031546;HP:0031595;HP:0033122;HP:0034198;HP:0100578;HP:0100749;HP:0410174",
+  "error": ""
+}

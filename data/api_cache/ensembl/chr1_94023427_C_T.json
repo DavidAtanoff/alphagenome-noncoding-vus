@@ -1,0 +1,18 @@
+[
+  {
+    "source": "dbSNP",
+    "start": 94023427,
+    "id": "rs1659954708",
+    "clinical_significance": [],
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "assembly_name": "GRCh38",
+    "strand": 1,
+    "consequence_type": "splice_polypyrimidine_tract_variant",
+    "end": 94023427,
+    "seq_region_name": "1",
+    "feature_type": "variation"
+  }
+]

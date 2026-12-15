@@ -1,0 +1,64 @@
+{
+  "gene": "ABCA4",
+  "ensembl_id": "ENSG00000198691",
+  "approved_symbol": "ABCA4",
+  "approved_name": "ATP binding cassette subfamily A member 4",
+  "biotype": "protein_coding",
+  "function": "Flippase that catalyzes in an ATP-dependent manner the transport of retinal-phosphatidylethanolamine conjugates like 11-cis and all-trans isomers of N-retinylidene-phosphatidylethanolamine (N- Ret-PE) from the lumen to the cytoplasmic leaflet of photoreceptor outer segment disk membranes, where 11-cis-retinylidene- phosphatidylethanolamine is then isomerized to its all-trans isomer and reduced by RDH8 to produce all-trans-retinol. This transport activity ensures that all-trans-retinal generated from photoexcitation and 11- cis-retinal not needed for the regeneration of rhodopsin and cone opsin",
+  "disease_count": 926,
+  "top_diseases": [
+    {
+      "id": "MONDO_0009549",
+      "name": "severe early-childhood-onset retinal dystrophy",
+      "score": 0.835962932985262
+    },
+    {
+      "id": "MONDO_0019353",
+      "name": "Stargardt disease",
+      "score": 0.8355602779180467
+    },
+    {
+      "id": "MONDO_0011395",
+      "name": "cone-rod dystrophy 3",
+      "score": 0.8232252115663271
+    },
+    {
+      "id": "MONDO_0011137",
+      "name": "retinitis pigmentosa 19",
+      "score": 0.7682019117233786
+    },
+    {
+      "id": "MONDO_0019200",
+      "name": "retinitis pigmentosa",
+      "score": 0.7522094263466382
+    },
+    {
+      "id": "MONDO_0005150",
+      "name": "age-related macular degeneration",
+      "score": 0.721680680689825
+    },
+    {
+      "id": "MONDO_0015993",
+      "name": "cone-rod dystrophy",
+      "score": 0.7091977867809184
+    },
+    {
+      "id": "MONDO_0800406",
+      "name": "ABCA4-related retinopathy",
+      "score": 0.6802683895001431
+    },
+    {
+      "id": "MONDO_0007932",
+      "name": "age related macular degeneration 2",
+      "score": 0.6729548779129427
+    },
+    {
+      "id": "MONDO_0019118",
+      "name": "inherited retinal dystrophy",
+      "score": 0.5869931253744695
+    }
+  ],
+  "drug_count": 0,
+  "drug_candidates": [],
+  "error": ""
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "consequence_type": "splice_acceptor_variant",
+    "assembly_name": "GRCh38",
+    "alleles": [
+      "G",
+      "T"
+    ],
+    "strand": 1,
+    "id": "rs1060499873",
+    "clinical_significance": [
+      "uncertain significance"
+    ],
+    "source": "dbSNP",
+    "start": 156139079,
+    "feature_type": "variation",
+    "seq_region_name": "1",
+    "end": 156139079
+  }
+]

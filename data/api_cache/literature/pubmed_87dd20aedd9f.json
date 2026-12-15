@@ -1,0 +1,32 @@
+{
+  "query": "(\"RYR2\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (cardiomyopathy OR arrhythmia)",
+  "count": 116,
+  "pmids": [
+    "20301725",
+    "43117316",
+    "43007399",
+    "42929040",
+    "42761222"
+  ],
+  "titles": [
+    "Nonsyndromic Hypertrophic Cardiomyopathy Overview.",
+    "CPVT, PVC-Induced Cardiomyopathy, and Vasovagal Syncope: When One Diagnosis Is Not Enough.",
+    "Ciguatoxins alter RyR2 gating, intracellular Ca\u00b2\u207a handling and cardiac function in human iPSC-derived cardiomyocytes and rats.",
+    "NOR-1 is an upstream regulator of Ca2+ homeostasis and calmodulin kinase II-dependent arrhythmogenesis.",
+    "Alternative splicing remodeling and splicing factor regulatory networks define immune-associated molecular heterogeneity in dilated cardiomyopathy."
+  ],
+  "journals": [
+    "",
+    "JACC. Case reports",
+    "Archives of toxicology",
+    "Cardiovascular research",
+    "Frontiers in bioinformatics"
+  ],
+  "dates": [
+    "1993",
+    "2026 Dec 1",
+    "2026 Nov 10",
+    "2026 Dec 9",
+    "2026"
+  ]
+}

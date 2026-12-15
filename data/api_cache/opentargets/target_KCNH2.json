@@ -1,0 +1,167 @@
+{
+  "gene": "KCNH2",
+  "ensembl_id": "ENSG00000055118",
+  "approved_symbol": "KCNH2",
+  "approved_name": "potassium voltage-gated channel subfamily H member 2",
+  "biotype": "protein_coding",
+  "function": "Pore-forming (alpha) subunit of voltage-gated inwardly rectifying potassium channel (PubMed:10219239, PubMed:10753933, PubMed:10790218, PubMed:10837251, PubMed:11997281, PubMed:12063277, PubMed:18559421, PubMed:22314138, PubMed:22359612, PubMed:26363003, PubMed:27916661, PubMed:9230439, PubMed:9351446, PubMed:9765245). Channel properties are modulated by cAMP and subunit assembly (PubMed:10837251). Characterized by unusual gating kinetics by producing relatively small outward currents during membrane depolarization and large inward currents during subsequent repolarization which reflect a rapi",
+  "disease_count": 686,
+  "top_diseases": [
+    {
+      "id": "MONDO_0019171",
+      "name": "familial long QT syndrome",
+      "score": 0.8494242971410532
+    },
+    {
+      "id": "MONDO_0000453",
+      "name": "short QT syndrome",
+      "score": 0.7780744007865633
+    },
+    {
+      "id": "MONDO_0004981",
+      "name": "atrial fibrillation",
+      "score": 0.7407809361995509
+    },
+    {
+      "id": "EFO_0004269",
+      "name": "cardiac arrhythmia",
+      "score": 0.7293552714504805
+    },
+    {
+      "id": "HP_0001657",
+      "name": "Prolonged QT interval",
+      "score": 0.7127540880412618
+    },
+    {
+      "id": "MONDO_0000190",
+      "name": "ventricular fibrillation",
+      "score": 0.6795678885973767
+    },
+    {
+      "id": "MONDO_0005310",
+      "name": "atrial flutter",
+      "score": 0.6098088734525112
+    },
+    {
+      "id": "MONDO_0005477",
+      "name": "ventricular tachycardia",
+      "score": 0.5853717889087031
+    },
+    {
+      "id": "HP_0004308",
+      "name": "Ventricular arrhythmia",
+      "score": 0.575173667386327
+    },
+    {
+      "id": "HP_0001626",
+      "name": "Abnormality of the cardiovascular system",
+      "score": 0.5750333390366252
+    }
+  ],
+  "drug_count": 17,
+  "drug_candidates": [
+    {
+      "drug_id": "CHEMBL473",
+      "drug_name": "DOFETILIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "WITHDRAWAL"
+    },
+    {
+      "drug_id": "CHEMBL1700",
+      "drug_name": "SOTALOL HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL2107762",
+      "drug_name": "NERISPIRDINE",
+      "drug_max_stage": "PHASE_2",
+      "target_max_stage": "PHASE_2"
+    },
+    {
+      "drug_id": "CHEMBL3545169",
+      "drug_name": "AZD1305",
+      "drug_max_stage": "PHASE_2",
+      "target_max_stage": "PHASE_2"
+    },
+    {
+      "drug_id": "CHEMBL533",
+      "drug_name": "IBUTILIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL284348",
+      "drug_name": "DALFAMPRIDINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL2355456",
+      "drug_name": "IBUTILIDE FUMARATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL471",
+      "drug_name": "SOTALOL",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL354077",
+      "drug_name": "AMIFAMPRIDINE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1200728",
+      "drug_name": "GUANIDINE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL3301611",
+      "drug_name": "AMIFAMPRIDINE PHOSPHATE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL113461",
+      "drug_name": "TEDISAMIL",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL633",
+      "drug_name": "AMIODARONE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "PHASE_4"
+    },
+    {
+      "drug_id": "CHEMBL2107383",
+      "drug_name": "VERNAKALANT HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL1083993",
+      "drug_name": "AMIODARONE HYDROCHLORIDE",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    },
+    {
+      "drug_id": "CHEMBL3545040",
+      "drug_name": "AZD7009",
+      "drug_max_stage": "PHASE_2",
+      "target_max_stage": "PHASE_2"
+    },
+    {
+      "drug_id": "CHEMBL2111112",
+      "drug_name": "VERNAKALANT",
+      "drug_max_stage": "APPROVAL",
+      "target_max_stage": "APPROVAL"
+    }
+  ],
+  "error": ""
+}

@@ -1,0 +1,105 @@
+{
+  "gene": "KCNH2",
+  "entrez_id": "3757",
+  "omim_diseases": [
+    {
+      "id": "OMIM:613688",
+      "name": "Long QT syndrome 2",
+      "mondoId": "MONDO:0013367",
+      "description": null
+    },
+    {
+      "id": "OMIM:609620",
+      "name": "Short QT syndrome 1",
+      "mondoId": "MONDO:0012312",
+      "description": null
+    },
+    {
+      "id": "ORPHA:51083",
+      "name": "Congenital short QT syndrome",
+      "mondoId": "MONDO:0000453",
+      "description": null
+    }
+  ],
+  "phenotypes": [
+    {
+      "id": "HP:0000006",
+      "name": "Autosomal dominant inheritance"
+    },
+    {
+      "id": "HP:0001279",
+      "name": "Syncope"
+    },
+    {
+      "id": "HP:0001645",
+      "name": "Sudden cardiac death"
+    },
+    {
+      "id": "HP:0001657",
+      "name": "Prolonged QT interval"
+    },
+    {
+      "id": "HP:0001662",
+      "name": "Bradycardia"
+    },
+    {
+      "id": "HP:0001663",
+      "name": "Ventricular fibrillation"
+    },
+    {
+      "id": "HP:0001664",
+      "name": "Torsade de pointes"
+    },
+    {
+      "id": "HP:0001678",
+      "name": "Atrioventricular block"
+    },
+    {
+      "id": "HP:0001695",
+      "name": "Cardiac arrest"
+    },
+    {
+      "id": "HP:0001962",
+      "name": "Palpitations"
+    },
+    {
+      "id": "HP:0003581",
+      "name": "Adult onset"
+    },
+    {
+      "id": "HP:0004308",
+      "name": "Ventricular arrhythmia"
+    },
+    {
+      "id": "HP:0004757",
+      "name": "Paroxysmal atrial fibrillation"
+    },
+    {
+      "id": "HP:0005110",
+      "name": "Atrial fibrillation"
+    },
+    {
+      "id": "HP:0005184",
+      "name": "Prolonged QTc interval"
+    },
+    {
+      "id": "HP:0011463",
+      "name": "Childhood onset"
+    },
+    {
+      "id": "HP:0012232",
+      "name": "Shortened QT interval"
+    },
+    {
+      "id": "HP:0025708",
+      "name": "Early young adult onset"
+    },
+    {
+      "id": "HP:0034303",
+      "name": "Notched T wave"
+    }
+  ],
+  "omim_ids": "OMIM:613688;OMIM:609620",
+  "hpo_ids": "HP:0000006;HP:0001279;HP:0001645;HP:0001657;HP:0001662;HP:0001663;HP:0001664;HP:0001678;HP:0001695;HP:0001962;HP:0003581;HP:0004308;HP:0004757;HP:0005110;HP:0005184;HP:0011463;HP:0012232;HP:0025708;HP:0034303",
+  "error": ""
+}

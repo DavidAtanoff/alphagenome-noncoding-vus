@@ -1,0 +1,21 @@
+[
+  {
+    "start": 88086038,
+    "source": "dbSNP",
+    "clinical_significance": [
+      "likely pathogenic",
+      "pathogenic"
+    ],
+    "id": "rs760915898",
+    "assembly_name": "GRCh38",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "strand": 1,
+    "consequence_type": "splice_donor_variant",
+    "end": 88086038,
+    "seq_region_name": "12",
+    "feature_type": "variation"
+  }
+]

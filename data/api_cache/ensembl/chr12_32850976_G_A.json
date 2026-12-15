@@ -1,0 +1,55 @@
+[
+  {
+    "id": "rs2137863489",
+    "start": 32850975,
+    "strand": 1,
+    "source": "dbSNP",
+    "consequence_type": "splice_region_variant",
+    "alleles": [
+      "TGGG",
+      "TGGGTGGG"
+    ],
+    "clinical_significance": [
+      "uncertain significance",
+      "likely benign"
+    ],
+    "feature_type": "variation",
+    "assembly_name": "GRCh38",
+    "seq_region_name": "12",
+    "end": 32850978
+  },
+  {
+    "id": "rs753968614",
+    "start": 32850976,
+    "strand": 1,
+    "source": "dbSNP",
+    "consequence_type": "splice_region_variant",
+    "alleles": [
+      "G",
+      "A"
+    ],
+    "clinical_significance": [
+      "likely benign"
+    ],
+    "feature_type": "variation",
+    "assembly_name": "GRCh38",
+    "seq_region_name": "12",
+    "end": 32850976
+  },
+  {
+    "end": 32850979,
+    "assembly_name": "GRCh38",
+    "seq_region_name": "12",
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "alleles": [
+      "GGGG",
+      "GGGGG"
+    ],
+    "consequence_type": "splice_region_variant",
+    "source": "dbSNP",
+    "start": 32850976,
+    "strand": 1,
+    "id": "rs1178822334"
+  }
+]

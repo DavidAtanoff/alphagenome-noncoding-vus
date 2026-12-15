@@ -1,0 +1,18 @@
+[
+  {
+    "seq_region_name": "12",
+    "consequence_type": "splice_acceptor_variant",
+    "start": 32850974,
+    "id": "rs1266738446",
+    "feature_type": "variation",
+    "clinical_significance": [],
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "source": "dbSNP",
+    "end": 32850974,
+    "assembly_name": "GRCh38",
+    "strand": 1
+  }
+]

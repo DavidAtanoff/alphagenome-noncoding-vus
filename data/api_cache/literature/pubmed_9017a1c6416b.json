@@ -1,0 +1,32 @@
+{
+  "query": "(\"MYBPC3\"[Title/Abstract]) AND (noncoding OR intronic OR regulatory OR splice OR \"variant of uncertain significance\") AND (cardiomyopathy OR arrhythmia)",
+  "count": 182,
+  "pmids": [
+    "20301725",
+    "43083089",
+    "43004584",
+    "42818042",
+    "42758059"
+  ],
+  "titles": [
+    "Nonsyndromic Hypertrophic Cardiomyopathy Overview.",
+    "Functional Characterization of a Novel MYBPC3 Splice-Altering Variant Identified in a Chinese Patient with Hypertrophic Cardiomyopathy.",
+    "Incremental yield of genetic retesting in hypertrophic cardiomyopathy.",
+    "Mapping and rewiring the MYBPC3 promoter for rescue of haploinsufficiency driven hypertrophic cardiomyopathy.",
+    "Genotype-Phenotype Associations in Pediatric Hypertrophic Cardiomyopathy: A Study From the Pediatric Cardiomyopathy Registry."
+  ],
+  "journals": [
+    "",
+    "Journal of cardiovascular development and disease",
+    "European heart journal",
+    "bioRxiv : the preprint server for biology",
+    "JACC. Heart failure"
+  ],
+  "dates": [
+    "1993",
+    "2026 Nov 10",
+    "2026 Nov 10",
+    "2026 Sep 22",
+    "2026 Nov"
+  ]
+}

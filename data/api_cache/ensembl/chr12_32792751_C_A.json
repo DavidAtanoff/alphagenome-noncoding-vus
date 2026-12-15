@@ -1,0 +1,36 @@
+[
+  {
+    "source": "dbSNP",
+    "consequence_type": "splice_region_variant",
+    "strand": 1,
+    "start": 32792732,
+    "id": "rs749909723",
+    "end": 32792781,
+    "feature_type": "variation",
+    "assembly_name": "GRCh38",
+    "seq_region_name": "12",
+    "alleles": [
+      "CTGAAAAGAAAAGGACATTCTGAGATCAGGGAGAATGAGTGAGGCTTCTG",
+      "CTG"
+    ],
+    "clinical_significance": []
+  },
+  {
+    "alleles": [
+      "C",
+      "A"
+    ],
+    "clinical_significance": [
+      "likely benign"
+    ],
+    "end": 32792751,
+    "feature_type": "variation",
+    "seq_region_name": "12",
+    "assembly_name": "GRCh38",
+    "start": 32792751,
+    "strand": 1,
+    "id": "rs750853426",
+    "source": "dbSNP",
+    "consequence_type": "intron_variant"
+  }
+]

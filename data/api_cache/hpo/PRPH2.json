@@ -1,0 +1,565 @@
+{
+  "gene": "PRPH2",
+  "entrez_id": "5961",
+  "omim_diseases": [
+    {
+      "id": "ORPHA:75377",
+      "name": "Central areolar choroidal dystrophy",
+      "mondoId": "MONDO:0008982",
+      "description": null
+    },
+    {
+      "id": "OMIM:608161",
+      "name": "Macular dystrophy, vitelliform, 3",
+      "mondoId": "MONDO:0024561",
+      "description": null
+    },
+    {
+      "id": "OMIM:608133",
+      "name": "Retinitis pigmentosa 7",
+      "mondoId": "MONDO:0011974",
+      "description": null
+    },
+    {
+      "id": "ORPHA:364055",
+      "name": "Severe early-childhood-onset retinal dystrophy",
+      "mondoId": "MONDO:0009549",
+      "description": null
+    },
+    {
+      "id": "ORPHA:99000",
+      "name": "Adult-onset foveomacular vitelliform dystrophy",
+      "mondoId": "MONDO:0011979",
+      "description": null
+    },
+    {
+      "id": "ORPHA:65",
+      "name": "Leber congenital amaurosis",
+      "mondoId": "MONDO:0018998",
+      "description": null
+    },
+    {
+      "id": "ORPHA:1872",
+      "name": "Cone rod dystrophy",
+      "mondoId": "MONDO:0015993",
+      "description": null
+    },
+    {
+      "id": "ORPHA:52427",
+      "name": "Retinitis punctata albescens",
+      "mondoId": "MONDO:0018877",
+      "description": null
+    },
+    {
+      "id": "OMIM:613105",
+      "name": "Choroidal dystrophy, central areolar 2",
+      "mondoId": "MONDO:0013137",
+      "description": null
+    },
+    {
+      "id": "OMIM:169150",
+      "name": "Macular dystrophy, patterned, 1",
+      "mondoId": "MONDO:0008210",
+      "description": null
+    },
+    {
+      "id": "ORPHA:827",
+      "name": "Stargardt disease",
+      "mondoId": "MONDO:0019353",
+      "description": null
+    },
+    {
+      "id": "ORPHA:791",
+      "name": "Retinitis pigmentosa",
+      "mondoId": "MONDO:0019200",
+      "description": null
+    },
+    {
+      "id": "OMIM:136880",
+      "name": "Fundus albipunctatus",
+      "mondoId": "MONDO:0007639",
+      "description": null
+    }
+  ],
+  "phenotypes": [
+    {
+      "id": "HP:0000006",
+      "name": "Autosomal dominant inheritance"
+    },
+    {
+      "id": "HP:0000007",
+      "name": "Autosomal recessive inheritance"
+    },
+    {
+      "id": "HP:0000365",
+      "name": "Hearing impairment"
+    },
+    {
+      "id": "HP:0000405",
+      "name": "Conductive hearing impairment"
+    },
+    {
+      "id": "HP:0000407",
+      "name": "Sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0000478",
+      "name": "Abnormality of the eye"
+    },
+    {
+      "id": "HP:0000493",
+      "name": "Abnormal foveal morphology"
+    },
+    {
+      "id": "HP:0000501",
+      "name": "Glaucoma"
+    },
+    {
+      "id": "HP:0000504",
+      "name": "Abnormality of vision"
+    },
+    {
+      "id": "HP:0000505",
+      "name": "Visual impairment"
+    },
+    {
+      "id": "HP:0000510",
+      "name": "Rod-cone dystrophy"
+    },
+    {
+      "id": "HP:0000512",
+      "name": "Abnormal electroretinogram"
+    },
+    {
+      "id": "HP:0000518",
+      "name": "Cataract"
+    },
+    {
+      "id": "HP:0000529",
+      "name": "Progressive visual loss"
+    },
+    {
+      "id": "HP:0000533",
+      "name": "Chorioretinal atrophy"
+    },
+    {
+      "id": "HP:0000540",
+      "name": "Hypermetropia"
+    },
+    {
+      "id": "HP:0000541",
+      "name": "Retinal detachment"
+    },
+    {
+      "id": "HP:0000543",
+      "name": "Optic disc pallor"
+    },
+    {
+      "id": "HP:0000545",
+      "name": "Myopia"
+    },
+    {
+      "id": "HP:0000546",
+      "name": "Retinal degeneration"
+    },
+    {
+      "id": "HP:0000550",
+      "name": "Undetectable electroretinogram"
+    },
+    {
+      "id": "HP:0000551",
+      "name": "Color vision defect"
+    },
+    {
+      "id": "HP:0000563",
+      "name": "Keratoconus"
+    },
+    {
+      "id": "HP:0000572",
+      "name": "Visual loss"
+    },
+    {
+      "id": "HP:0000577",
+      "name": "Exotropia"
+    },
+    {
+      "id": "HP:0000580",
+      "name": "Pigmentary retinopathy"
+    },
+    {
+      "id": "HP:0000602",
+      "name": "Ophthalmoplegia"
+    },
+    {
+      "id": "HP:0000603",
+      "name": "Central scotoma"
+    },
+    {
+      "id": "HP:0000608",
+      "name": "Macular degeneration"
+    },
+    {
+      "id": "HP:0000610",
+      "name": "Abnormal choroid morphology"
+    },
+    {
+      "id": "HP:0000613",
+      "name": "Photophobia"
+    },
+    {
+      "id": "HP:0000618",
+      "name": "Blindness"
+    },
+    {
+      "id": "HP:0000622",
+      "name": "Blurred vision"
+    },
+    {
+      "id": "HP:0000639",
+      "name": "Nystagmus"
+    },
+    {
+      "id": "HP:0000648",
+      "name": "Optic atrophy"
+    },
+    {
+      "id": "HP:0000649",
+      "name": "Abnormality of visual evoked potentials"
+    },
+    {
+      "id": "HP:0000662",
+      "name": "Nyctalopia"
+    },
+    {
+      "id": "HP:0000729",
+      "name": "Autistic behavior"
+    },
+    {
+      "id": "HP:0000842",
+      "name": "Hyperinsulinemia"
+    },
+    {
+      "id": "HP:0001103",
+      "name": "Abnormal macular morphology"
+    },
+    {
+      "id": "HP:0001105",
+      "name": "Retinal atrophy"
+    },
+    {
+      "id": "HP:0001116",
+      "name": "Macular pseudocoloboma"
+    },
+    {
+      "id": "HP:0001123",
+      "name": "Visual field defect"
+    },
+    {
+      "id": "HP:0001133",
+      "name": "Constriction of peripheral visual field"
+    },
+    {
+      "id": "HP:0001139",
+      "name": "Chorioretinal scalloped atrophy"
+    },
+    {
+      "id": "HP:0001141",
+      "name": "Severely reduced visual acuity"
+    },
+    {
+      "id": "HP:0001142",
+      "name": "Lenticonus"
+    },
+    {
+      "id": "HP:0001249",
+      "name": "Intellectual disability"
+    },
+    {
+      "id": "HP:0001250",
+      "name": "Seizure"
+    },
+    {
+      "id": "HP:0001252",
+      "name": "Hypotonia"
+    },
+    {
+      "id": "HP:0001263",
+      "name": "Global developmental delay"
+    },
+    {
+      "id": "HP:0001270",
+      "name": "Motor delay"
+    },
+    {
+      "id": "HP:0001483",
+      "name": "Eye poking"
+    },
+    {
+      "id": "HP:0002084",
+      "name": "Encephalocele"
+    },
+    {
+      "id": "HP:0002172",
+      "name": "Postural instability"
+    },
+    {
+      "id": "HP:0002269",
+      "name": "Abnormality of neuronal migration"
+    },
+    {
+      "id": "HP:0002317",
+      "name": "Unsteady gait"
+    },
+    {
+      "id": "HP:0004374",
+      "name": "Hemiplegia/hemiparesis"
+    },
+    {
+      "id": "HP:0006817",
+      "name": "Aplasia/Hypoplasia of the cerebellar vermis"
+    },
+    {
+      "id": "HP:0007401",
+      "name": "Macular atrophy"
+    },
+    {
+      "id": "HP:0007641",
+      "name": "Dyschromatopsia"
+    },
+    {
+      "id": "HP:0007663",
+      "name": "Reduced visual acuity"
+    },
+    {
+      "id": "HP:0007675",
+      "name": "Progressive night blindness"
+    },
+    {
+      "id": "HP:0007677",
+      "name": "Vitelliform macular lesion"
+    },
+    {
+      "id": "HP:0007695",
+      "name": "Abnormal pupillary light reflex"
+    },
+    {
+      "id": "HP:0007703",
+      "name": "Abnormal retinal pigmentation"
+    },
+    {
+      "id": "HP:0007704",
+      "name": "Paroxysmal involuntary eye movements"
+    },
+    {
+      "id": "HP:0007722",
+      "name": "Retinal pigment epithelial atrophy"
+    },
+    {
+      "id": "HP:0007730",
+      "name": "Iris hypopigmentation"
+    },
+    {
+      "id": "HP:0007737",
+      "name": "Spicular pigmentation of the retina"
+    },
+    {
+      "id": "HP:0007750",
+      "name": "Hypoplasia of the fovea"
+    },
+    {
+      "id": "HP:0007754",
+      "name": "Macular dystrophy"
+    },
+    {
+      "id": "HP:0007787",
+      "name": "Posterior subcapsular cataract"
+    },
+    {
+      "id": "HP:0007793",
+      "name": "Granular macular appearance"
+    },
+    {
+      "id": "HP:0007814",
+      "name": "Retinal pigment epithelial mottling"
+    },
+    {
+      "id": "HP:0007830",
+      "name": "Adult-onset night blindness"
+    },
+    {
+      "id": "HP:0007843",
+      "name": "Attenuation of retinal blood vessels"
+    },
+    {
+      "id": "HP:0007894",
+      "name": "Fundus hypopigmentation"
+    },
+    {
+      "id": "HP:0007899",
+      "name": "Retinal nonattachment"
+    },
+    {
+      "id": "HP:0007913",
+      "name": "Reticular retinal dystrophy"
+    },
+    {
+      "id": "HP:0007924",
+      "name": "Slow decrease in visual acuity"
+    },
+    {
+      "id": "HP:0007963",
+      "name": "Abnormal fundus autofluorescence pattern"
+    },
+    {
+      "id": "HP:0007980",
+      "name": "Absent retinal pigment epithelium"
+    },
+    {
+      "id": "HP:0007987",
+      "name": "Progressive visual field defects"
+    },
+    {
+      "id": "HP:0007994",
+      "name": "Peripheral visual field loss"
+    },
+    {
+      "id": "HP:0008002",
+      "name": "Abnormal macular pigmentation"
+    },
+    {
+      "id": "HP:0008046",
+      "name": "Abnormal retinal vascular morphology"
+    },
+    {
+      "id": "HP:0008323",
+      "name": "Abnormal light- and dark-adapted electroretinogram"
+    },
+    {
+      "id": "HP:0008527",
+      "name": "Congenital sensorineural hearing impairment"
+    },
+    {
+      "id": "HP:0011342",
+      "name": "Mild global developmental delay"
+    },
+    {
+      "id": "HP:0011484",
+      "name": "Posterior synechiae of the anterior chamber"
+    },
+    {
+      "id": "HP:0011488",
+      "name": "Abnormal corneal endothelium morphology"
+    },
+    {
+      "id": "HP:0011505",
+      "name": "Cystoid macular edema"
+    },
+    {
+      "id": "HP:0011506",
+      "name": "Choroidal neovascularization"
+    },
+    {
+      "id": "HP:0011510",
+      "name": "Drusen"
+    },
+    {
+      "id": "HP:0012045",
+      "name": "Retinal flecks"
+    },
+    {
+      "id": "HP:0012230",
+      "name": "Rhegmatogenous retinal detachment"
+    },
+    {
+      "id": "HP:0012426",
+      "name": "Optic disc drusen"
+    },
+    {
+      "id": "HP:0012434",
+      "name": "Delayed early-childhood social milestone development"
+    },
+    {
+      "id": "HP:0012508",
+      "name": "Metamorphopsia"
+    },
+    {
+      "id": "HP:0012795",
+      "name": "Abnormal optic disc morphology"
+    },
+    {
+      "id": "HP:0025148",
+      "name": "Dark choroid"
+    },
+    {
+      "id": "HP:0025710",
+      "name": "Late young adult onset"
+    },
+    {
+      "id": "HP:0030211",
+      "name": "Slow pupillary light response"
+    },
+    {
+      "id": "HP:0030329",
+      "name": "Retinal thinning on OCT"
+    },
+    {
+      "id": "HP:0030466",
+      "name": "Abnormal full-field electroretinogram"
+    },
+    {
+      "id": "HP:0030488",
+      "name": "Abnormal central response of multifocal electroretinogram"
+    },
+    {
+      "id": "HP:0030491",
+      "name": "Choriocapillaris atrophy"
+    },
+    {
+      "id": "HP:0030500",
+      "name": "Yellow/white macular lesion"
+    },
+    {
+      "id": "HP:0030506",
+      "name": "Yellow/white retinal lesion"
+    },
+    {
+      "id": "HP:0030610",
+      "name": "Photoreceptor outer segment loss on macular OCT"
+    },
+    {
+      "id": "HP:0030615",
+      "name": "Foveal photoreceptor outer segment loss on macular OCT"
+    },
+    {
+      "id": "HP:0030629",
+      "name": "Perifoveal ring of hyperautofluorescence"
+    },
+    {
+      "id": "HP:0030631",
+      "name": "Hyperautofluorescent macular lesion"
+    },
+    {
+      "id": "HP:0030642",
+      "name": "Fundus albipunctatus"
+    },
+    {
+      "id": "HP:0030786",
+      "name": "Photopsia"
+    },
+    {
+      "id": "HP:0030825",
+      "name": "Absent foveal reflex"
+    },
+    {
+      "id": "HP:0031152",
+      "name": "Full-thickness macular hole"
+    },
+    {
+      "id": "HP:0031605",
+      "name": "Abnormal fundus pigmentation"
+    }
+  ],
+  "omim_ids": "OMIM:608161;OMIM:608133;OMIM:613105;OMIM:169150;OMIM:136880",
+  "hpo_ids": "HP:0000006;HP:0000007;HP:0000365;HP:0000405;HP:0000407;HP:0000478;HP:0000493;HP:0000501;HP:0000504;HP:0000505;HP:0000510;HP:0000512;HP:0000518;HP:0000529;HP:0000533;HP:0000540;HP:0000541;HP:0000543;HP:0000545;HP:0000546;HP:0000550;HP:0000551;HP:0000563;HP:0000572;HP:0000577;HP:0000580;HP:0000602;HP:0000603;HP:0000608;HP:0000610;HP:0000613;HP:0000618;HP:0000622;HP:0000639;HP:0000648;HP:0000649;HP:0000662;HP:0000729;HP:0000842;HP:0001103;HP:0001105;HP:0001116;HP:0001123;HP:0001133;HP:0001139;HP:0001141;HP:0001142;HP:0001249;HP:0001250;HP:0001252;HP:0001263;HP:0001270;HP:0001483;HP:0002084;HP:0002172;HP:0002269;HP:0002317;HP:0004374;HP:0006817;HP:0007401;HP:0007641;HP:0007663;HP:0007675;HP:0007677;HP:0007695;HP:0007703;HP:0007704;HP:0007722;HP:0007730;HP:0007737;HP:0007750;HP:0007754;HP:0007787;HP:0007793;HP:0007814;HP:0007830;HP:0007843;HP:0007894;HP:0007899;HP:0007913;HP:0007924;HP:0007963;HP:0007980;HP:0007987;HP:0007994;HP:0008002;HP:0008046;HP:0008323;HP:0008527;HP:0011342;HP:0011484;HP:0011488;HP:0011505;HP:0011506;HP:0011510;HP:0012045;HP:0012230;HP:0012426;HP:0012434;HP:0012508;HP:0012795;HP:0025148;HP:0025710;HP:0030211;HP:0030329;HP:0030466;HP:0030488;HP:0030491;HP:0030500;HP:0030506;HP:0030610;HP:0030615;HP:0030629;HP:0030631;HP:0030642;HP:0030786;HP:0030825;HP:0031152;HP:0031605",
+  "error": ""
+}
