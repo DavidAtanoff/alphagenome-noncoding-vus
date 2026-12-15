@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.14](https://img.shields.io/badge/Python-3.14-blue.svg)](https://www.python.org/)
 
-> **Author:** David Atanoff, high school student researcher  
+> **Author:** David Atanoff  
 > **Status:** v1.0.0 research snapshot, 2026-12-15  
 > **DOI:** *(Zenodo DOI will be minted upon v1.0.0 release)*  
 > **Code license:** MIT · **Documentation/data license:** CC BY 4.0 (see `LICENSE` and `CITATION.cff`)
@@ -22,7 +22,7 @@
 - **The calibration sets are small.** Statistical uncertainty is wide, and the control cell type sometimes separated variants as well as or better than the disease-relevant cell type. Cell-type specificity was **not demonstrated**.
 - **AlphaGenome outputs are for non-commercial research only**, are not validated for clinical use, and must not be used to train models. Follow all terms from Google DeepMind, ClinVar, gnomAD, OpenTargets, ChEMBL, DGIdb, HPO, and PubMed.
 - **Novelty is not proven.** "Zero exact PubMed hits" only means the exact query used here returned zero hits. ClinVar already contains these VCV records, literature may use different notation, and EuropePMC checks were partly unavailable.
-- **AI-use transparency.** AI agents assisted with coding, API orchestration, and drafting. The student defined the questions, directed the analysis, checked outputs, and is responsible for every claim. This is not wet-lab work and does not represent professional medical or genetics credentials.
+- **AI-use transparency.** AI agents assisted with coding, API orchestration, and drafting. The author defined the questions, directed the analysis, checked outputs, and is responsible for every claim. This is not wet-lab work and is not clinical genetics interpretation.
 
 ---
 
@@ -198,7 +198,6 @@ Screening rule: VUS were scored with Atlas (`AVI_SCORE`, feature importance, spl
 ```
 alphagenome-noncoding-vus/
 ├── README.md                       # this file
-├── HIGH_SCHOOL_STUDENT_NEXT_STEPS.md  # publication, competition, outreach, ethics roadmap
 ├── LICENSE
 ├── CITATION.cff
 ├── requirements.txt
@@ -291,12 +290,10 @@ du -sh data
 
 - **No patient data were accessed, collected, or generated.** All analyses use public aggregate variant databases.
 - **No medical advice.** Do not use this repository to interpret a real person's genetic result. Refer clinical questions to a certified genetic counselor or clinician.
-- **AI assistance must be disclosed** according to the rules of your school, science fair, journal, or competition. The student is responsible for verifying every number and claim and for being able to explain the pipeline.
-- **Do not overstate credentials or results.** You are a high school student researcher; this is a computational hypothesis-generating project, not clinical validation.
+- **AI assistance is disclosed clearly.** AI agents assisted with coding, API orchestration, and drafting. The author defined the questions, directed the analysis, verified every output, and is responsible for all claims and limitations.
+- **Do not overstate results.** This is a computational hypothesis-generating project, not clinical validation.
 - **No model training on AlphaGenome outputs.** AlphaGenome outputs are used only for non-commercial research analysis under the provider's terms.
 - **Revoke a leaked API key immediately.** Keep local `.env` files out of Git; `.gitignore` excludes them.
-
-See `HIGH_SCHOOL_STUDENT_NEXT_STEPS.md` for publication, competition, outreach email templates, and safety guardrails.
 
 ---
 
