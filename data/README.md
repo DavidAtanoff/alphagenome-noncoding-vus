@@ -1,6 +1,6 @@
 # Data dictionary
 
-This directory contains the frozen, public-data analysis snapshot for v1.0.0 (2026-12-15). It contains no patient-level data, no personal identifiers, and no credentials. Total size is well below 100 MB.
+This directory contains the frozen, public-data analysis snapshot for v1.0.1 (2026-12-15). It contains no patient-level data, no personal identifiers, and no credentials. Total size is well below 100 MB.
 
 ## `domain1_cardiomyopathy/`
 

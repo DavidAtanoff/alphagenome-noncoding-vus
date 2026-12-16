@@ -3,12 +3,13 @@
 **A two-domain computational pilot: inherited cardiomyopathy/arrhythmia and inherited retinal dystrophy**
 
 [![GitHub repository](https://img.shields.io/badge/GitHub-alphagenome--noncoding--vus-181717?logo=github)](https://github.com/DavidAtanoff/alphagenome-noncoding-vus)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25263009.svg)](https://doi.org/10.5281/zenodo.25263009)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.14](https://img.shields.io/badge/Python-3.14-blue.svg)](https://www.python.org/)
 
 > **Author:** David Atanoff  
-> **Status:** v1.0.0 research snapshot, 2026-12-15  
-> **DOI:** *(Zenodo DOI will be minted upon v1.0.0 release)*  
+> **Status:** v1.0.1 research snapshot (data frozen 2026-12-15)  
+> **DOI:** [10.5281/zenodo.25263009](https://doi.org/10.5281/zenodo.25263009)  
 > **Code license:** MIT · **Documentation/data license:** CC BY 4.0 (see `LICENSE` and `CITATION.cff`)
 
 ---
@@ -299,8 +300,11 @@ du -sh data
 
 ## 10. Citation and license
 
-A `CITATION.cff` is included. *(Zenodo DOI will be minted upon v1.0.0 release)*. Until then, cite this repository as:
+A `CITATION.cff` is included. Cite the archived release as:
 
-> David Atanoff. (2026). *Calibrated Prioritization of Non-Coding Variants of Uncertain Significance with AlphaGenome Atlas and AlphaGenome 2* (v1.0.0) [Computer software and dataset]. GitHub. https://github.com/DavidAtanoff/alphagenome-noncoding-vus
+> David Atanoff. (2026). *Calibrated Prioritization of Non-Coding Variants of Uncertain Significance with AlphaGenome Atlas and AlphaGenome 2* (v1.0.1) [Computer software and dataset]. Zenodo. https://doi.org/10.5281/zenodo.25263009
+
+- **GitHub:** https://github.com/DavidAtanoff/alphagenome-noncoding-vus
+- **Zenodo DOI (v1.0.1):** https://doi.org/10.5281/zenodo.25263009
 
 Code is released under the **MIT License**. Documentation, figures, and derived data tables are released under **CC BY 4.0**, subject to the terms of the original public databases (ClinVar, gnomAD, OpenTargets, ChEMBL, DGIdb, HPO, PubMed, and AlphaGenome). If you reuse this work, keep the limitations and disclaimers intact.
