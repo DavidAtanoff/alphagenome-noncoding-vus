@@ -14,6 +14,22 @@
 
 ---
 
+## v2 computational extension (2026-12-16) — direct evidence
+
+**Status:** local computational extension; the v1.0.1 snapshot (`data/`, `figures/`, tag `v1.0.1`) is unchanged. No wet-lab validation; not clinical. Full details: [`RESULTS_V2.md`](RESULTS_V2.md), [`BENCHMARK_MANUSCRIPT_V2.md`](BENCHMARK_MANUSCRIPT_V2.md), [`src/v2/README.md`](src/v2/README.md); tables in [`results/v2/`](results/v2/), figures in [`figures_v2/`](figures_v2/).
+
+**Direct evidence**
+
+- **No disease-condition advantage for AG2 on ClinVar labels.** Full primary rare calibration (n=209): AG2 disease splice max AUROC 0.9355 vs hepatocyte 0.9674; paired ΔAUROC −0.0319 (95% CI −0.0646 to −0.0041, p=0.030). Nested-CV composites: disease 0.9414 vs hepatocyte 0.9518; delta 0.8344. External SpliceAI 0.968, Pangolin 0.981, Atlas junction 0.979.
+- **Unselected deep-intronic cohort (1,728 SNVs; 39 P/LP, 1,543 B/LB).** SpliceAI AUROC 0.929 (PR 0.766), Atlas AVI lookup 0.908 (PR 0.473), CADD 0.764. Pangolin coverage is complete (1,728/1,728: 368 cached Broad API + 1,360 local open-source Pangolin; validation 12/12 MANE round-3 exact, 10/12 overall, max |difference| 0.004382); full-cohort Pangolin AUROC is 0.976 (PR 0.751; recall@top-39 0.718; FPR@top-39 0.007; n=1,582 labeled). Live AG2 covers 678 variants (39 P/LP + 639 B/LB: 78 matched + 600 random B/LB): disease splice max AUROC 0.859 (PR 0.520) vs hepatocyte 0.922 (PR 0.752); disease RNA 0.742 vs hepatocyte 0.849.
+- **MFASS independent splicing assay (500 live AG2 variants, 250 SDV/250 non-SDV).** Disease splice max AUROC 0.8308 (PR 0.8628) vs hepatocyte 0.8573 (PR 0.8717); disease > hepatocyte in 281/500; delta AUROC 0.5119. Published full MFASS: SpliceAI 0.8193, Pangolin 0.8882.
+- **Non-splicing regulatory MPRA (Kircher et al. 2019; 200 variants: 100 strong/100 neutral; 27 elements, 6 liver/HepG2).** Chromatin features carry the signal: all 200 hepatocyte ATAC AUROC 0.7936 (PR 0.8242, Spearman ρ=0.5002), CHIP_HISTONE 0.7645, DNase 0.7460, CAGE 0.7241; RNA |LFC| max 0.6042; the raw composite `regulatory_max_abs` is RNA-scale-dominated (0.6042). Liver/HepG2 elements (n=100): hepatocyte ATAC 0.8416 vs heart 0.7828 vs retina 0.7908; hepatocyte−heart ΔAUROC +0.0588 (95% CI −0.0224 to 0.1554, p=0.196), hepatocyte−retina +0.0508 (p=0.292) — no significant tissue-specific advantage. Non-liver (n=100): hepatocyte ATAC 0.7532 vs heart 0.7484 vs retina 0.6756. Within-condition z normalization leaves per-condition AUROC/PR-AUC/Spearman unchanged (monotonic); disease-max z ATAC all 200 0.7717 vs hepatocyte 0.7936. Cell-conditioned `SC_GENE_EXPRESSION_DENOISED` (40 variants, 80 rows, 0 errors; heart/retina only, no hepatocyte reference): heart `cell_any_max_abs` AUROC 0.7125 (PR 0.7638; ρ=0.4520), `cell_target_max_abs` 0.7447 (PR 0.8167; ρ=0.4397); retina 0.5900/0.6421; weaker than bulk ATAC.
+- **Scale-audit correction.** The 3.5–8.6× hepatocyte-over-disease ratio applies only to **splice features** (junction/max 3.53×, usage 6.67×, site 8.59×). Non-splice features differ: RNA |LFC| 1.30× and any_track_max_abs 0.84×. `verify_v2.py` checks paired ratio >1 only for `splice_*` rows.
+- **Other negative/null checks.** GTEx tissue-specific eQTL positive controls (16) directional accuracy 0.25 raw/0.375 z; cell-conditioned top-6 VUS |LFC| ≤0.0268; live AG2 ISM median disease 2.68 vs hepatocyte 6.02 (disease larger 5/33); LOGO CV external 0.966 vs AG2 disease 0.927; ClinVar criteria circularity not cleanly removable.
+- **Reproduce/verify.** `python -m py_compile src/v2/*.py verify_v2.py && python verify_snapshot.py && python verify_v2.py && python -m src.v2.audit_numbers_v2`. Figures 1–8 are in `figures_v2/` (fig8 = MPRA).
+
+---
+
 ## ⚠️ Medical and research disclaimers (read first)
 
 - **This is not medical advice and not a diagnostic test.** Nothing here can be used to diagnose, predict, prevent, or treat any person's disease. Variant interpretations must be performed by qualified clinical geneticists and genetic counselors in an accredited clinical laboratory.

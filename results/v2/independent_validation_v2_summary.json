@@ -1,0 +1,137 @@
+{
+  "v1_snapshot_date": "2026-12-15",
+  "v1_noncoding_rows": 1916,
+  "v2_noncoding_rows": 10032,
+  "v1_v2_shared_variant_keys": 1916,
+  "n_temporal_reclassifications": 0,
+  "n_v2_last_evaluated_after_2026_12_15": 0,
+  "v2_max_last_evaluated_expert_panel": "2026/07/20 00:00",
+  "n_expert_panel_total": 40,
+  "n_expert_panel_snv": 33,
+  "n_expert_panel_snv_plp": 20,
+  "n_expert_panel_snv_blb": 9,
+  "n_expert_panel_snv_vus": 4,
+  "n_expert_panel_snv_in_calibration": 27,
+  "n_expert_panel_snv_new": 6,
+  "n_expert_panel_indels": 7,
+  "timestamp": "2026-12-16T17:51:43Z",
+  "notes": [
+    "Temporal holdout: no v1-v2 classification changes were present, and no variant had a ClinVar last_evaluated date after the v1 snapshot date.",
+    "Expert-panel route: 40 expert-panel rows; 33 SNVs (20 PLP, 9 BLB, 4 VUS). 27/33 SNVs are already in the v2 calibration set, so this is not a fully independent test.",
+    "Only 6 expert-panel SNVs are new to the calibration set (2 PLP, 4 VUS, 0 BLB), so a new-only PLP-vs-BLB AUROC is not estimable.",
+    "Expert-panel indels are retained in the cohort output but not included in the SNV AUROC analysis."
+  ],
+  "external_pangolin_scored_snv": 33,
+  "ag2_scored_snv": 33,
+  "expert_panel_metrics_note": "AUROC is expert-panel PLP vs BLB SNVs only; 27/33 SNVs overlap the calibration set, so this is not an independent validation.",
+  "top_metrics": [
+    {
+      "predictor": "spliceai_max",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.9472222222222223,
+      "median_plp": 0.925,
+      "median_blb": 0.0
+    },
+    {
+      "predictor": "atlas_splice_junctions_gene_max_abs",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.9277777777777778,
+      "median_plp": 3.73046875,
+      "median_blb": 0.1622314453125
+    },
+    {
+      "predictor": "ag2_hepatocyte_splice_max_abs",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.9277777777777778,
+      "median_plp": 4.58984375,
+      "median_blb": 0.08929443359375
+    },
+    {
+      "predictor": "pangolin_max",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.9277777777777777,
+      "median_plp": 0.7835000000000001,
+      "median_blb": 0.02
+    },
+    {
+      "predictor": "atlas_splice_site_usage_gene_max_abs",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.9138888888888889,
+      "median_plp": 0.5650458335876465,
+      "median_blb": 0.015625
+    },
+    {
+      "predictor": "avi_raw",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.9111111111111111,
+      "median_plp": 1.3253622651100159,
+      "median_blb": 0.0024637652095407
+    },
+    {
+      "predictor": "avi_phred",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.9111111111111111,
+      "median_plp": 26.43554631211913,
+      "median_blb": 3.1131987967260843
+    },
+    {
+      "predictor": "ag2_disease_splice_max_abs",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.8944444444444445,
+      "median_plp": 2.037109375,
+      "median_blb": 0.06719970703125
+    },
+    {
+      "predictor": "cadd_phred",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.8888888888888888,
+      "median_plp": 28.4,
+      "median_blb": 5.808
+    },
+    {
+      "predictor": "ag2_hepatocyte_rna_lfc_abs",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.8611111111111112,
+      "median_plp": 0.0236763954162597,
+      "median_blb": 0.0044012069702148
+    },
+    {
+      "predictor": "phylop100way",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.861111111111111,
+      "median_plp": 6.0663,
+      "median_blb": 0.428843
+    },
+    {
+      "predictor": "ag2_disease_rna_lfc_abs",
+      "n_scored": 29,
+      "n_plp": 20,
+      "n_blb": 9,
+      "auroc": 0.8277777777777777,
+      "median_plp": 0.01603198051452635,
+      "median_blb": 0.0022566318511962
+    }
+  ]
+}

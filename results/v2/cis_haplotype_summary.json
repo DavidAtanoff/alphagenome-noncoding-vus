@@ -1,0 +1,35 @@
+{
+  "n_variants": 304,
+  "n_with_rsid": 211,
+  "n_in_1000g_phased_with_alt_het": 58,
+  "status_counts": {
+    "no_genotypes": 137,
+    "no_rsid": 93,
+    "ok": 58,
+    "allele_mismatch": 8,
+    "fetch_error": 7,
+    "no_phased_ref_alt_heterozygotes": 1
+  },
+  "max_pair_distance_bp": 10000,
+  "n_same_gene_pairs": 1461,
+  "phase_pattern_counts": {
+    "not_evaluable_no_double_het": 1430,
+    "trans_only": 14,
+    "cis_only": 10,
+    "both_cis_and_trans": 7
+  },
+  "n_phase_informative_pairs": 31,
+  "n_cis_only_pairs": 10,
+  "n_trans_only_pairs": 14,
+  "n_both_phase_pairs": 7,
+  "n_candidates": 33,
+  "n_candidates_in_1000g": 0,
+  "n_candidates_with_informative_pair": 0,
+  "reference": "Ensembl Variation REST individual genotypes; 1000 Genomes phase 3 (GRCh38 mappings)",
+  "notes": [
+    "1000 Genomes phase 3 is a common-variant reference panel; many rare ClinVar variants are absent and labelled not evaluable.",
+    "Population-level phased genotypes are not patient phasing and do not prove a clinical cis haplotype.",
+    "gnomAD v4 does not support variant_cooccurrence; gnomAD v2.1 co-occurrence is restricted to coding/UTR variants and was not used.",
+    "Pairs are restricted to the same gene and within the specified distance window; cis/trans counts use samples heterozygous for both variants."
+  ]
+}

@@ -1,0 +1,551 @@
+gene,condition_label,length,start,end,gradient_score,distance_to_tss,columns
+MYH7,hepatocyte,100kb,23435124,23436124,0.029448876512104205,-36,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23418124,23419124,0.01661632306389884,-17036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23417124,23418124,0.014863748797797704,-18036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23438124,23439124,0.012277275266951559,2964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23447124,23448124,0.01090954125517064,11964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23436124,23437124,0.007210185218664374,964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23437124,23438124,0.006916629269833698,1964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23448124,23449124,0.005326834208803104,12964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23443124,23444124,0.0034885640919623093,7964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23446124,23447124,0.003401584350400466,10964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23457124,23458124,0.003369917313983929,21964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23402124,23403124,0.0033465364540005093,-33036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23478124,23479124,0.0030144981282633526,42964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23434124,23435124,0.002737851398994164,-1036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23412124,23413124,0.0024149869675173237,-23036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23462124,23463124,0.0022265161498854387,26964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23414124,23415124,0.0020386482717482247,-21036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23469124,23470124,0.0017998367297441425,33964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23492124,23493124,0.0017977944056405347,56964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23471124,23472124,0.0017547967079268652,35964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23439124,23440124,0.001713527771063179,3964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23426124,23427124,0.001611027551035144,-9036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23454124,23455124,0.0016073783070135773,18964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23432124,23433124,0.0016066379208872664,-3036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,hepatocyte,100kb,23401124,23402124,0.001581585767254157,-34036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47352166,47353166,0.05868751378683408,-36,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47354166,47355166,0.03613122387288175,1964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47351166,47352166,0.03407580832946412,-1036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47345166,47346166,0.018496186781819364,-7036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47353166,47354166,0.016373890931467534,964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47341166,47342166,0.007697323265659449,-11036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47307166,47308166,0.006146693027272435,-45036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47331166,47332166,0.0053789807318500625,-21036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47350166,47351166,0.00525175340388099,-2036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47308166,47309166,0.005171723987864987,-44036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47339166,47340166,0.0047476350287035006,-13036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47348166,47349166,0.004714942164036116,-4036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47382166,47383166,0.004016445656421681,29964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47349166,47350166,0.003161045896426356,-3036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47330166,47331166,0.002779791947067797,-22036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47377166,47378166,0.002710928837337909,24964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47409166,47410166,0.0027031774232694804,56964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47388166,47389166,0.0026299581287415864,35964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47321166,47322166,0.0025929126467871106,-31036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47347166,47348166,0.0025578528321179178,-5036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47327166,47328166,0.002542546568482069,-25036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47343166,47344166,0.0024886768195267707,-9036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47332166,47333166,0.0023362997358109634,-20036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47355166,47356166,0.002302008826356936,2964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,hepatocyte,100kb,47325166,47326166,0.0022776423834838526,-27036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47352166,47353166,0.030240173307756458,-36,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47351166,47352166,0.012155059399032114,-1036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47354166,47355166,0.008845180415559624,1964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47355166,47356166,0.006272857887310793,2964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47348166,47349166,0.0038700919998263896,-4036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47337166,47338166,0.003511113201876111,-15036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47394166,47395166,0.0034602256851389295,41964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47331166,47332166,0.0032416026026061743,-21036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47353166,47354166,0.003085166390016488,964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47350166,47351166,0.0028163759293078645,-2036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47349166,47350166,0.0028011488050423143,-3036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47335166,47336166,0.0025108281190963136,-17036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47408166,47409166,0.0023685016403363892,55964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47332166,47333166,0.0022396670437628825,-20036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47378166,47379166,0.0019587581394045965,25964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47347166,47348166,0.00195713890819661,-5036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47333166,47334166,0.0019274896271393983,-19036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47341166,47342166,0.0018803326082821401,-11036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47407166,47408166,0.0018223626397434166,54964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47343166,47344166,0.001800943654175663,-9036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47346166,47347166,0.0017570623513407122,-6036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47342166,47343166,0.0015880334416462434,-10036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47296166,47297166,0.0014548394938635723,-56036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47334166,47335166,0.0014384757960231994,-18036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYBPC3,heart regular cardiac myocyte,100kb,47376166,47377166,0.0013873370936309663,23964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156114586,156115586,0.005352412092692987,375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156096586,156097586,0.0033580104363134322,-17625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156115586,156116586,0.0030881472782637314,1375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156123586,156124586,0.002849489734855214,9375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156113586,156114586,0.0027576863841673395,-625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156138586,156139586,0.0024800031983975668,24375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156129586,156130586,0.0022236187744881317,15375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156135586,156136586,0.002029033226633381,21375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156137586,156138586,0.0019586499119470867,23375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156105586,156106586,0.0016607600261625752,-8625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156122586,156123586,0.0016093448910567687,8375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156126586,156127586,0.001484606660106666,12375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156125586,156126586,0.001447223989366869,11375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156136586,156137586,0.0014282387265105374,22375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156103586,156104586,0.001364351821908926,-10625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156102586,156103586,0.0013584449672993963,-11625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156139586,156140586,0.0012629788584479639,25375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156128586,156129586,0.0012627696390103448,14375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156134586,156135586,0.0009387359618250859,20375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156155586,156156586,0.0007158239141197326,41375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156106586,156107586,0.0006878445910230565,-7625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156101586,156102586,0.0006610760260572715,-12625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156130586,156131586,0.0005712105318013177,16375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156093586,156094586,0.0005143910604671193,-20625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,heart regular cardiac myocyte,100kb,156104586,156105586,0.0005050576206276972,-9625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156113586,156114586,0.002739859320803546,-625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156114586,156115586,0.002713331915832118,375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156105586,156106586,0.0026689192227485987,-8625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156115586,156116586,0.0023803021306579024,1375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156129586,156130586,0.002150797680494737,15375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156138586,156139586,0.002069209398963613,24375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156103586,156104586,0.0019910993673919867,-10625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156128586,156129586,0.0015770991450528076,14375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156106586,156107586,0.0014062782934566019,-7625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156135586,156136586,0.0011516467416913126,21375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156137586,156138586,0.0011099402025021958,23375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156139586,156140586,0.0010445641124085107,25375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156102586,156103586,0.0010329131244316552,-11625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156136586,156137586,0.0010326082779736141,22375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156123586,156124586,0.0009986665202142205,9375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156118586,156119586,0.0009274124447296378,4375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156122586,156123586,0.000675801970492009,8375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156117586,156118586,0.0005763654162316123,3375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156134586,156135586,0.0005758843448336356,20375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156130586,156131586,0.0005620505466045094,16375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156145586,156146586,0.0005474281272511398,31375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156112586,156113586,0.0004888196614225398,-1625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156082586,156083586,0.00048255489797509684,-31625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156111586,156112586,0.0004808623744275606,-2625,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+LMNA,hepatocyte,100kb,156119586,156120586,0.00047503527382011785,5375,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38649240,38650240,0.017803040960786505,53,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38634240,38635240,0.012045031614932495,-14947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38669240,38670240,0.010729553137983499,20053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38625240,38626240,0.00863009512914184,-23947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38648240,38649240,0.008127493390819262,-947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38626240,38627240,0.007451049381277985,-22947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38629240,38630240,0.006605796701979465,-19947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38590240,38591240,0.00502901748884581,-58947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38658240,38659240,0.0037053069179686475,9053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38630240,38631240,0.0035169116087997326,-18947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38636240,38637240,0.003334022289645493,-12947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38654240,38655240,0.00332099745364607,5053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38653240,38654240,0.00326086046831014,4053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38635240,38636240,0.002715382524988299,-13947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38624240,38625240,0.0024061512258480946,-24947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38627240,38628240,0.0022836620105799797,-21947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38623240,38624240,0.002048752854787562,-25947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38640240,38641240,0.002046756224233661,-8947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38603240,38604240,0.0019537361329267674,-45947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38641240,38642240,0.0019318655895507388,-7947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38632240,38633240,0.0018968122637190543,-16947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38646240,38647240,0.0018895371586924365,-2947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38662240,38663240,0.0018557000590620134,13053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38616240,38617240,0.0018083705279326474,-32947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,hepatocyte,100kb,38581240,38582240,0.0017832412735658742,-67947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23435124,23436124,0.02900514448733221,-36,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23443124,23444124,0.01654918997759046,7964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23438124,23439124,0.01543100435382843,2964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23436124,23437124,0.0061614824632671246,964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23441124,23442124,0.0044915946320305475,5964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23437124,23438124,0.0029113314209393243,1964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23442124,23443124,0.002446180301034506,6964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23434124,23435124,0.0024146417184406598,-1036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23432124,23433124,0.0022681206308772695,-3036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23431124,23432124,0.002257524492123958,-4036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23433124,23434124,0.002097553014316552,-2036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23430124,23431124,0.002070665153690194,-5036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23395124,23396124,0.0020101884947950305,-40036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23446124,23447124,0.0019789100595936954,10964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23469124,23470124,0.0016065409080373134,33964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23427124,23428124,0.0014951916689099735,-8036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23439124,23440124,0.001445538329611629,3964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23429124,23430124,0.0014083089257095204,-6036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23444124,23445124,0.001401541844046203,8964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23440124,23441124,0.0013814877494658284,4964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23376124,23377124,0.0013654581312145934,-59036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23494124,23495124,0.0013327940002173186,58964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23428124,23429124,0.0013096534823165999,-7036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23412124,23413124,0.001263255028985226,-23036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+MYH7,heart regular cardiac myocyte,100kb,23478124,23479124,0.0012186264537987505,42964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38634240,38635240,0.04007884885003589,-14947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38633240,38634240,0.03343060919572053,-15947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38632240,38633240,0.02011071242236332,-16947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38649240,38650240,0.016860138405487345,53,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38630240,38631240,0.009131942359673418,-18947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38648240,38649240,0.0058124047348871955,-947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38646240,38647240,0.004709647518645632,-2947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38629240,38630240,0.0040155613813532545,-19947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38608240,38609240,0.0037333051980576763,-40947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38620240,38621240,0.0033815743180499467,-28947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38603240,38604240,0.003350913013010993,-45947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38626240,38627240,0.0029500050355542023,-22947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38635240,38636240,0.0026712672832836723,-13947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38692240,38693240,0.0026245301257351032,43053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38708240,38709240,0.0025465607423492674,59053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38622240,38623240,0.0023062130630788712,-26947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38687240,38688240,0.0021219717172991986,38053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38662240,38663240,0.0020952435042040952,13053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38641240,38642240,0.002042021380886667,-7947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38587240,38588240,0.002041126497002121,-61947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38613240,38614240,0.001973487870844196,-35947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38604240,38605240,0.0019346173983421408,-44947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38609240,38610240,0.001837824409816507,-39947,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38650240,38651240,0.0018264462777055994,1053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+SCN5A,heart regular cardiac myocyte,100kb,38665240,38666240,0.0017600137000826895,16053,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2444471,2445471,0.03374575063913931,-37,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2449471,2450471,0.018917154419915358,4963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2474471,2475471,0.015524457899871608,29963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2445471,2446471,0.006632457730231617,963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2443471,2444471,0.006069680194411131,-1037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2452471,2453471,0.004571300675562999,7963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2446471,2447471,0.0045178429513733015,1963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2475471,2476471,0.0033287599354376537,30963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2409471,2410471,0.0031038564729415218,-35037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2442471,2443471,0.0029536811995932565,-2037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2400471,2401471,0.0028518241608517262,-44037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2508471,2509471,0.002847754789921137,63963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2450471,2451471,0.0026541966317247256,5963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2447471,2448471,0.002623597144822257,2963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2476471,2477471,0.002334011606129061,31963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2463471,2464471,0.0023253187731365763,18963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2382471,2383471,0.002277813742170915,-62037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2472471,2473471,0.0022253782413862687,27963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2473471,2474471,0.0021170821239982047,28963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2460471,2461471,0.0020469667261893967,15963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2459471,2460471,0.0020371265123368997,14963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2402471,2403471,0.0019602663975064115,-42037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2469471,2470471,0.0019406415014674569,24963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2414471,2415471,0.0019035191060662172,-30037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,heart regular cardiac myocyte,100kb,2390471,2391471,0.001827657767969157,-54037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150955340,150956340,0.04086957035372241,-22481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150962340,150963340,0.030620024251088507,-15481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150961340,150962340,0.02102368390353325,-16481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150960340,150961340,0.014133091157740299,-17481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150954340,150955340,0.008534117472652812,-23481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150964340,150965340,0.006142480018224744,-13481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150971340,150972340,0.0055392454600062405,-6481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150957340,150958340,0.005326312139202924,-20481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150927340,150928340,0.005292617934494677,-50481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150953340,150954340,0.004711347587758785,-24481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150959340,150960340,0.004068988195870918,-18481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150952340,150953340,0.0037901142031223603,-25481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150945340,150946340,0.003784338413133894,-32481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150956340,150957340,0.003575964755880584,-21481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150983340,150984340,0.0033414727517437,5519,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150949340,150950340,0.003325502722639299,-28481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150978340,150979340,0.0033035876672284875,519,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150977340,150978340,0.003284043229286918,-481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150938340,150939340,0.0032046023821215683,-39481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150951340,150952340,0.002815110056920015,-26481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150974340,150975340,0.002799362997674159,-3481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150947340,150948340,0.0027642069060194387,-30481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150972340,150973340,0.0026380475155993815,-5481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,151010340,151011340,0.0025873411900940646,32519,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNH2,heart regular cardiac myocyte,100kb,150958340,150959340,0.002500483614076181,-19481,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2474471,2475471,0.016395195120194748,29963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2462471,2463471,0.015866545617519635,17963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2444471,2445471,0.014558449206428814,-37,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2460471,2461471,0.013570584672211842,15963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2449471,2450471,0.006041847017575434,4963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2461471,2462471,0.0052172720779166655,16963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2463471,2464471,0.005094175420583804,18963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2452471,2453471,0.004179068928456681,7963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2445471,2446471,0.004028531547437618,963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2459471,2460471,0.0038523157907483395,14963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2470471,2471471,0.0037238116218079598,25963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2443471,2444471,0.0036440439462547807,-1037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2473471,2474471,0.0031138070246900964,28963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2446471,2447471,0.0023636547843812116,1963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2394471,2395471,0.0015734375488043806,-50037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2442471,2443471,0.0015700482157282654,-2037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2451471,2452471,0.001492180038850085,6963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2469471,2470471,0.001456999202616447,24963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2475471,2476471,0.0014120915708862331,30963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2409471,2410471,0.001305918543008529,-35037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2498471,2499471,0.0012967624527352136,53963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2450471,2451471,0.0012729269348670585,5963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2494471,2495471,0.0012717295331512945,49963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2490471,2491471,0.001271407654408008,45963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+KCNQ1,hepatocyte,100kb,2402471,2403471,0.0012058100993950437,-42037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237031647,237032647,0.05662221345378364,-10037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237012647,237013647,0.0401461356713639,-29037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237041647,237042647,0.026809601192872023,-37,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237030647,237031647,0.017546507073170445,-11037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237026647,237027647,0.014445701057509586,-15037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237032647,237033647,0.013424165609689802,-9037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237033647,237034647,0.012947955118842036,-8037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237043647,237044647,0.007588650963889992,1963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237042647,237043647,0.0074022384121831455,963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,236978647,236979647,0.006542657641441298,-63037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237011647,237012647,0.0065107507739324555,-30037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237010647,237011647,0.005383777045050022,-31037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237013647,237014647,0.005291584091363852,-28037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237040647,237041647,0.004791641197918131,-1037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237098647,237099647,0.004137754376574206,56963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237044647,237045647,0.003614837686204091,2963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237065647,237066647,0.0032062877064815577,23963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237097647,237098647,0.003175241806361484,55963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,236980647,236981647,0.0026898497841806837,-61037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237063647,237064647,0.002597831173313296,21963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,236997647,236998647,0.002567073237745925,-44037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,236981647,236982647,0.002457916220751212,-60037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237024647,237025647,0.002452159436261751,-17037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237070647,237071647,0.0023408708800055156,28963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,heart regular cardiac myocyte,100kb,237007647,237008647,0.0022006572863090433,-34037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237012647,237013647,0.06781350799729503,-29037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237041647,237042647,0.026897799965083895,-37,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237027647,237028647,0.01066375405420877,-14037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237009647,237010647,0.008110320122802555,-32037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237046647,237047647,0.007827559660335307,4963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237045647,237046647,0.006804222544672982,3963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237042647,237043647,0.006598460691828962,963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237011647,237012647,0.006228026829354534,-30037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237040647,237041647,0.0045293629083912575,-1037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237031647,237032647,0.004383353251179553,-10037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237043647,237044647,0.004336507376477816,1963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,236997647,236998647,0.003910435250145669,-44037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237013647,237014647,0.0037490570965449067,-28037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237030647,237031647,0.0032292096272758617,-11037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237028647,237029647,0.0028042067993475565,-13037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237081647,237082647,0.002664468747291227,39963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237044647,237045647,0.0026308869254738753,2963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237068647,237069647,0.0023741912660145167,26963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237035647,237036647,0.002333033823403555,-6037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237057647,237058647,0.0022988871818461895,15963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,236992647,236993647,0.002293818500390099,-49037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237029647,237030647,0.002232576897766485,-12037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237062647,237063647,0.002216655716758666,20963,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237026647,237027647,0.0022146059164704942,-15037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+RYR2,hepatocyte,100kb,237024647,237025647,0.0021930818894962214,-17037,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32891621,32892621,0.04718453488550062,-4656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32888621,32889621,0.044493806245625045,-7656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32896621,32897621,0.021826962604014906,344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32919621,32920621,0.018092983128282177,23344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32918621,32919621,0.014779778164931557,22344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32920621,32921621,0.009546371415938682,24344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32901621,32902621,0.009261016340651322,5344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32921621,32922621,0.008947327834294356,25344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32877621,32878621,0.008798548827849261,-18656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32895621,32896621,0.008440200794002387,-656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32892621,32893621,0.007278589999435283,-3656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32893621,32894621,0.006396974876689993,-2656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32927621,32928621,0.006125782924450302,31344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32916621,32917621,0.005993652196778451,20344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32894621,32895621,0.003954298816789806,-1656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32868621,32869621,0.003640305912913357,-27656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32900621,32901621,0.0036155890373218364,4344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32922621,32923621,0.003484873129253844,26344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32897621,32898621,0.003209174055893596,1344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32880621,32881621,0.003169777189467755,-15656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32889621,32890621,0.0030968505958282643,-6656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32821621,32822621,0.002933087071365906,-74656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32823621,32824621,0.002910479600418253,-72656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32864621,32865621,0.0028274726423941055,-31656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,heart regular cardiac myocyte,100kb,32876621,32877621,0.00275434463518334,-19656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94079059,94080059,0.032457841116658864,-41589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94083059,94084059,0.013552462232177452,-37589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94063059,94064059,0.007888007525940814,-57589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94078059,94079059,0.006981348662970978,-42589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94084059,94085059,0.0067438711923391344,-36589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94080059,94081059,0.006259892205624743,-40589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,93992059,93993059,0.005824184629398756,-128589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94060059,94061059,0.005538084558830123,-60589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,93993059,93994059,0.004741146580185198,-127589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94011059,94012059,0.004542346628651819,-109589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94069059,94070059,0.004060828489447126,-51589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94061059,94062059,0.003961507169901349,-59589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,93986059,93987059,0.003938280092684353,-134589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94045059,94046059,0.0037470398674225593,-75589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94048059,94049059,0.0035974312872045023,-72589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94050059,94051059,0.0035734492233946333,-70589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94025059,94026059,0.003522445238264018,-95589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94027059,94028059,0.0034992650044585027,-93589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94033059,94034059,0.0034447418961179093,-87589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94029059,94030059,0.0031171906390496675,-91589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94021059,94022059,0.002942224835865421,-99589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,93968059,93969059,0.0028013390994554173,-152589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94038059,94039059,0.0027140284835482802,-82589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94062059,94063059,0.0026910150135799928,-58589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,retina,100kb,94055059,94056059,0.00265804370809744,-65589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94033059,94034059,0.048183673353063575,-87589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94028059,94029059,0.0311881474893053,-92589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94031059,94032059,0.02584117256266712,-89589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94034059,94035059,0.02412342734689108,-86589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94036059,94037059,0.011217439970447957,-84589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94027059,94028059,0.008619688626877746,-93589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94045059,94046059,0.008200549459023342,-75589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94063059,94064059,0.008151945880096293,-57589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94037059,94038059,0.006142544202367649,-83589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94021059,94022059,0.005759793457521825,-99589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,93992059,93993059,0.005492957130091429,-128589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94032059,94033059,0.005216157548605111,-88589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94030059,94031059,0.004723695621058989,-90589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94020059,94021059,0.004571641298194506,-100589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94022059,94023059,0.004555203490132618,-98589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94029059,94030059,0.004459501773817774,-91589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94069059,94070059,0.0040044373584484745,-51589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,93993059,93994059,0.003981372547776918,-127589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94035059,94036059,0.003834213783323998,-85589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94014059,94015059,0.00381616094993907,-106589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94015059,94016059,0.003682244430166731,-105589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94025059,94026059,0.0036064485243581593,-95589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94083059,94084059,0.003556006786733464,-37589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94062059,94063059,0.0034500478945810255,-58589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+ABCA4,hepatocyte,100kb,94039059,94040059,0.0032204290328552965,-81589,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32897621,32898621,0.006312947951821883,1344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32892621,32893621,0.005724083298234007,-3656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32896621,32897621,0.004667627735464327,344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32819621,32820621,0.004360274221616187,-76656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32880621,32881621,0.004191896215569306,-15656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32895621,32896621,0.0039301530579458665,-656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32893621,32894621,0.003744226466742956,-2656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32873621,32874621,0.0033835199918577207,-22656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32877621,32878621,0.0033762093354848953,-18656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32888621,32889621,0.0029497216452481806,-7656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32901621,32902621,0.002831751011365094,5344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32820621,32821621,0.0023984039087115916,-75656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32894621,32895621,0.001606162321290379,-1656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32891621,32892621,0.0015893423297341784,-4656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32843621,32844621,0.0015740639219583132,-52656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32916621,32917621,0.001532547600783816,20344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32906621,32907621,0.0013056182007481012,10344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32840621,32841621,0.0012952882890253344,-55656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32875621,32876621,0.0012021220690479368,-20656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32905621,32906621,0.001201013336758533,9344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32868621,32869621,0.0011886715512822033,-27656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32821621,32822621,0.0011277611914643796,-74656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32918621,32919621,0.0010605963253325617,22344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32874621,32875621,0.0009723436806125787,-21656,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PKP2,hepatocyte,100kb,32898621,32899621,0.0009173167177269293,2344,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88141563,88142563,0.007691484824807391,-25,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88140563,88141563,0.002202700548153839,-1025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88103563,88104563,0.0014777559835247056,-38025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88142563,88143563,0.0008911019574874099,975,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88118563,88119563,0.0007924821537292361,-23025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88108563,88109563,0.0007445988336521303,-33025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88179563,88180563,0.0006937654315543767,37975,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88102563,88103563,0.0006667697028782231,-39025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88093563,88094563,0.000633228115317597,-48025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88129563,88130563,0.0006198723476884737,-12025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88113563,88114563,0.0006028213426738458,-28025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88130563,88131563,0.0005877095521543952,-11025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88138563,88139563,0.0005642180759973909,-3025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88106563,88107563,0.0005524962850316085,-35025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88119563,88120563,0.000533087649570671,-22025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88110563,88111563,0.0005323047217776365,-31025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88124563,88125563,0.0004968269845994889,-17025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88132563,88133563,0.0004881206707794839,-9025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88104563,88105563,0.0004739824656970033,-37025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88122563,88123563,0.00047360731026355066,-19025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88136563,88137563,0.0004713952985414739,-5025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88116563,88117563,0.0004568671511739572,-25025,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88144563,88145563,0.00045301224719488623,2975,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88153563,88154563,0.00044909458841720307,11975,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+CEP290,hepatocyte,100kb,88183563,88184563,0.0004465644827241559,41975,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216422860,216423860,0.03918482605099388,-88,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216421860,216422860,0.01573933008926138,-1088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216425860,216426860,0.010125636455367211,2912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216417860,216418860,0.005938139877878586,-5088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216468860,216469860,0.005828152390346751,45912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216420860,216421860,0.004083485889641079,-2088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216424860,216425860,0.003494153686693165,1912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216378860,216379860,0.0032160624954239146,-44088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216390860,216391860,0.0029986070120797616,-32088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216430860,216431860,0.0027084446685314185,7912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216423860,216424860,0.002645865164225427,912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216418860,216419860,0.0020839475684445103,-4088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216467860,216468860,0.001904737302822285,44912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216364860,216365860,0.0018944431924060973,-58088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216387860,216388860,0.0018302982744139154,-35088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216451860,216452860,0.0014263368599565776,28912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216389860,216390860,0.0013135422940039453,-33088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216402860,216403860,0.0013078495372984924,-20088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216416860,216417860,0.0011685539973940856,-6088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216436860,216437860,0.0011608405242195747,13912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216429860,216430860,0.0011432215721551044,6912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216395860,216396860,0.0011010092775712592,-27088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216485860,216486860,0.0010700886988131459,62912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216461860,216462860,0.0010698624695644472,38912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,retina,100kb,216437860,216438860,0.0010442676770897811,14912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42722061,42723061,0.019104351038856875,-36,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42710061,42711061,0.01476319083574374,-12036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42720061,42721061,0.008886722485577477,-2036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42695061,42696061,0.008255508897411813,-27036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42696061,42697061,0.006330031395074427,-26036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42704061,42705061,0.005325265994704031,-18036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42727061,42728061,0.00429493678782728,4964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42721061,42722061,0.003724388564389282,-1036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42698061,42699061,0.0034429359780522337,-24036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42694061,42695061,0.0034108148096495434,-28036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42726061,42727061,0.0028824492762292322,3964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42697061,42698061,0.002409037883272438,-25036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42723061,42724061,0.0017215228554344096,964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42724061,42725061,0.0014810971399617043,1964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42768061,42769061,0.0010473462211204904,45964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42745061,42746061,0.0010419076466755767,22964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42746061,42747061,0.0010249113621241689,23964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42693061,42694061,0.0009367923400188526,-29036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42763061,42764061,0.0008273083893085585,40964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42711061,42712061,0.0008171323024038168,-11036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42759061,42760061,0.0007800472808556369,36964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42744061,42745061,0.0007740753222639137,21964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42769061,42770061,0.0007571057620082602,46964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42742061,42743061,0.0007490396552813556,19964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,retina,100kb,42719061,42720061,0.0007091161790612507,-3036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42704061,42705061,0.06883132642758599,-18036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42727061,42728061,0.010163301678842393,4964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42710061,42711061,0.008624348368596156,-12036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42696061,42697061,0.0067067489137775365,-26036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42705061,42706061,0.00529515836475557,-17036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42698061,42699061,0.0043555738780982605,-24036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42721061,42722061,0.003947691836232506,-1036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42683061,42684061,0.003490520661062289,-39036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42714061,42715061,0.003318644085185421,-8036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42697061,42698061,0.003183581754704141,-25036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42728061,42729061,0.0031522443297421795,5964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42703061,42704061,0.003107419071530328,-19036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42686061,42687061,0.0030781776273814104,-36036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42722061,42723061,0.002908651281071118,-36,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42693061,42694061,0.002464695122461899,-29036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42694061,42695061,0.0024153820887402705,-28036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42726061,42727061,0.0023061441508153953,3964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42702061,42703061,0.0020735495932922383,-20036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42674061,42675061,0.001901576032243386,-48036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42746061,42747061,0.0018554076680985536,23964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42723061,42724061,0.0017943586960284905,964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42691061,42692061,0.0016945803670943276,-31036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42745061,42746061,0.0015570726625098736,22964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42695061,42696061,0.0015052392582119438,-27036,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+PRPH2,hepatocyte,100kb,42724061,42725061,0.0015030704148896125,1964,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216451860,216452860,0.03163697474215756,28912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216461860,216462860,0.028577415231093087,38912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216472860,216473860,0.01541409370281193,49912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216450860,216451860,0.014870746369344691,27912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216447860,216448860,0.013855286446859138,24912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216422860,216423860,0.013495358467566042,-88,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216473860,216474860,0.013337323261967403,50912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216421860,216422860,0.011596431874189909,-1088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216417860,216418860,0.009429360273819139,-5088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216469860,216470860,0.008551256599271048,46912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216458860,216459860,0.007284439424181979,35912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216453860,216454860,0.006506220112721703,30912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216463860,216464860,0.0057146208259102335,40912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216465860,216466860,0.005495675115776839,42912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216467860,216468860,0.0045758495220927725,44912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216430860,216431860,0.004280520877163864,7912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216364860,216365860,0.004278888373444357,-58088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216462860,216463860,0.004238042608046312,39912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216460860,216461860,0.004175377072917335,37912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216456860,216457860,0.003905645152683485,33912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216475860,216476860,0.0038795724284010112,52912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216420860,216421860,0.0038347349446418775,-2088,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216424860,216425860,0.003707828370811303,1912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216452860,216453860,0.0036127895516347534,29912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name
+USH2A,hepatocyte,100kb,216446860,216447860,0.0035260580347603004,23912,chromosome;start;end;name;biosample_name;gene_id;gradient_score;is_scored;gene_name

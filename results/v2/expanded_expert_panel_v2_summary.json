@@ -1,0 +1,398 @@
+{
+  "raw_expert_panel_records": 903,
+  "raw_genes": {
+    "MYL2": 5,
+    "MYL3": 5,
+    "TNNI3": 5,
+    "TNNT2": 5,
+    "TPM1": 5,
+    "ACTC1": 5,
+    "RPE65": 203,
+    "RPGR": 364,
+    "GUCY2D": 83,
+    "AIPL1": 53,
+    "RS1": 170
+  },
+  "n_noncoding_candidates": 121,
+  "n_xml_fetched": 121,
+  "n_xml_errors": 0,
+  "n_keep_noncoding_snv": 108,
+  "keep_by_gene": {
+    "RPGR": 62,
+    "RPE65": 22,
+    "RS1": 11,
+    "GUCY2D": 7,
+    "AIPL1": 5,
+    "TNNT2": 1
+  },
+  "keep_class_counts": {
+    "PLP": 75,
+    "BLB": 28,
+    "VUS": 5
+  },
+  "n_in_12gene_calibration": 0,
+  "external_coverage": {
+    "spliceai_max": 108,
+    "cadd_phred": 108,
+    "avi_raw_lookup": 108,
+    "avi_phred_lookup": 108,
+    "pangolin_max": 38
+  },
+  "labeled_plp_blb_n": 103,
+  "labeled_plp_n": 75,
+  "labeled_blb_n": 28,
+  "evidence": {
+    "n_keep_noncoding_snv": 108,
+    "n_keep_plp": 75,
+    "n_keep_blb": 28,
+    "n_keep_vus": 5,
+    "n_keep_other_class": 0,
+    "n_assertions_with_criteria": 130,
+    "n_assertions_with_pp3_bp4": 56,
+    "n_variants_any_assertion_criteria": 108,
+    "n_variants_any_assertion_pp3_bp4": 49,
+    "n_variants_expert_panel_comment_criteria": 108,
+    "n_variants_expert_panel_comment_pp3_bp4": 48,
+    "n_variants_aggregate_comment_pp3_bp4": 49,
+    "top_acmg_codes": {
+      "PM2": 84,
+      "PVS1": 68,
+      "PP4": 45,
+      "PS4": 42,
+      "PP1": 37,
+      "BP4": 31,
+      "PS1": 27,
+      "PP3": 20,
+      "BA1": 18,
+      "PS3": 12,
+      "PM3": 11,
+      "BS1": 9,
+      "BS2": 3,
+      "PP5": 2,
+      "PM1": 1,
+      "PS2": 1
+    }
+  },
+  "metrics": [
+    {
+      "predictor": "SpliceAI max delta",
+      "column": "spliceai_max",
+      "n_scored": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 0.9992857142857143,
+      "auroc_lo": 0.9964285714285714,
+      "auroc_hi": 1.0,
+      "pr_auc": 0.9996536796536797,
+      "pr_lo": 0.9984615384615384,
+      "pr_hi": 1.0,
+      "recall_top_npos": 0.9866666666666667,
+      "fpr_top_npos": 0.03571428571428571,
+      "precision_top_npos": 0.9866666666666667,
+      "recall_top_10pct": 0.13333333333333333,
+      "fpr_top_10pct": 0.0,
+      "fpr_at_80pct_sensitivity": 0.0,
+      "fpr_at_90pct_sensitivity": 0.0,
+      "median_plp": 0.96,
+      "median_blb": 0.0
+    },
+    {
+      "predictor": "Pangolin max",
+      "column": "pangolin_max",
+      "n_scored": 34,
+      "n_plp": 26,
+      "n_blb": 8,
+      "auroc": 1.0,
+      "auroc_lo": 1.0,
+      "auroc_hi": 1.0,
+      "pr_auc": 1.0,
+      "pr_lo": 0.9999999999999998,
+      "pr_hi": 1.0000000000000002,
+      "recall_top_npos": 1.0,
+      "fpr_top_npos": 0.0,
+      "precision_top_npos": 1.0,
+      "recall_top_10pct": 0.11538461538461539,
+      "fpr_top_10pct": 0.0,
+      "fpr_at_80pct_sensitivity": 0.0,
+      "fpr_at_90pct_sensitivity": 0.0,
+      "median_plp": 0.8109999999999999,
+      "median_blb": 0.019
+    },
+    {
+      "predictor": "Atlas AVI raw (Broad lookup)",
+      "column": "avi_raw_lookup",
+      "n_scored": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 1.0,
+      "auroc_lo": 0.9999999999999999,
+      "auroc_hi": 1.0,
+      "pr_auc": 0.9999999999999999,
+      "pr_lo": 0.9999999999999998,
+      "pr_hi": 1.0,
+      "recall_top_npos": 1.0,
+      "fpr_top_npos": 0.0,
+      "precision_top_npos": 1.0,
+      "recall_top_10pct": 0.13333333333333333,
+      "fpr_top_10pct": 0.0,
+      "fpr_at_80pct_sensitivity": 0.0,
+      "fpr_at_90pct_sensitivity": 0.0,
+      "median_plp": 1.383,
+      "median_blb": -0.0435
+    },
+    {
+      "predictor": "Atlas AVI Phred (Broad lookup)",
+      "column": "avi_phred_lookup",
+      "n_scored": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 1.0,
+      "auroc_lo": 0.9999999999999999,
+      "auroc_hi": 1.0,
+      "pr_auc": 0.9999999999999999,
+      "pr_lo": 0.9999999999999998,
+      "pr_hi": 1.0,
+      "recall_top_npos": 1.0,
+      "fpr_top_npos": 0.0,
+      "precision_top_npos": 1.0,
+      "recall_top_10pct": 0.13333333333333333,
+      "fpr_top_10pct": 0.0,
+      "fpr_at_80pct_sensitivity": 0.0,
+      "fpr_at_90pct_sensitivity": 0.0,
+      "median_plp": 26.99,
+      "median_blb": 0.915
+    },
+    {
+      "predictor": "CADD v1.7 PHRED",
+      "column": "cadd_phred",
+      "n_scored": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 0.979047619047619,
+      "auroc_lo": 0.9509404761904762,
+      "auroc_hi": 0.9981071428571429,
+      "pr_auc": 0.99342821719931,
+      "pr_lo": 0.9844448692274179,
+      "pr_hi": 0.9996491228070176,
+      "recall_top_npos": 0.96,
+      "fpr_top_npos": 0.10714285714285714,
+      "precision_top_npos": 0.96,
+      "recall_top_10pct": 0.13333333333333333,
+      "fpr_top_10pct": 0.0,
+      "fpr_at_80pct_sensitivity": 0.0,
+      "fpr_at_90pct_sensitivity": 0.0,
+      "median_plp": 26.0,
+      "median_blb": 1.9035000000000002
+    }
+  ],
+  "evidence_subset_metrics": [
+    {
+      "subset": "all_plp_vs_blb",
+      "predictor": "SpliceAI max delta",
+      "n": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 0.9992857142857143
+    },
+    {
+      "subset": "all_plp_vs_blb",
+      "predictor": "Pangolin max",
+      "n": 34,
+      "n_plp": 26,
+      "n_blb": 8,
+      "auroc": 1.0
+    },
+    {
+      "subset": "all_plp_vs_blb",
+      "predictor": "Atlas AVI raw (Broad lookup)",
+      "n": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 1.0
+    },
+    {
+      "subset": "all_plp_vs_blb",
+      "predictor": "Atlas AVI Phred (Broad lookup)",
+      "n": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 1.0
+    },
+    {
+      "subset": "all_plp_vs_blb",
+      "predictor": "CADD v1.7 PHRED",
+      "n": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 0.979047619047619
+    },
+    {
+      "subset": "criteria_mentioned_any_assertion",
+      "predictor": "SpliceAI max delta",
+      "n": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 0.9992857142857143
+    },
+    {
+      "subset": "criteria_mentioned_any_assertion",
+      "predictor": "Pangolin max",
+      "n": 34,
+      "n_plp": 26,
+      "n_blb": 8,
+      "auroc": 1.0
+    },
+    {
+      "subset": "criteria_mentioned_any_assertion",
+      "predictor": "Atlas AVI raw (Broad lookup)",
+      "n": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 1.0
+    },
+    {
+      "subset": "criteria_mentioned_any_assertion",
+      "predictor": "Atlas AVI Phred (Broad lookup)",
+      "n": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 1.0
+    },
+    {
+      "subset": "criteria_mentioned_any_assertion",
+      "predictor": "CADD v1.7 PHRED",
+      "n": 103,
+      "n_plp": 75,
+      "n_blb": 28,
+      "auroc": 0.979047619047619
+    },
+    {
+      "subset": "criteria_mentioned_with_pp3_bp4",
+      "predictor": "SpliceAI max delta",
+      "n": 44,
+      "n_plp": 16,
+      "n_blb": 28,
+      "auroc": 0.9966517857142857
+    },
+    {
+      "subset": "criteria_mentioned_with_pp3_bp4",
+      "predictor": "Pangolin max",
+      "n": 10,
+      "n_plp": 2,
+      "n_blb": 8,
+      "auroc": 1.0
+    },
+    {
+      "subset": "criteria_mentioned_with_pp3_bp4",
+      "predictor": "Atlas AVI raw (Broad lookup)",
+      "n": 44,
+      "n_plp": 16,
+      "n_blb": 28,
+      "auroc": 1.0
+    },
+    {
+      "subset": "criteria_mentioned_with_pp3_bp4",
+      "predictor": "Atlas AVI Phred (Broad lookup)",
+      "n": 44,
+      "n_plp": 16,
+      "n_blb": 28,
+      "auroc": 1.0
+    },
+    {
+      "subset": "criteria_mentioned_with_pp3_bp4",
+      "predictor": "CADD v1.7 PHRED",
+      "n": 44,
+      "n_plp": 16,
+      "n_blb": 28,
+      "auroc": 0.9084821428571428
+    },
+    {
+      "subset": "criteria_mentioned_without_pp3_bp4",
+      "predictor": "SpliceAI max delta",
+      "n": 59,
+      "n_plp": 59,
+      "n_blb": 0,
+      "auroc": null
+    },
+    {
+      "subset": "criteria_mentioned_without_pp3_bp4",
+      "predictor": "Pangolin max",
+      "n": 24,
+      "n_plp": 24,
+      "n_blb": 0,
+      "auroc": null
+    },
+    {
+      "subset": "criteria_mentioned_without_pp3_bp4",
+      "predictor": "Atlas AVI raw (Broad lookup)",
+      "n": 59,
+      "n_plp": 59,
+      "n_blb": 0,
+      "auroc": null
+    },
+    {
+      "subset": "criteria_mentioned_without_pp3_bp4",
+      "predictor": "Atlas AVI Phred (Broad lookup)",
+      "n": 59,
+      "n_plp": 59,
+      "n_blb": 0,
+      "auroc": null
+    },
+    {
+      "subset": "criteria_mentioned_without_pp3_bp4",
+      "predictor": "CADD v1.7 PHRED",
+      "n": 59,
+      "n_plp": 59,
+      "n_blb": 0,
+      "auroc": null
+    },
+    {
+      "subset": "expert_panel_comment_no_pp3_bp4",
+      "predictor": "SpliceAI max delta",
+      "n": 60,
+      "n_plp": 60,
+      "n_blb": 0,
+      "auroc": null
+    },
+    {
+      "subset": "expert_panel_comment_no_pp3_bp4",
+      "predictor": "Pangolin max",
+      "n": 24,
+      "n_plp": 24,
+      "n_blb": 0,
+      "auroc": null
+    },
+    {
+      "subset": "expert_panel_comment_no_pp3_bp4",
+      "predictor": "Atlas AVI raw (Broad lookup)",
+      "n": 60,
+      "n_plp": 60,
+      "n_blb": 0,
+      "auroc": null
+    },
+    {
+      "subset": "expert_panel_comment_no_pp3_bp4",
+      "predictor": "Atlas AVI Phred (Broad lookup)",
+      "n": 60,
+      "n_plp": 60,
+      "n_blb": 0,
+      "auroc": null
+    },
+    {
+      "subset": "expert_panel_comment_no_pp3_bp4",
+      "predictor": "CADD v1.7 PHRED",
+      "n": 60,
+      "n_plp": 60,
+      "n_blb": 0,
+      "auroc": null
+    }
+  ],
+  "timestamp": "2026-12-16T19:06:07Z",
+  "notes": [
+    "Out-of-panel ClinGen expert-panel genes selected from related cardiomyopathy/retinal VCEP genes not in the 12-gene calibration panel: MYL2, MYL3, TNNI3, TNNT2, TPM1, ACTC1, RPE65, RPGR, GUCY2D, AIPL1, RS1.",
+    "Noncoding/splice/UTR candidates were selected from ClinVar molecular consequences, then filtered to single-nucleotide variants with GRCh38 VCF alleles parsed from VCV XML.",
+    "SpliceAI/CADD rely on Ensembl VEP REST; Pangolin uses the public interactive endpoint with partial coverage if rate-limited; Atlas AVI is Broad precomputed lookup. All coverage is reported.",
+    "AUROC/PR-AUC are expert-panel PLP vs BLB noncoding SNV label discrimination only; these labels are expert-curated but not independent of ClinVar and coding variants were excluded.",
+    "PP3/BP4 mentions are extracted from free-text ClinVar submission comments/attributes; absence of an explicit code does not prove computational evidence was not used. Expert-panel narrative comments may not list individual ACMG codes."
+  ]
+}

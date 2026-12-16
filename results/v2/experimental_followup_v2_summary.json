@@ -1,0 +1,6 @@
+{
+  "n_candidates": 6,
+  "selection": "top 6 VUS by existing exploratory_priority_score",
+  "assay": "minigene / RT-PCR / junction sequencing; not performed",
+  "timestamp": "2026-12-16T17:55:46Z"
+}

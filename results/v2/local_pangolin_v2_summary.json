@@ -1,0 +1,42 @@
+{
+  "n_deep_snvs": 1728,
+  "n_pangolin_scored": 1728,
+  "n_local_pangolin_scored": 1360,
+  "n_broad_api_cached": 368,
+  "source_counts": {
+    "local_tkzeng_Pangolin_GENCODE_v38_MANE_d500_maskFalse": 1360,
+    "broad_api_cached": 368
+  },
+  "n_errors": 0,
+  "class_counts": {
+    "BLB": 1543,
+    "VUS": 146,
+    "PLP": 39
+  },
+  "local_settings": {
+    "distance": 500,
+    "mask": false,
+    "models": "tkzeng/Pangolin final.{1..3}.{0,2,4,6}.3.v2",
+    "annotation": "GENCODE v38 MANE Select transcripts",
+    "reference": "GRCh38 primary assembly"
+  },
+  "validation_vs_cached_broad_api": {
+    "n_validation": 12,
+    "overall_round3_exact": 10,
+    "mane_round3_exact": 12,
+    "max_abs_diff_overall": 0.0043819283246994,
+    "max_abs_diff_mane": 0.0004939185380935
+  },
+  "overlap_vs_cached_broad_api": {
+    "n_overlap_cached_api": 23,
+    "round3_exact": 22,
+    "max_abs_diff": 0.0043819283246995,
+    "median_abs_diff": 0.00028399229049679703
+  },
+  "timestamp": "2026-12-16T22:18:23Z",
+  "notes": [
+    "1360 deep-intronic SNVs were scored offline with the open-source tkzeng/Pangolin model; 368 variants with cached Broad API scores were retained; no requests were sent to the public Broad endpoint for the full run.",
+    "Local settings match the cached Broad API outputs: distance=500 bp, mask=False, 12 Pangolin models, maximum over overlapping MANE Select transcripts.",
+    "Local scores match cached Broad API scores exactly after the API's 3-decimal rounding on all sampled shared MANE transcripts; for 2/12 validation variants the Broad overall max included newer non-MANE lncRNA transcripts absent from GENCODE v38, causing small (<=0.0044) overall max differences. Cached Broad API values are kept where available in the merged full table for consistency."
+  ]
+}

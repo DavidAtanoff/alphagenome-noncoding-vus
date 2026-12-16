@@ -1,0 +1,77 @@
+{
+  "python": "3.14.6",
+  "cellxgene_census": false,
+  "anndata": true,
+  "api_key_present": true,
+  "reference_files": {
+    "heart_cardiomyocyte": {
+      "path": "v2\\cell_ref\\heart_cardiomyocyte_256.h5ad",
+      "exists": true,
+      "bytes": 11984380
+    },
+    "retina_photoreceptor": {
+      "path": "v2\\cell_ref\\retina_photoreceptor_256.h5ad",
+      "exists": true,
+      "bytes": 6038528
+    }
+  },
+  "notes": [
+    "cellxgene_census import failed: ModuleNotFoundError: No module named 'cellxgene_census'",
+    "cellxgene-census is not installed; direct public CELLxGENE H5AD reference subsets are used instead."
+  ],
+  "prepared_references": [
+    {
+      "condition": "heart_cardiomyocyte",
+      "status": "ok",
+      "source_file": "heart_normal_7495.h5ad",
+      "source_dataset_id": "07e6773a-6c01-47aa-ac14-fbc1965edf33",
+      "source_url": "https://cellxgene.cziscience.com/e/07e6773a-6c01-47aa-ac14-fbc1965edf33.cxg/",
+      "source_title": "Single-cell RNA-seq of normal human hearts (PMID: 31915373)",
+      "source_tissue_note": "left atrium auricular region and heart left ventricle; normal",
+      "n_source_cells": 7495,
+      "n_source_genes": 51474,
+      "n_selected_cells": 256,
+      "out_file": "v2\\cell_ref\\heart_cardiomyocyte_256.h5ad",
+      "cell_types": "cardiac muscle cell",
+      "donors": "N1;N10;N11;N12;N13;N14;N2;N3;N4;N5;N6;N7;N8;N9",
+      "assays": "Smart-seq2",
+      "raw_counts_integer": true,
+      "raw_max": 138929.0,
+      "out_bytes": 11984380,
+      "validated_shape": [
+        256,
+        51474
+      ],
+      "validated_var_names_ensg": true,
+      "validated_x_integer": true
+    },
+    {
+      "condition": "retina_photoreceptor",
+      "status": "ok",
+      "source_file": "retina_rods_cones_9070.h5ad",
+      "source_dataset_id": "7b75b2c4-6d99-40be-9a61-391455d859e6",
+      "source_url": "https://cellxgene.cziscience.com/e/7b75b2c4-6d99-40be-9a61-391455d859e6.cxg/",
+      "source_title": "Cell Atlas of The Human Fovea and Peripheral Retina (rods and cones)",
+      "source_tissue_note": "fovea centralis and peripheral retina; normal",
+      "n_source_cells": 9070,
+      "n_source_genes": 32040,
+      "n_selected_cells": 256,
+      "out_file": "v2\\cell_ref\\retina_photoreceptor_256.h5ad",
+      "cell_types": "retinal cone cell;retinal rod cell",
+      "donors": "H1;H11;H3;H4;H5;H9;sanes_Pt2",
+      "assays": "10x 3' v2;10x 3' v3",
+      "raw_counts_integer": true,
+      "raw_max": 598.0,
+      "out_bytes": 6038528,
+      "validated_shape": [
+        256,
+        32040
+      ],
+      "validated_var_names_ensg": true,
+      "validated_x_integer": true
+    }
+  ],
+  "status": "scored",
+  "scored_rows": 12,
+  "scored_errors": 0
+}

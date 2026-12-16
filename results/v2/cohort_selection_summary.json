@@ -1,0 +1,12 @@
+{
+  "n_target_rows": 1371,
+  "calibration_snv_rows": 271,
+  "calibration_snv_roles": {
+    "PLP": 113,
+    "BLB_rare": 96,
+    "BLB_common": 62
+  },
+  "ag2_subset_rows": 119,
+  "vus_snv_rows": 439,
+  "indel_rows": 375
+}

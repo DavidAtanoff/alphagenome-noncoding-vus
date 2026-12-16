@@ -1,0 +1,123 @@
+{
+  "n_cohort": 78,
+  "n_plp": 39,
+  "n_blb": 39,
+  "external_pangolin_scored": 78,
+  "ag2_scored": 78,
+  "ag2_disease_vs_hepatocyte": {
+    "n_paired": 78,
+    "median_disease_splice_abs": 0.1573486328125,
+    "median_hepatocyte_splice_abs": 0.2686767578125,
+    "n_disease_gt_hepatocyte": 14,
+    "median_difference_disease_minus_hepatocyte": -0.09698486328125
+  },
+  "top_predictors": [
+    {
+      "predictor": "atlas_splice_junctions_gene_max_abs",
+      "n_scored": 78,
+      "n_plp": 39,
+      "n_blb": 39,
+      "auroc": 0.9237343852728469,
+      "median_plp": 2.7734375,
+      "median_blb": 0.09979248046875,
+      "source": "Atlas"
+    },
+    {
+      "predictor": "pangolin_max",
+      "n_scored": 78,
+      "n_plp": 39,
+      "n_blb": 39,
+      "auroc": 0.9230769230769231,
+      "median_plp": 0.292,
+      "median_blb": 0.018,
+      "source": "external"
+    },
+    {
+      "predictor": "spliceai_max",
+      "n_scored": 78,
+      "n_plp": 39,
+      "n_blb": 39,
+      "auroc": 0.9191321499013807,
+      "median_plp": 0.33,
+      "median_blb": 0.0,
+      "source": "external"
+    },
+    {
+      "predictor": "atlas_splice_sites_gene_max_abs",
+      "n_scored": 78,
+      "n_plp": 39,
+      "n_blb": 39,
+      "auroc": 0.9086127547666009,
+      "median_plp": 0.45703125,
+      "median_blb": 0.012939453125,
+      "source": "Atlas"
+    },
+    {
+      "predictor": "ag2_hepatocyte_splice_max_abs",
+      "n_scored": 78,
+      "n_plp": 39,
+      "n_blb": 39,
+      "auroc": 0.8731097961867194,
+      "median_plp": 1.212890625,
+      "median_blb": 0.062469482421875,
+      "source": "AG2"
+    },
+    {
+      "predictor": "atlas_splice_site_usage_gene_max_abs",
+      "n_scored": 78,
+      "n_plp": 39,
+      "n_blb": 39,
+      "auroc": 0.8652202498356345,
+      "median_plp": 0.0630455017089843,
+      "median_blb": 0.01171875,
+      "source": "Atlas"
+    },
+    {
+      "predictor": "avi_raw",
+      "n_scored": 78,
+      "n_plp": 39,
+      "n_blb": 39,
+      "auroc": 0.8573307034845496,
+      "median_plp": 0.3304561376571655,
+      "median_blb": 0.030527701601386,
+      "source": "external"
+    },
+    {
+      "predictor": "avi_phred",
+      "n_scored": 78,
+      "n_plp": 39,
+      "n_blb": 39,
+      "auroc": 0.8573307034845496,
+      "median_plp": 15.239824400915293,
+      "median_blb": 5.001062274682687,
+      "source": "external"
+    },
+    {
+      "predictor": "ag2_disease_splice_max_abs",
+      "n_scored": 78,
+      "n_plp": 39,
+      "n_blb": 39,
+      "auroc": 0.8001314924391848,
+      "median_plp": 0.307861328125,
+      "median_blb": 0.050689697265625,
+      "source": "AG2"
+    },
+    {
+      "predictor": "ag2_hepatocyte_rna_lfc_abs",
+      "n_scored": 78,
+      "n_plp": 39,
+      "n_blb": 39,
+      "auroc": 0.7764628533859304,
+      "median_plp": 0.0073652267456054,
+      "median_blb": 0.0016465187072753,
+      "source": "AG2"
+    }
+  ],
+  "timestamp": "2026-12-16T18:02:37Z",
+  "notes": [
+    "AUROCs are PLP vs matched rare B/LB deep-intronic SNVs in this selected cohort; not an independent clinical validation.",
+    "Matched controls were chosen on gene/domain/distance; AUCs are exploratory and may be optimistic.",
+    "External scores are SpliceAI/CADD (VEP), Pangolin, Atlas, Broad AVI lookup, and UCSC phyloP/phastCons.",
+    "AlphaGenome scores are live v2 scores in the disease condition and hepatocyte control."
+  ]
+}

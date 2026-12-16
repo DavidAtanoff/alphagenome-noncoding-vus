@@ -1,0 +1,1104 @@
+variant_id_vcf,gene,class_group,cohort_role,y,model,prob
+chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9505926065956106
+chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9867675208604605
+chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,Atlas composite (AVI+features),0.6475868590129913
+chr1:94040128:C>T,ABCA4,canonical_splice,PLP,1,Atlas composite (AVI+features),0.8125995768491461
+chr1:94062576:C>T,ABCA4,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9539273248577546
+chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,Atlas composite (AVI+features),0.2373702725762302
+chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,Atlas composite (AVI+features),0.5334011427589782
+chr1:94030367:C>T,ABCA4,deep_intronic,PLP,1,Atlas composite (AVI+features),0.9771497232374574
+chr1:94027444:C>T,ABCA4,deep_intronic,PLP,1,Atlas composite (AVI+features),0.2829349584914425
+chr1:94061378:T>C,ABCA4,deep_intronic,PLP,1,Atlas composite (AVI+features),0.9553408509668831
+chr1:94112968:C>T,ABCA4,near_splice,PLP,1,Atlas composite (AVI+features),0.6840041723389835
+chr1:94011395:A>G,ABCA4,near_splice,PLP,1,Atlas composite (AVI+features),0.2919797294455146
+chr1:94010795:C>T,ABCA4,near_splice,PLP,1,Atlas composite (AVI+features),0.3959731069601368
+chr1:94080727:A>G,ABCA4,near_splice,PLP,1,Atlas composite (AVI+features),0.2823550485684289
+chr1:94008230:C>T,ABCA4,near_splice,PLP,1,Atlas composite (AVI+features),0.759220785857039
+chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,Atlas composite (AVI+features),0.7356043548318882
+chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9978249148841659
+chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,Atlas composite (AVI+features),0.7793615814168794
+chr12:88125245:C>T,CEP290,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9774182083910106
+chr12:88071292:A>C,CEP290,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9992500766459473
+chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,Atlas composite (AVI+features),0.8040652462888798
+chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,Atlas composite (AVI+features),0.4753378269428054
+chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,Atlas composite (AVI+features),0.08576519495821674
+chr12:88114573:A>C,CEP290,near_splice,PLP,1,Atlas composite (AVI+features),0.8922834107242664
+chr12:88093980:A>C,CEP290,near_splice,PLP,1,Atlas composite (AVI+features),0.7178381401048883
+chr12:88068657:A>T,CEP290,near_splice,PLP,1,Atlas composite (AVI+features),0.996019524809657
+chr12:88139142:T>C,CEP290,near_splice,PLP,1,Atlas composite (AVI+features),0.9981834277326186
+chr12:88114416:T>A,CEP290,near_splice,PLP,1,Atlas composite (AVI+features),0.9892684512196197
+chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9498217638486893
+chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9985660565978627
+chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9901261815791562
+chr7:150974942:C>T,KCNH2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9767431588912753
+chr7:150958504:T>G,KCNH2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9977024919865081
+chr7:150947517:G>C,KCNH2,near_splice,PLP,1,Atlas composite (AVI+features),0.9941968161825392
+chr7:150951442:A>G,KCNH2,near_splice,PLP,1,Atlas composite (AVI+features),0.5562196597611397
+chr7:150948439:C>A,KCNH2,near_splice,PLP,1,Atlas composite (AVI+features),0.4801071057314322
+chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9994816755469893
+chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,Atlas composite (AVI+features),0.997910840647491
+chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,Atlas composite (AVI+features),0.7784545838000683
+chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9999581702934205
+chr11:2571324:G>C,KCNQ1,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9838328408277905
+chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,Atlas composite (AVI+features),0.5214470511065616
+chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,Atlas composite (AVI+features),0.9990153741183873
+chr11:2527923:T>A,KCNQ1,near_splice,PLP,1,Atlas composite (AVI+features),0.9679119821937551
+chr11:2583550:G>T,KCNQ1,near_splice,PLP,1,Atlas composite (AVI+features),0.9998254305862831
+chr11:2528023:G>C,KCNQ1,near_splice,PLP,1,Atlas composite (AVI+features),0.9409800020299126
+chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9999764265938162
+chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,Atlas composite (AVI+features),0.7779645315720969
+chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9999797205237824
+chr1:156134977:T>C,LMNA,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9873318527182636
+chr1:156137234:T>C,LMNA,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9999831871358794
+chr1:156137237:G>A,LMNA,near_splice,PLP,1,Atlas composite (AVI+features),0.7694035933148227
+chr1:156134795:A>G,LMNA,near_splice,PLP,1,Atlas composite (AVI+features),0.9849898197555355
+chr1:156137651:C>G,LMNA,near_splice,PLP,1,Atlas composite (AVI+features),0.999303430270542
+chr1:156137642:T>G,LMNA,near_splice,PLP,1,Atlas composite (AVI+features),0.8278311615646932
+chr1:156137237:G>C,LMNA,near_splice,PLP,1,Atlas composite (AVI+features),0.9999601926100959
+chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,Atlas composite (AVI+features),0.7929411682236879
+chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9995127338749137
+chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9133987501250883
+chr11:47349924:T>C,MYBPC3,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9872905827234058
+chr11:47346206:C>A,MYBPC3,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9862714568485864
+chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,Atlas composite (AVI+features),0.9984264819516576
+chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,Atlas composite (AVI+features),0.9899011627851961
+chr11:47343342:C>T,MYBPC3,deep_intronic,PLP,1,Atlas composite (AVI+features),0.6228230356797352
+chr11:47340403:G>A,MYBPC3,deep_intronic,PLP,1,Atlas composite (AVI+features),0.3532213723924433
+chr11:47338293:C>T,MYBPC3,deep_intronic,PLP,1,Atlas composite (AVI+features),0.2729612558183085
+chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,Atlas composite (AVI+features),0.8278159678631368
+chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,Atlas composite (AVI+features),0.9950509863227214
+chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,Atlas composite (AVI+features),0.4503462933729114
+chr11:47350009:C>G,MYBPC3,near_splice,PLP,1,Atlas composite (AVI+features),0.979984797019352
+chr11:47333189:C>G,MYBPC3,near_splice,PLP,1,Atlas composite (AVI+features),0.9043525663101767
+chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9986324472065531
+chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9941396933912677
+chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9998493047944212
+chr14:23431584:C>A,MYH7,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9998675107103677
+chr14:23431584:C>G,MYH7,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9761517041088473
+chr14:23414002:C>G,MYH7,near_splice,PLP,1,Atlas composite (AVI+features),0.9073561507974497
+chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.998784241124365
+chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9826916645272716
+chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9997264168571298
+chr12:32824164:T>C,PKP2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9814056207991053
+chr12:32877845:C>T,PKP2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9996761317590759
+chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,Atlas composite (AVI+features),0.14870599338575272
+chr12:32796105:T>G,PKP2,near_splice,PLP,1,Atlas composite (AVI+features),0.5293924995724696
+chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.980222771960178
+chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.7308037295684965
+chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9966678882321667
+chr6:42704612:C>G,PRPH2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9994509768434493
+chr6:42704364:C>T,PRPH2,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9986086253911193
+chr6:42704362:T>A,PRPH2,near_splice,PLP,1,Atlas composite (AVI+features),0.9117981740083358
+chr6:42698511:G>C,PRPH2,near_splice,PLP,1,Atlas composite (AVI+features),0.7680228753117203
+chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9995040709318496
+chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9807024315986258
+chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9631661308667613
+chr3:38599051:C>T,SCN5A,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9962427620565382
+chr3:38562414:C>T,SCN5A,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9994930021504994
+chr3:38608217:G>C,SCN5A,near_splice,PLP,1,Atlas composite (AVI+features),0.9995860040498348
+chr3:38554274:C>T,SCN5A,near_splice,PLP,1,Atlas composite (AVI+features),0.7994615315761393
+chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,Atlas composite (AVI+features),0.8012827058759954
+chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,Atlas composite (AVI+features),0.6402492417732217
+chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,Atlas composite (AVI+features),0.9378015206602897
+chr1:215934796:C>A,USH2A,canonical_splice,PLP,1,Atlas composite (AVI+features),0.8513500568223107
+chr1:216000402:C>T,USH2A,canonical_splice,PLP,1,Atlas composite (AVI+features),0.6680948148947904
+chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,Atlas composite (AVI+features),0.9295780030214075
+chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,Atlas composite (AVI+features),0.8184789513847385
+chr1:215653970:T>C,USH2A,deep_intronic,PLP,1,Atlas composite (AVI+features),0.548833658194533
+chr1:215866379:G>A,USH2A,deep_intronic,PLP,1,Atlas composite (AVI+features),0.7662273402480969
+chr1:215963842:T>C,USH2A,deep_intronic,PLP,1,Atlas composite (AVI+features),0.6811912527954691
+chr1:215879104:A>G,USH2A,near_splice,PLP,1,Atlas composite (AVI+features),0.5381375903928592
+chr1:215675619:A>T,USH2A,near_splice,PLP,1,Atlas composite (AVI+features),0.6851160369981547
+chr1:215867179:T>C,USH2A,near_splice,PLP,1,Atlas composite (AVI+features),0.9390486614811886
+chr1:215758592:T>A,USH2A,near_splice,PLP,1,Atlas composite (AVI+features),0.8742847586131175
+chr1:216000398:C>T,USH2A,near_splice,PLP,1,Atlas composite (AVI+features),0.9909219394558922
+chr12:88141308:C>T,CEP290,utr,BLB_rare,0,Atlas composite (AVI+features),0.27943670258137354
+chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.03279899893901468
+chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.10526072001796524
+chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.15844269169648417
+chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.04356936631888186
+chr12:88106914:A>G,CEP290,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.68932957507152
+chr12:88111688:T>C,CEP290,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.03850440744143904
+chr12:88121172:G>C,CEP290,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.09771267180960223
+chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.24638977233110196
+chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.07699338343256572
+chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.06315344081366331
+chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.08580805835493069
+chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.30640212106483156
+chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.29285039053514894
+chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.078276974735514
+chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.0700218178958111
+chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.07593845973020975
+chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.10602456205997879
+chr11:47335857:T>C,MYBPC3,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.24485111292478598
+chr1:237364350:C>T,RYR2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.13432742150135613
+chr1:237634874:C>T,RYR2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.23009170954778985
+chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.08319087489969329
+chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.32648616425425253
+chr1:237454376:T>C,RYR2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.06835930605033777
+chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.03560574150451906
+chr7:150947063:G>A,KCNH2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.346106480376003
+chr14:23413998:G>T,MYH7,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.07245353938986336
+chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.05365633604241856
+chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.2601417982763353
+chr14:23426759:C>T,MYH7,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.060916280430685754
+chr3:38620981:A>G,SCN5A,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.13077230718493804
+chr1:215628807:A>G,USH2A,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.07313198724721845
+chr3:38609982:A>G,SCN5A,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.07388280117233363
+chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.07281358189137796
+chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.07063171792906478
+chr14:23419307:C>T,MYH7,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.04347197051989312
+chr11:2775956:G>A,KCNQ1,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.030297525189580034
+chr3:38609973:G>A,SCN5A,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.13464734507244408
+chr1:156134797:C>G,LMNA,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.11881383037904528
+chr12:32896491:G>A,PKP2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.23535425539078397
+chr7:150948550:C>T,KCNH2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.07645368610063696
+chr7:150947068:T>C,KCNH2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.06524248777965458
+chr11:47335213:G>A,MYBPC3,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.08663318153484752
+chr11:47341047:A>G,MYBPC3,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.038402651795451215
+chr1:215867190:A>G,USH2A,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.2385205009419741
+chr11:2775955:C>T,KCNQ1,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.0352510617075113
+chr12:32879036:C>T,PKP2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.054039005994947
+chr1:216292156:G>C,USH2A,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.03045662398124175
+chr1:156137035:G>A,LMNA,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.14103407988749067
+chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.04049743746174645
+chr1:156136908:A>G,LMNA,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.04645282329318011
+chr11:2587561:C>T,KCNQ1,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.07906762409185891
+chr12:32850992:C>T,PKP2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.027799195641339473
+chr1:94008215:G>A,ABCA4,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.050625582738943034
+chr1:94010935:C>T,ABCA4,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.04165471689737417
+chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,Atlas composite (AVI+features),0.1210813735250375
+chr1:94001848:C>T,ABCA4,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.14833842992133625
+chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,Atlas composite (AVI+features),0.18524535566404385
+chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,Atlas composite (AVI+features),0.15274119058271335
+chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,Atlas composite (AVI+features),0.02731632880629115
+chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,Atlas composite (AVI+features),0.10082272894507871
+chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,Atlas composite (AVI+features),0.03054757028665234
+chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,Atlas composite (AVI+features),0.22830306908402073
+chr11:47347064:C>A,MYBPC3,deep_intronic,BLB_rare,0,Atlas composite (AVI+features),0.04889761638844714
+chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.18399102850590876
+chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.08211520167290808
+chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,Atlas composite (AVI+features),0.07726788367593179
+chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.07419021554342446
+chr1:156114891:C>T,LMNA,utr,BLB_rare,0,Atlas composite (AVI+features),0.23913715601964378
+chr14:23435633:G>A,MYH7,utr,BLB_rare,0,Atlas composite (AVI+features),0.11340396181633965
+chr12:88141316:C>T,CEP290,utr,BLB_rare,0,Atlas composite (AVI+features),0.08515651368901275
+chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.0731018757972038
+chr1:156114772:C>A,LMNA,utr,BLB_rare,0,Atlas composite (AVI+features),0.11108791522856738
+chr12:88141906:C>T,CEP290,utr,BLB_rare,0,Atlas composite (AVI+features),0.08751688778956278
+chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,Atlas composite (AVI+features),0.16907796630465682
+chr6:42704355:C>T,PRPH2,near_splice,BLB_rare,0,Atlas composite (AVI+features),0.09670953417736383
+chr14:23434209:G>A,MYH7,utr,BLB_rare,0,Atlas composite (AVI+features),0.09890419182078648
+chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,Atlas composite (AVI+features),0.034163855687994064
+chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,Atlas composite (AVI+features),0.15547938527024635
+chr12:32896763:T>G,PKP2,utr,BLB_rare,0,Atlas composite (AVI+features),0.14548924372917232
+chr1:156114877:C>T,LMNA,utr,BLB_rare,0,Atlas composite (AVI+features),0.06291197660346706
+chr1:156114771:C>A,LMNA,utr,BLB_rare,0,Atlas composite (AVI+features),0.3489028155986713
+chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,Atlas composite (AVI+features),0.7185586717758976
+chr14:23435624:G>C,MYH7,utr,BLB_rare,0,Atlas composite (AVI+features),0.3610858205569203
+chr14:23434214:T>C,MYH7,utr,BLB_rare,0,Atlas composite (AVI+features),0.37312132018443983
+chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,Atlas composite (AVI+features),0.08252573901345892
+chr14:23412853:G>A,MYH7,utr,BLB_rare,0,Atlas composite (AVI+features),0.04892398482139188
+chr1:156139855:G>A,LMNA,utr,BLB_rare,0,Atlas composite (AVI+features),0.34379100430677784
+chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,Atlas composite (AVI+features),0.3587183356894651
+chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,Atlas composite (AVI+features),0.4046271878287287
+chr1:93993225:C>T,ABCA4,utr,BLB_rare,0,Atlas composite (AVI+features),0.0685768857854904
+chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,Atlas composite (AVI+features),0.17468333108660106
+chr7:150977938:G>A,KCNH2,utr,BLB_rare,0,Atlas composite (AVI+features),0.14749478013471767
+chr1:93993222:G>A,ABCA4,utr,BLB_rare,0,Atlas composite (AVI+features),0.8189217814872839
+chr7:150977932:C>T,KCNH2,utr,BLB_rare,0,Atlas composite (AVI+features),0.2455590598911363
+chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,Atlas composite (AVI+features),0.04031787621681827
+chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,External splicing/deleteriousness,0.9986971498432548
+chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,External splicing/deleteriousness,0.9992110610322619
+chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,External splicing/deleteriousness,0.8953312811888198
+chr1:94040128:C>T,ABCA4,canonical_splice,PLP,1,External splicing/deleteriousness,0.9934516490816465
+chr1:94062576:C>T,ABCA4,canonical_splice,PLP,1,External splicing/deleteriousness,0.9942676109634535
+chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,External splicing/deleteriousness,0.0782179893729106
+chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,External splicing/deleteriousness,0.6812894858087187
+chr1:94030367:C>T,ABCA4,deep_intronic,PLP,1,External splicing/deleteriousness,0.9324084683399603
+chr1:94027444:C>T,ABCA4,deep_intronic,PLP,1,External splicing/deleteriousness,0.25689997984110946
+chr1:94061378:T>C,ABCA4,deep_intronic,PLP,1,External splicing/deleteriousness,0.9907336863796676
+chr1:94112968:C>T,ABCA4,near_splice,PLP,1,External splicing/deleteriousness,0.9887068416017637
+chr1:94011395:A>G,ABCA4,near_splice,PLP,1,External splicing/deleteriousness,0.16206900465623544
+chr1:94010795:C>T,ABCA4,near_splice,PLP,1,External splicing/deleteriousness,0.5142708552198948
+chr1:94080727:A>G,ABCA4,near_splice,PLP,1,External splicing/deleteriousness,0.38492023947682397
+chr1:94008230:C>T,ABCA4,near_splice,PLP,1,External splicing/deleteriousness,0.9878839500698859
+chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,External splicing/deleteriousness,0.9797252796231422
+chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,External splicing/deleteriousness,0.9982973822470161
+chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,External splicing/deleteriousness,0.967336244450322
+chr12:88125245:C>T,CEP290,canonical_splice,PLP,1,External splicing/deleteriousness,0.9967838868300691
+chr12:88071292:A>C,CEP290,canonical_splice,PLP,1,External splicing/deleteriousness,0.9989536032700376
+chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,External splicing/deleteriousness,0.4325400551780408
+chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,External splicing/deleteriousness,0.20157709822834938
+chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,External splicing/deleteriousness,0.045788645057488746
+chr12:88114573:A>C,CEP290,near_splice,PLP,1,External splicing/deleteriousness,0.9830228958345769
+chr12:88093980:A>C,CEP290,near_splice,PLP,1,External splicing/deleteriousness,0.8288231521691701
+chr12:88068657:A>T,CEP290,near_splice,PLP,1,External splicing/deleteriousness,0.9995456586279108
+chr12:88139142:T>C,CEP290,near_splice,PLP,1,External splicing/deleteriousness,0.9896231578795188
+chr12:88114416:T>A,CEP290,near_splice,PLP,1,External splicing/deleteriousness,0.9775960510573651
+chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9919134192511746
+chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9990295705494728
+chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9987887596143072
+chr7:150974942:C>T,KCNH2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9988157394850012
+chr7:150958504:T>G,KCNH2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9979446026151285
+chr7:150947517:G>C,KCNH2,near_splice,PLP,1,External splicing/deleteriousness,0.9932461065220594
+chr7:150951442:A>G,KCNH2,near_splice,PLP,1,External splicing/deleteriousness,0.8522235978101018
+chr7:150948439:C>A,KCNH2,near_splice,PLP,1,External splicing/deleteriousness,0.3752339685381458
+chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,External splicing/deleteriousness,0.9989210868369017
+chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,External splicing/deleteriousness,0.9913623730592614
+chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,External splicing/deleteriousness,0.9815292909169719
+chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,External splicing/deleteriousness,0.9988902270842905
+chr11:2571324:G>C,KCNQ1,canonical_splice,PLP,1,External splicing/deleteriousness,0.9989103404166848
+chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,External splicing/deleteriousness,0.6354373793126067
+chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,External splicing/deleteriousness,0.9954380757004722
+chr11:2527923:T>A,KCNQ1,near_splice,PLP,1,External splicing/deleteriousness,0.9942987672347618
+chr11:2583550:G>T,KCNQ1,near_splice,PLP,1,External splicing/deleteriousness,0.9847596192693462
+chr11:2528023:G>C,KCNQ1,near_splice,PLP,1,External splicing/deleteriousness,0.9564898348414419
+chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,External splicing/deleteriousness,0.9994196321124349
+chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,External splicing/deleteriousness,0.9801389981634014
+chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,External splicing/deleteriousness,0.9987305689672081
+chr1:156134977:T>C,LMNA,canonical_splice,PLP,1,External splicing/deleteriousness,0.9985078910751312
+chr1:156137234:T>C,LMNA,canonical_splice,PLP,1,External splicing/deleteriousness,0.9990397048708257
+chr1:156137237:G>A,LMNA,near_splice,PLP,1,External splicing/deleteriousness,0.921066127667238
+chr1:156134795:A>G,LMNA,near_splice,PLP,1,External splicing/deleteriousness,0.9886860921705506
+chr1:156137651:C>G,LMNA,near_splice,PLP,1,External splicing/deleteriousness,0.9740174911475444
+chr1:156137642:T>G,LMNA,near_splice,PLP,1,External splicing/deleteriousness,0.917032403452608
+chr1:156137237:G>C,LMNA,near_splice,PLP,1,External splicing/deleteriousness,0.9976240322516313
+chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,External splicing/deleteriousness,0.9803571817125861
+chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,External splicing/deleteriousness,0.9985813869010148
+chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,External splicing/deleteriousness,0.9976782066815697
+chr11:47349924:T>C,MYBPC3,canonical_splice,PLP,1,External splicing/deleteriousness,0.9964479382053508
+chr11:47346206:C>A,MYBPC3,canonical_splice,PLP,1,External splicing/deleteriousness,0.9988110375403285
+chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,External splicing/deleteriousness,0.9980058251232524
+chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,External splicing/deleteriousness,0.6965404258601475
+chr11:47343342:C>T,MYBPC3,deep_intronic,PLP,1,External splicing/deleteriousness,0.9179886190309418
+chr11:47340403:G>A,MYBPC3,deep_intronic,PLP,1,External splicing/deleteriousness,0.05318429390258285
+chr11:47338293:C>T,MYBPC3,deep_intronic,PLP,1,External splicing/deleteriousness,0.08594812608287612
+chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,External splicing/deleteriousness,0.40160904270420766
+chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,External splicing/deleteriousness,0.9979942587864831
+chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,External splicing/deleteriousness,0.98870077993253
+chr11:47350009:C>G,MYBPC3,near_splice,PLP,1,External splicing/deleteriousness,0.995279580809885
+chr11:47333189:C>G,MYBPC3,near_splice,PLP,1,External splicing/deleteriousness,0.9129467520326572
+chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,External splicing/deleteriousness,0.9991012646974974
+chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,External splicing/deleteriousness,0.9970145946010331
+chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,External splicing/deleteriousness,0.9988322047635584
+chr14:23431584:C>A,MYH7,canonical_splice,PLP,1,External splicing/deleteriousness,0.9988010058178768
+chr14:23431584:C>G,MYH7,canonical_splice,PLP,1,External splicing/deleteriousness,0.9963348265685307
+chr14:23414002:C>G,MYH7,near_splice,PLP,1,External splicing/deleteriousness,0.961731753383115
+chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9981004405246007
+chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9966492463312627
+chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9986259814243542
+chr12:32824164:T>C,PKP2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9969437247505513
+chr12:32877845:C>T,PKP2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9962617564081147
+chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,External splicing/deleteriousness,0.16053710889738446
+chr12:32796105:T>G,PKP2,near_splice,PLP,1,External splicing/deleteriousness,0.6439274669678894
+chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9961172394975688
+chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9776855232534617
+chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9991153700460459
+chr6:42704612:C>G,PRPH2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9980421257634563
+chr6:42704364:C>T,PRPH2,canonical_splice,PLP,1,External splicing/deleteriousness,0.9987991973269265
+chr6:42704362:T>A,PRPH2,near_splice,PLP,1,External splicing/deleteriousness,0.9742530050558023
+chr6:42698511:G>C,PRPH2,near_splice,PLP,1,External splicing/deleteriousness,0.9796131762070966
+chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,External splicing/deleteriousness,0.9941492581374075
+chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,External splicing/deleteriousness,0.9987566955506968
+chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,External splicing/deleteriousness,0.9974180519349156
+chr3:38599051:C>T,SCN5A,canonical_splice,PLP,1,External splicing/deleteriousness,0.9964809229981093
+chr3:38562414:C>T,SCN5A,canonical_splice,PLP,1,External splicing/deleteriousness,0.9988503677199492
+chr3:38608217:G>C,SCN5A,near_splice,PLP,1,External splicing/deleteriousness,0.9967225089759304
+chr3:38554274:C>T,SCN5A,near_splice,PLP,1,External splicing/deleteriousness,0.9512266974061926
+chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,External splicing/deleteriousness,0.9964214029771188
+chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,External splicing/deleteriousness,0.9771901426717317
+chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,External splicing/deleteriousness,0.998268650473359
+chr1:215934796:C>A,USH2A,canonical_splice,PLP,1,External splicing/deleteriousness,0.9947848456574955
+chr1:216000402:C>T,USH2A,canonical_splice,PLP,1,External splicing/deleteriousness,0.9541731210644105
+chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,External splicing/deleteriousness,0.9645498027272273
+chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,External splicing/deleteriousness,0.9826666945769806
+chr1:215653970:T>C,USH2A,deep_intronic,PLP,1,External splicing/deleteriousness,0.598526845389147
+chr1:215866379:G>A,USH2A,deep_intronic,PLP,1,External splicing/deleteriousness,0.9192957408065298
+chr1:215963842:T>C,USH2A,deep_intronic,PLP,1,External splicing/deleteriousness,0.23627770888262037
+chr1:215879104:A>G,USH2A,near_splice,PLP,1,External splicing/deleteriousness,0.5326782035618014
+chr1:215675619:A>T,USH2A,near_splice,PLP,1,External splicing/deleteriousness,0.697197883536276
+chr1:215867179:T>C,USH2A,near_splice,PLP,1,External splicing/deleteriousness,0.9968553755611869
+chr1:215758592:T>A,USH2A,near_splice,PLP,1,External splicing/deleteriousness,0.9843149552965675
+chr1:216000398:C>T,USH2A,near_splice,PLP,1,External splicing/deleteriousness,0.997207740117249
+chr12:88141308:C>T,CEP290,utr,BLB_rare,0,External splicing/deleteriousness,0.11382183638945673
+chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,External splicing/deleteriousness,0.06264384014676581
+chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,External splicing/deleteriousness,0.08470540150345746
+chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,External splicing/deleteriousness,0.09583945790910912
+chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.057071785681673204
+chr12:88106914:A>G,CEP290,near_splice,BLB_rare,0,External splicing/deleteriousness,0.6621417442088281
+chr12:88111688:T>C,CEP290,near_splice,BLB_rare,0,External splicing/deleteriousness,0.03576096567736261
+chr12:88121172:G>C,CEP290,near_splice,BLB_rare,0,External splicing/deleteriousness,0.09954966764690651
+chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,External splicing/deleteriousness,0.05821477578508949
+chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.08434530003681218
+chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,External splicing/deleteriousness,0.10786792476731775
+chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,External splicing/deleteriousness,0.0845465100516971
+chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.1664148787874699
+chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,External splicing/deleteriousness,0.1432185462535517
+chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,External splicing/deleteriousness,0.063280462574226
+chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,External splicing/deleteriousness,0.07602782087829754
+chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,External splicing/deleteriousness,0.10604777020127838
+chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,External splicing/deleteriousness,0.151864625302392
+chr11:47335857:T>C,MYBPC3,near_splice,BLB_rare,0,External splicing/deleteriousness,0.08008885146706621
+chr1:237364350:C>T,RYR2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.08883489876088062
+chr1:237634874:C>T,RYR2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.07882754702345478
+chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.06478661863357284
+chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.1344940523067895
+chr1:237454376:T>C,RYR2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.08678835805805808
+chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,External splicing/deleteriousness,0.06012696162450961
+chr7:150947063:G>A,KCNH2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.1233622961251312
+chr14:23413998:G>T,MYH7,near_splice,BLB_rare,0,External splicing/deleteriousness,0.023553042730710367
+chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,External splicing/deleteriousness,0.06513430552183166
+chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,External splicing/deleteriousness,0.1605260748110239
+chr14:23426759:C>T,MYH7,near_splice,BLB_rare,0,External splicing/deleteriousness,0.07466110310496335
+chr3:38620981:A>G,SCN5A,near_splice,BLB_rare,0,External splicing/deleteriousness,0.1354284079108608
+chr1:215628807:A>G,USH2A,near_splice,BLB_rare,0,External splicing/deleteriousness,0.07464581458185776
+chr3:38609982:A>G,SCN5A,near_splice,BLB_rare,0,External splicing/deleteriousness,0.07599399261080794
+chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,External splicing/deleteriousness,0.0644023328106888
+chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.06451777832734999
+chr14:23419307:C>T,MYH7,near_splice,BLB_rare,0,External splicing/deleteriousness,0.05983199465608933
+chr11:2775956:G>A,KCNQ1,near_splice,BLB_rare,0,External splicing/deleteriousness,0.0482902343759281
+chr3:38609973:G>A,SCN5A,near_splice,BLB_rare,0,External splicing/deleteriousness,0.10285569040515379
+chr1:156134797:C>G,LMNA,near_splice,BLB_rare,0,External splicing/deleteriousness,0.07809306592458778
+chr12:32896491:G>A,PKP2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.10015741281416249
+chr7:150948550:C>T,KCNH2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.030798221636432938
+chr7:150947068:T>C,KCNH2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.0698852383106478
+chr11:47335213:G>A,MYBPC3,near_splice,BLB_rare,0,External splicing/deleteriousness,0.1015337660865751
+chr11:47341047:A>G,MYBPC3,near_splice,BLB_rare,0,External splicing/deleteriousness,0.04602659378297931
+chr1:215867190:A>G,USH2A,near_splice,BLB_rare,0,External splicing/deleteriousness,0.11706992776624996
+chr11:2775955:C>T,KCNQ1,near_splice,BLB_rare,0,External splicing/deleteriousness,0.06919338985058944
+chr12:32879036:C>T,PKP2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.05895037141771305
+chr1:216292156:G>C,USH2A,near_splice,BLB_rare,0,External splicing/deleteriousness,0.042935421087093424
+chr1:156137035:G>A,LMNA,near_splice,BLB_rare,0,External splicing/deleteriousness,0.08851338024615651
+chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,External splicing/deleteriousness,0.0693426148655614
+chr1:156136908:A>G,LMNA,near_splice,BLB_rare,0,External splicing/deleteriousness,0.03761661374960865
+chr11:2587561:C>T,KCNQ1,near_splice,BLB_rare,0,External splicing/deleteriousness,0.07793321764007717
+chr12:32850992:C>T,PKP2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.04412104866213006
+chr1:94008215:G>A,ABCA4,near_splice,BLB_rare,0,External splicing/deleteriousness,0.07147490690055756
+chr1:94010935:C>T,ABCA4,near_splice,BLB_rare,0,External splicing/deleteriousness,0.06834915449642917
+chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,External splicing/deleteriousness,0.10010906700510173
+chr1:94001848:C>T,ABCA4,near_splice,BLB_rare,0,External splicing/deleteriousness,0.15123880567467826
+chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,External splicing/deleteriousness,0.1470462242119568
+chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,External splicing/deleteriousness,0.14106984824581517
+chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,External splicing/deleteriousness,0.040200163592399515
+chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,External splicing/deleteriousness,0.07628925033254019
+chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,External splicing/deleteriousness,0.037523121335505394
+chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,External splicing/deleteriousness,0.06188231929091945
+chr11:47347064:C>A,MYBPC3,deep_intronic,BLB_rare,0,External splicing/deleteriousness,0.09901639695925034
+chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.09000353956414096
+chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.055363262215822266
+chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,External splicing/deleteriousness,0.07891172111793193
+chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.06355048802320973
+chr1:156114891:C>T,LMNA,utr,BLB_rare,0,External splicing/deleteriousness,0.08063033877281399
+chr14:23435633:G>A,MYH7,utr,BLB_rare,0,External splicing/deleteriousness,0.06470468749222091
+chr12:88141316:C>T,CEP290,utr,BLB_rare,0,External splicing/deleteriousness,0.02244499782788306
+chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.06609025101382278
+chr1:156114772:C>A,LMNA,utr,BLB_rare,0,External splicing/deleteriousness,0.07967256307206859
+chr12:88141906:C>T,CEP290,utr,BLB_rare,0,External splicing/deleteriousness,0.09022127013914816
+chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,External splicing/deleteriousness,0.08384566597658558
+chr6:42704355:C>T,PRPH2,near_splice,BLB_rare,0,External splicing/deleteriousness,0.06500850809678126
+chr14:23434209:G>A,MYH7,utr,BLB_rare,0,External splicing/deleteriousness,0.09456190419106528
+chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,External splicing/deleteriousness,0.06196116439324719
+chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,External splicing/deleteriousness,0.10529835563318893
+chr12:32896763:T>G,PKP2,utr,BLB_rare,0,External splicing/deleteriousness,0.06859374169066536
+chr1:156114877:C>T,LMNA,utr,BLB_rare,0,External splicing/deleteriousness,0.06119529924029505
+chr1:156114771:C>A,LMNA,utr,BLB_rare,0,External splicing/deleteriousness,0.13093641825768249
+chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,External splicing/deleteriousness,0.9841261319652179
+chr14:23435624:G>C,MYH7,utr,BLB_rare,0,External splicing/deleteriousness,0.13938842784753308
+chr14:23434214:T>C,MYH7,utr,BLB_rare,0,External splicing/deleteriousness,0.16422752957930936
+chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,External splicing/deleteriousness,0.47110521444159886
+chr14:23412853:G>A,MYH7,utr,BLB_rare,0,External splicing/deleteriousness,0.08954222787225895
+chr1:156139855:G>A,LMNA,utr,BLB_rare,0,External splicing/deleteriousness,0.16390802842837524
+chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,External splicing/deleteriousness,0.17045786846166608
+chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,External splicing/deleteriousness,0.1635085721637999
+chr1:93993225:C>T,ABCA4,utr,BLB_rare,0,External splicing/deleteriousness,0.06252454226032785
+chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,External splicing/deleteriousness,0.05534867105534911
+chr7:150977938:G>A,KCNH2,utr,BLB_rare,0,External splicing/deleteriousness,0.03723037843482544
+chr1:93993222:G>A,ABCA4,utr,BLB_rare,0,External splicing/deleteriousness,0.41802958865269757
+chr7:150977932:C>T,KCNH2,utr,BLB_rare,0,External splicing/deleteriousness,0.13266318535630248
+chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,External splicing/deleteriousness,0.05860120079857038
+chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,External+Atlas (no AG2),0.9885698165723376
+chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,External+Atlas (no AG2),0.9969468495965497
+chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,External+Atlas (no AG2),0.9257976306815138
+chr1:94040128:C>T,ABCA4,canonical_splice,PLP,1,External+Atlas (no AG2),0.9892838204443085
+chr1:94062576:C>T,ABCA4,canonical_splice,PLP,1,External+Atlas (no AG2),0.9756221028626293
+chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,External+Atlas (no AG2),0.05033213376775532
+chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,External+Atlas (no AG2),0.5201933817924677
+chr1:94030367:C>T,ABCA4,deep_intronic,PLP,1,External+Atlas (no AG2),0.9376459016892962
+chr1:94027444:C>T,ABCA4,deep_intronic,PLP,1,External+Atlas (no AG2),0.20085058326114194
+chr1:94061378:T>C,ABCA4,deep_intronic,PLP,1,External+Atlas (no AG2),0.9989190889994185
+chr1:94112968:C>T,ABCA4,near_splice,PLP,1,External+Atlas (no AG2),0.9714617799516309
+chr1:94011395:A>G,ABCA4,near_splice,PLP,1,External+Atlas (no AG2),0.24140827899458336
+chr1:94010795:C>T,ABCA4,near_splice,PLP,1,External+Atlas (no AG2),0.43909935557289614
+chr1:94080727:A>G,ABCA4,near_splice,PLP,1,External+Atlas (no AG2),0.3361637932818189
+chr1:94008230:C>T,ABCA4,near_splice,PLP,1,External+Atlas (no AG2),0.9826224829179929
+chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,External+Atlas (no AG2),0.9839671036116133
+chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,External+Atlas (no AG2),0.9933204546591244
+chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,External+Atlas (no AG2),0.9829879460423444
+chr12:88125245:C>T,CEP290,canonical_splice,PLP,1,External+Atlas (no AG2),0.9981767407975333
+chr12:88071292:A>C,CEP290,canonical_splice,PLP,1,External+Atlas (no AG2),0.9968296555163099
+chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,External+Atlas (no AG2),0.10100674583290414
+chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,External+Atlas (no AG2),0.29328537226501405
+chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,External+Atlas (no AG2),0.01758221757219319
+chr12:88114573:A>C,CEP290,near_splice,PLP,1,External+Atlas (no AG2),0.9894385143110892
+chr12:88093980:A>C,CEP290,near_splice,PLP,1,External+Atlas (no AG2),0.9068258308431872
+chr12:88068657:A>T,CEP290,near_splice,PLP,1,External+Atlas (no AG2),0.9999588785311685
+chr12:88139142:T>C,CEP290,near_splice,PLP,1,External+Atlas (no AG2),0.9847312160602125
+chr12:88114416:T>A,CEP290,near_splice,PLP,1,External+Atlas (no AG2),0.9719462263957538
+chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9908513186476493
+chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9959171378148827
+chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9898425015893038
+chr7:150974942:C>T,KCNH2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9919528123469316
+chr7:150958504:T>G,KCNH2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9952397695673645
+chr7:150947517:G>C,KCNH2,near_splice,PLP,1,External+Atlas (no AG2),0.9759011747327079
+chr7:150951442:A>G,KCNH2,near_splice,PLP,1,External+Atlas (no AG2),0.7716474181522225
+chr7:150948439:C>A,KCNH2,near_splice,PLP,1,External+Atlas (no AG2),0.41207132025278437
+chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,External+Atlas (no AG2),0.9989575128156192
+chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,External+Atlas (no AG2),0.9946005248618806
+chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,External+Atlas (no AG2),0.9857300591918405
+chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,External+Atlas (no AG2),0.9977136875911433
+chr11:2571324:G>C,KCNQ1,canonical_splice,PLP,1,External+Atlas (no AG2),0.9978933608215155
+chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,External+Atlas (no AG2),0.6553243964208388
+chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,External+Atlas (no AG2),0.9992630933516765
+chr11:2527923:T>A,KCNQ1,near_splice,PLP,1,External+Atlas (no AG2),0.9725244992247569
+chr11:2583550:G>T,KCNQ1,near_splice,PLP,1,External+Atlas (no AG2),0.9925489862144625
+chr11:2528023:G>C,KCNQ1,near_splice,PLP,1,External+Atlas (no AG2),0.9007353918966331
+chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,External+Atlas (no AG2),0.9987574426525219
+chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,External+Atlas (no AG2),0.9862423761066006
+chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,External+Atlas (no AG2),0.9977384773405146
+chr1:156134977:T>C,LMNA,canonical_splice,PLP,1,External+Atlas (no AG2),0.9865643904575817
+chr1:156137234:T>C,LMNA,canonical_splice,PLP,1,External+Atlas (no AG2),0.9980128633462484
+chr1:156137237:G>A,LMNA,near_splice,PLP,1,External+Atlas (no AG2),0.9466042883538327
+chr1:156134795:A>G,LMNA,near_splice,PLP,1,External+Atlas (no AG2),0.9967965610207707
+chr1:156137651:C>G,LMNA,near_splice,PLP,1,External+Atlas (no AG2),0.966987544787521
+chr1:156137642:T>G,LMNA,near_splice,PLP,1,External+Atlas (no AG2),0.9628736580912713
+chr1:156137237:G>C,LMNA,near_splice,PLP,1,External+Atlas (no AG2),0.9960427306326208
+chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,External+Atlas (no AG2),0.9865571924165953
+chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,External+Atlas (no AG2),0.998304621671762
+chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,External+Atlas (no AG2),0.99603020580217
+chr11:47349924:T>C,MYBPC3,canonical_splice,PLP,1,External+Atlas (no AG2),0.9977879671402897
+chr11:47346206:C>A,MYBPC3,canonical_splice,PLP,1,External+Atlas (no AG2),0.9933784651488953
+chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,External+Atlas (no AG2),0.9926931893395381
+chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,External+Atlas (no AG2),0.9131491621834154
+chr11:47343342:C>T,MYBPC3,deep_intronic,PLP,1,External+Atlas (no AG2),0.4593343563938726
+chr11:47340403:G>A,MYBPC3,deep_intronic,PLP,1,External+Atlas (no AG2),0.1257176925533651
+chr11:47338293:C>T,MYBPC3,deep_intronic,PLP,1,External+Atlas (no AG2),0.06717490217585996
+chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,External+Atlas (no AG2),0.7623489875252428
+chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,External+Atlas (no AG2),0.9985011014690248
+chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,External+Atlas (no AG2),0.9839983970915878
+chr11:47350009:C>G,MYBPC3,near_splice,PLP,1,External+Atlas (no AG2),0.9975864315016727
+chr11:47333189:C>G,MYBPC3,near_splice,PLP,1,External+Atlas (no AG2),0.9537902734324583
+chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,External+Atlas (no AG2),0.996952199820161
+chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,External+Atlas (no AG2),0.9987114670628028
+chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,External+Atlas (no AG2),0.997620901638094
+chr14:23431584:C>A,MYH7,canonical_splice,PLP,1,External+Atlas (no AG2),0.9979346244423599
+chr14:23431584:C>G,MYH7,canonical_splice,PLP,1,External+Atlas (no AG2),0.9975769106541127
+chr14:23414002:C>G,MYH7,near_splice,PLP,1,External+Atlas (no AG2),0.9759121375507894
+chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9982600045524378
+chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9982751085728788
+chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9972214394092173
+chr12:32824164:T>C,PKP2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9979873375039412
+chr12:32877845:C>T,PKP2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9966080875866855
+chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,External+Atlas (no AG2),0.13457050056668965
+chr12:32796105:T>G,PKP2,near_splice,PLP,1,External+Atlas (no AG2),0.6390766813491249
+chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9967618787348127
+chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9776075594299539
+chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9958975293556586
+chr6:42704612:C>G,PRPH2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9945750052348139
+chr6:42704364:C>T,PRPH2,canonical_splice,PLP,1,External+Atlas (no AG2),0.9954964519275006
+chr6:42704362:T>A,PRPH2,near_splice,PLP,1,External+Atlas (no AG2),0.9762486474996377
+chr6:42698511:G>C,PRPH2,near_splice,PLP,1,External+Atlas (no AG2),0.9766861032219195
+chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,External+Atlas (no AG2),0.9934521443204041
+chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,External+Atlas (no AG2),0.9961003600390466
+chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,External+Atlas (no AG2),0.997418785253941
+chr3:38599051:C>T,SCN5A,canonical_splice,PLP,1,External+Atlas (no AG2),0.9934456552910116
+chr3:38562414:C>T,SCN5A,canonical_splice,PLP,1,External+Atlas (no AG2),0.9971833710117924
+chr3:38608217:G>C,SCN5A,near_splice,PLP,1,External+Atlas (no AG2),0.995256761684792
+chr3:38554274:C>T,SCN5A,near_splice,PLP,1,External+Atlas (no AG2),0.9767633119002906
+chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,External+Atlas (no AG2),0.9876460775741364
+chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,External+Atlas (no AG2),0.9715406989369463
+chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,External+Atlas (no AG2),0.9769875597286445
+chr1:215934796:C>A,USH2A,canonical_splice,PLP,1,External+Atlas (no AG2),0.9739135346115105
+chr1:216000402:C>T,USH2A,canonical_splice,PLP,1,External+Atlas (no AG2),0.9538452286273489
+chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,External+Atlas (no AG2),0.9209049153158816
+chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,External+Atlas (no AG2),0.980133325657749
+chr1:215653970:T>C,USH2A,deep_intronic,PLP,1,External+Atlas (no AG2),0.6610461568182802
+chr1:215866379:G>A,USH2A,deep_intronic,PLP,1,External+Atlas (no AG2),0.7698002468207775
+chr1:215963842:T>C,USH2A,deep_intronic,PLP,1,External+Atlas (no AG2),0.26697004397569263
+chr1:215879104:A>G,USH2A,near_splice,PLP,1,External+Atlas (no AG2),0.6345343514234096
+chr1:215675619:A>T,USH2A,near_splice,PLP,1,External+Atlas (no AG2),0.7880737299427767
+chr1:215867179:T>C,USH2A,near_splice,PLP,1,External+Atlas (no AG2),0.979739740014212
+chr1:215758592:T>A,USH2A,near_splice,PLP,1,External+Atlas (no AG2),0.9867713031039019
+chr1:216000398:C>T,USH2A,near_splice,PLP,1,External+Atlas (no AG2),0.9887670961931969
+chr12:88141308:C>T,CEP290,utr,BLB_rare,0,External+Atlas (no AG2),0.1652730884412504
+chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,External+Atlas (no AG2),0.03181293320940822
+chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,External+Atlas (no AG2),0.05313481542740413
+chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,External+Atlas (no AG2),0.10832345282612807
+chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.05484187783402709
+chr12:88106914:A>G,CEP290,near_splice,BLB_rare,0,External+Atlas (no AG2),0.8732812544221327
+chr12:88111688:T>C,CEP290,near_splice,BLB_rare,0,External+Atlas (no AG2),0.014768772034922134
+chr12:88121172:G>C,CEP290,near_splice,BLB_rare,0,External+Atlas (no AG2),0.05631917135804409
+chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,External+Atlas (no AG2),0.04415972386468494
+chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.09279819954430284
+chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,External+Atlas (no AG2),0.0882373775968184
+chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,External+Atlas (no AG2),0.05390307586822436
+chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.13986480561131667
+chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,External+Atlas (no AG2),0.10703924897063953
+chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,External+Atlas (no AG2),0.040054104280104114
+chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,External+Atlas (no AG2),0.08276726333238146
+chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,External+Atlas (no AG2),0.11341021460668081
+chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,External+Atlas (no AG2),0.12413187493868087
+chr11:47335857:T>C,MYBPC3,near_splice,BLB_rare,0,External+Atlas (no AG2),0.05477247154649266
+chr1:237364350:C>T,RYR2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.12982694646125156
+chr1:237634874:C>T,RYR2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.047248591663346176
+chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.10113758602682327
+chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.13831973631620492
+chr1:237454376:T>C,RYR2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.07597905417813754
+chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,External+Atlas (no AG2),0.046241660546736674
+chr7:150947063:G>A,KCNH2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.1346930003897041
+chr14:23413998:G>T,MYH7,near_splice,BLB_rare,0,External+Atlas (no AG2),0.018574171875708343
+chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,External+Atlas (no AG2),0.06579449749110926
+chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,External+Atlas (no AG2),0.10035093320032364
+chr14:23426759:C>T,MYH7,near_splice,BLB_rare,0,External+Atlas (no AG2),0.05485614489490947
+chr3:38620981:A>G,SCN5A,near_splice,BLB_rare,0,External+Atlas (no AG2),0.09447294980125104
+chr1:215628807:A>G,USH2A,near_splice,BLB_rare,0,External+Atlas (no AG2),0.04141962265259841
+chr3:38609982:A>G,SCN5A,near_splice,BLB_rare,0,External+Atlas (no AG2),0.04078961007949028
+chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,External+Atlas (no AG2),0.07917340437850832
+chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.0810299165340842
+chr14:23419307:C>T,MYH7,near_splice,BLB_rare,0,External+Atlas (no AG2),0.055272550400366605
+chr11:2775956:G>A,KCNQ1,near_splice,BLB_rare,0,External+Atlas (no AG2),0.03899447339015876
+chr3:38609973:G>A,SCN5A,near_splice,BLB_rare,0,External+Atlas (no AG2),0.11650081402046182
+chr1:156134797:C>G,LMNA,near_splice,BLB_rare,0,External+Atlas (no AG2),0.06456463436979296
+chr12:32896491:G>A,PKP2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.0575720413809283
+chr7:150948550:C>T,KCNH2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.022765707981639117
+chr7:150947068:T>C,KCNH2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.0767229958390226
+chr11:47335213:G>A,MYBPC3,near_splice,BLB_rare,0,External+Atlas (no AG2),0.049943354987720366
+chr11:47341047:A>G,MYBPC3,near_splice,BLB_rare,0,External+Atlas (no AG2),0.00914834173670513
+chr1:215867190:A>G,USH2A,near_splice,BLB_rare,0,External+Atlas (no AG2),0.06621472110805662
+chr11:2775955:C>T,KCNQ1,near_splice,BLB_rare,0,External+Atlas (no AG2),0.03578265756792437
+chr12:32879036:C>T,PKP2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.06443474211987339
+chr1:216292156:G>C,USH2A,near_splice,BLB_rare,0,External+Atlas (no AG2),0.02769511180098709
+chr1:156137035:G>A,LMNA,near_splice,BLB_rare,0,External+Atlas (no AG2),0.07482683980737376
+chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,External+Atlas (no AG2),0.049835872693385005
+chr1:156136908:A>G,LMNA,near_splice,BLB_rare,0,External+Atlas (no AG2),0.01913830273479109
+chr11:2587561:C>T,KCNQ1,near_splice,BLB_rare,0,External+Atlas (no AG2),0.04369233840711559
+chr12:32850992:C>T,PKP2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.03654719700714025
+chr1:94008215:G>A,ABCA4,near_splice,BLB_rare,0,External+Atlas (no AG2),0.06420267427477735
+chr1:94010935:C>T,ABCA4,near_splice,BLB_rare,0,External+Atlas (no AG2),0.05424395635594422
+chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,External+Atlas (no AG2),0.08121850415460109
+chr1:94001848:C>T,ABCA4,near_splice,BLB_rare,0,External+Atlas (no AG2),0.10820647832108483
+chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,External+Atlas (no AG2),0.1751344106896883
+chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,External+Atlas (no AG2),0.16139493025704071
+chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,External+Atlas (no AG2),0.03611005605979978
+chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,External+Atlas (no AG2),0.11204985923173422
+chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,External+Atlas (no AG2),0.022279691731860805
+chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,External+Atlas (no AG2),0.03957810961024335
+chr11:47347064:C>A,MYBPC3,deep_intronic,BLB_rare,0,External+Atlas (no AG2),0.07251209872155881
+chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.120253425628674
+chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.0756825354861542
+chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,External+Atlas (no AG2),0.045081214265736094
+chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.0706040788109435
+chr1:156114891:C>T,LMNA,utr,BLB_rare,0,External+Atlas (no AG2),0.048922965457612724
+chr14:23435633:G>A,MYH7,utr,BLB_rare,0,External+Atlas (no AG2),0.1106236001794083
+chr12:88141316:C>T,CEP290,utr,BLB_rare,0,External+Atlas (no AG2),0.01210992385300546
+chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.033891603103746344
+chr1:156114772:C>A,LMNA,utr,BLB_rare,0,External+Atlas (no AG2),0.10034249104146582
+chr12:88141906:C>T,CEP290,utr,BLB_rare,0,External+Atlas (no AG2),0.08670210552907257
+chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,External+Atlas (no AG2),0.24122957950275178
+chr6:42704355:C>T,PRPH2,near_splice,BLB_rare,0,External+Atlas (no AG2),0.05548686107643183
+chr14:23434209:G>A,MYH7,utr,BLB_rare,0,External+Atlas (no AG2),0.09474164943186547
+chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,External+Atlas (no AG2),0.03397485817681847
+chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,External+Atlas (no AG2),0.18639346941253432
+chr12:32896763:T>G,PKP2,utr,BLB_rare,0,External+Atlas (no AG2),0.08770860075351952
+chr1:156114877:C>T,LMNA,utr,BLB_rare,0,External+Atlas (no AG2),0.05389858417388792
+chr1:156114771:C>A,LMNA,utr,BLB_rare,0,External+Atlas (no AG2),0.14595709934033324
+chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,External+Atlas (no AG2),0.9861300141460573
+chr14:23435624:G>C,MYH7,utr,BLB_rare,0,External+Atlas (no AG2),0.1335713135570714
+chr14:23434214:T>C,MYH7,utr,BLB_rare,0,External+Atlas (no AG2),0.18072878865919126
+chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,External+Atlas (no AG2),0.4153413338119075
+chr14:23412853:G>A,MYH7,utr,BLB_rare,0,External+Atlas (no AG2),0.059804127242168555
+chr1:156139855:G>A,LMNA,utr,BLB_rare,0,External+Atlas (no AG2),0.17548163684360324
+chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,External+Atlas (no AG2),0.19652248926083132
+chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,External+Atlas (no AG2),0.15317354885611292
+chr1:93993225:C>T,ABCA4,utr,BLB_rare,0,External+Atlas (no AG2),0.03975626951386742
+chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,External+Atlas (no AG2),0.11222931568050822
+chr7:150977938:G>A,KCNH2,utr,BLB_rare,0,External+Atlas (no AG2),0.02708392877638862
+chr1:93993222:G>A,ABCA4,utr,BLB_rare,0,External+Atlas (no AG2),0.5298598711640023
+chr7:150977932:C>T,KCNH2,utr,BLB_rare,0,External+Atlas (no AG2),0.16219287569608182
+chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,External+Atlas (no AG2),0.05295063901021946
+chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9987291104816001
+chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9977948868386749
+chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.6820148870840351
+chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease composite (nested CV),0.08482055862727235
+chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease composite (nested CV),0.9370741998140492
+chr1:94112968:C>T,ABCA4,near_splice,PLP,1,AG2 disease composite (nested CV),0.9879833641555485
+chr1:94011395:A>G,ABCA4,near_splice,PLP,1,AG2 disease composite (nested CV),0.37604004667832047
+chr1:94010795:C>T,ABCA4,near_splice,PLP,1,AG2 disease composite (nested CV),0.8390793006414189
+chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9964612827471083
+chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9913368079475935
+chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.8748244629304944
+chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,AG2 disease composite (nested CV),0.4629096072866894
+chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,AG2 disease composite (nested CV),0.1595842674496612
+chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,AG2 disease composite (nested CV),0.2996299773996676
+chr12:88114573:A>C,CEP290,near_splice,PLP,1,AG2 disease composite (nested CV),0.9815458805123952
+chr12:88093980:A>C,CEP290,near_splice,PLP,1,AG2 disease composite (nested CV),0.9844940056197966
+chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9761892756073957
+chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.883397361057188
+chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9368798977299015
+chr7:150947517:G>C,KCNH2,near_splice,PLP,1,AG2 disease composite (nested CV),0.6113495781484276
+chr7:150951442:A>G,KCNH2,near_splice,PLP,1,AG2 disease composite (nested CV),0.20575432431132523
+chr7:150948439:C>A,KCNH2,near_splice,PLP,1,AG2 disease composite (nested CV),0.532656375843314
+chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9912416708392755
+chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9984363129295291
+chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9921829167342936
+chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.925813594958383
+chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,AG2 disease composite (nested CV),0.9619092936701515
+chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,AG2 disease composite (nested CV),0.8341052935778803
+chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9913788448212579
+chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9575260606379878
+chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9816585172584873
+chr1:156137237:G>A,LMNA,near_splice,PLP,1,AG2 disease composite (nested CV),0.9562541525066365
+chr1:156134795:A>G,LMNA,near_splice,PLP,1,AG2 disease composite (nested CV),0.9070966065986312
+chr1:156137651:C>G,LMNA,near_splice,PLP,1,AG2 disease composite (nested CV),0.9865426085814815
+chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.8343378617553734
+chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9265499283570261
+chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.6172486950648595
+chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,AG2 disease composite (nested CV),0.6499532854272198
+chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,AG2 disease composite (nested CV),0.34282379413382763
+chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,AG2 disease composite (nested CV),0.340294398622404
+chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,AG2 disease composite (nested CV),0.8310333258043603
+chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,AG2 disease composite (nested CV),0.649847605278751
+chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.988721223003436
+chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9882548070696687
+chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9734614894197365
+chr14:23414002:C>G,MYH7,near_splice,PLP,1,AG2 disease composite (nested CV),0.9325183140492014
+chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9484466706279638
+chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9995224634421407
+chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9459783095269391
+chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,AG2 disease composite (nested CV),0.1508052976789517
+chr12:32796105:T>G,PKP2,near_splice,PLP,1,AG2 disease composite (nested CV),0.9461854612941107
+chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9472657158782232
+chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.5811999683482637
+chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.8929281787956928
+chr6:42704362:T>A,PRPH2,near_splice,PLP,1,AG2 disease composite (nested CV),0.9829789036217513
+chr6:42698511:G>C,PRPH2,near_splice,PLP,1,AG2 disease composite (nested CV),0.3807286491415514
+chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9926647450017567
+chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9862792890144013
+chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.950041417589958
+chr3:38608217:G>C,SCN5A,near_splice,PLP,1,AG2 disease composite (nested CV),0.9972771691852044
+chr3:38554274:C>T,SCN5A,near_splice,PLP,1,AG2 disease composite (nested CV),0.9956652975123653
+chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.9805614716964322
+chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.7570926693001444
+chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,AG2 disease composite (nested CV),0.762694179899414
+chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,AG2 disease composite (nested CV),0.6225442888818439
+chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,AG2 disease composite (nested CV),0.3257721898224112
+chr1:215879104:A>G,USH2A,near_splice,PLP,1,AG2 disease composite (nested CV),0.6978161681257693
+chr1:215675619:A>T,USH2A,near_splice,PLP,1,AG2 disease composite (nested CV),0.39534534402618204
+chr1:215867179:T>C,USH2A,near_splice,PLP,1,AG2 disease composite (nested CV),0.09493053225838918
+chr12:88141308:C>T,CEP290,utr,BLB_rare,0,AG2 disease composite (nested CV),0.17257968329094106
+chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.04350582389163631
+chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.09843050910124175
+chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.12763833785310766
+chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.21233671646764965
+chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.11357678987185049
+chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.10823327052498069
+chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.10654677180259828
+chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.17242611069531844
+chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.07512934641270183
+chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.3336278385755998
+chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.2177478382783667
+chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.36897284088287435
+chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.11085503568437807
+chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.3214643609568973
+chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.055718728364401504
+chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.11666486170527728
+chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.11047250034382108
+chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.06331080135232361
+chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.25462703726499264
+chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.057960522515561955
+chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.12322750595056421
+chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.07165842400105278
+chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,AG2 disease composite (nested CV),0.1090839210226503
+chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,AG2 disease composite (nested CV),0.1574652007045258
+chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,AG2 disease composite (nested CV),0.4615648552360509
+chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,AG2 disease composite (nested CV),0.31576410158515367
+chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,AG2 disease composite (nested CV),0.22730568029614584
+chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,AG2 disease composite (nested CV),0.11682171293529288
+chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,AG2 disease composite (nested CV),0.2193160268616345
+chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.38652340470295776
+chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.20105147959754113
+chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,AG2 disease composite (nested CV),0.2032063674749207
+chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.24838186226217504
+chr1:156114891:C>T,LMNA,utr,BLB_rare,0,AG2 disease composite (nested CV),0.10765012325076197
+chr14:23435633:G>A,MYH7,utr,BLB_rare,0,AG2 disease composite (nested CV),0.26256207182728536
+chr12:88141316:C>T,CEP290,utr,BLB_rare,0,AG2 disease composite (nested CV),0.04877649863968257
+chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,AG2 disease composite (nested CV),0.09551614039320096
+chr1:156114772:C>A,LMNA,utr,BLB_rare,0,AG2 disease composite (nested CV),0.17419139767125746
+chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,AG2 disease composite (nested CV),0.5578093988831668
+chr14:23434209:G>A,MYH7,utr,BLB_rare,0,AG2 disease composite (nested CV),0.1169570267468878
+chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,AG2 disease composite (nested CV),0.10635421636915791
+chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,AG2 disease composite (nested CV),0.0915518134522339
+chr12:32896763:T>G,PKP2,utr,BLB_rare,0,AG2 disease composite (nested CV),0.17927175783908922
+chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,AG2 disease composite (nested CV),0.9379139994530535
+chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,AG2 disease composite (nested CV),0.09280302792287409
+chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,AG2 disease composite (nested CV),0.2385541103652835
+chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,AG2 disease composite (nested CV),0.25899057423830146
+chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,AG2 disease composite (nested CV),0.2638726691986269
+chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,AG2 disease composite (nested CV),0.35772157557274686
+chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9638430372271534
+chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9992774496604608
+chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.6221877133653747
+chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,AG2 liver composite (nested CV),0.14352066867186286
+chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,AG2 liver composite (nested CV),0.9962791466224695
+chr1:94112968:C>T,ABCA4,near_splice,PLP,1,AG2 liver composite (nested CV),0.9477813674761888
+chr1:94011395:A>G,ABCA4,near_splice,PLP,1,AG2 liver composite (nested CV),0.30171406401886314
+chr1:94010795:C>T,ABCA4,near_splice,PLP,1,AG2 liver composite (nested CV),0.3446784726279787
+chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9683912966351566
+chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9982186377779868
+chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.7248887363456189
+chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,AG2 liver composite (nested CV),0.4821628811211369
+chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,AG2 liver composite (nested CV),0.16253378711770716
+chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,AG2 liver composite (nested CV),0.41297390919316884
+chr12:88114573:A>C,CEP290,near_splice,PLP,1,AG2 liver composite (nested CV),0.6560141810779623
+chr12:88093980:A>C,CEP290,near_splice,PLP,1,AG2 liver composite (nested CV),0.9615753862448077
+chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9964701763093246
+chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9322629224449511
+chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9899407537424066
+chr7:150947517:G>C,KCNH2,near_splice,PLP,1,AG2 liver composite (nested CV),0.6242129119610306
+chr7:150951442:A>G,KCNH2,near_splice,PLP,1,AG2 liver composite (nested CV),0.12767196042277978
+chr7:150948439:C>A,KCNH2,near_splice,PLP,1,AG2 liver composite (nested CV),0.8917473680325718
+chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9930987732060209
+chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9298671090140928
+chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9905084015230101
+chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9951243477462498
+chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,AG2 liver composite (nested CV),0.8579505564861348
+chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,AG2 liver composite (nested CV),0.9551208970566967
+chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9525983964569248
+chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9140229709378958
+chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.7512835108338527
+chr1:156137237:G>A,LMNA,near_splice,PLP,1,AG2 liver composite (nested CV),0.5592488266713515
+chr1:156134795:A>G,LMNA,near_splice,PLP,1,AG2 liver composite (nested CV),0.7212904620645112
+chr1:156137651:C>G,LMNA,near_splice,PLP,1,AG2 liver composite (nested CV),0.7499982748826063
+chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9959118411946078
+chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.8433609360287839
+chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.6665441778991065
+chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,AG2 liver composite (nested CV),0.9703489212192316
+chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,AG2 liver composite (nested CV),0.46043273816608554
+chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,AG2 liver composite (nested CV),0.561879530799931
+chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,AG2 liver composite (nested CV),0.9958176844608456
+chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,AG2 liver composite (nested CV),0.6855927405781876
+chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9110995023971995
+chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9993146716379198
+chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9669173395586697
+chr14:23414002:C>G,MYH7,near_splice,PLP,1,AG2 liver composite (nested CV),0.7320866054816751
+chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9430170428031989
+chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9683298774302264
+chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.7205527158495033
+chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,AG2 liver composite (nested CV),0.17031795866102778
+chr12:32796105:T>G,PKP2,near_splice,PLP,1,AG2 liver composite (nested CV),0.620395431976296
+chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.7737358410606043
+chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.07741602101750811
+chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.6175662440982091
+chr6:42704362:T>A,PRPH2,near_splice,PLP,1,AG2 liver composite (nested CV),0.9904841481750319
+chr6:42698511:G>C,PRPH2,near_splice,PLP,1,AG2 liver composite (nested CV),0.9864814731700522
+chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.8352256063938723
+chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.9559538859671604
+chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.5839478578572498
+chr3:38608217:G>C,SCN5A,near_splice,PLP,1,AG2 liver composite (nested CV),0.9986643718616651
+chr3:38554274:C>T,SCN5A,near_splice,PLP,1,AG2 liver composite (nested CV),0.7994705017780052
+chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.6423053418205041
+chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.658479923038278
+chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,AG2 liver composite (nested CV),0.4647168847373383
+chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,AG2 liver composite (nested CV),0.9957870142168052
+chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,AG2 liver composite (nested CV),0.6364929313456068
+chr1:215879104:A>G,USH2A,near_splice,PLP,1,AG2 liver composite (nested CV),0.7641276400786039
+chr1:215675619:A>T,USH2A,near_splice,PLP,1,AG2 liver composite (nested CV),0.9789074170418102
+chr1:215867179:T>C,USH2A,near_splice,PLP,1,AG2 liver composite (nested CV),0.9059083395888139
+chr12:88141308:C>T,CEP290,utr,BLB_rare,0,AG2 liver composite (nested CV),0.39096297704281024
+chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.0399518442836021
+chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.047731004219079075
+chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.15001234374316053
+chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.34459218139927406
+chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.09866154937339768
+chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.1536350101438033
+chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.14437552069875537
+chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.15128926446346389
+chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.06174720933633387
+chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.18508800146306806
+chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.34522623781583334
+chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.04936081882480192
+chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.0455530772460908
+chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.3701336643616807
+chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.04185981373343547
+chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.14479525688375072
+chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.04960743091105499
+chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.052621966028512046
+chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.3566844629349263
+chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.054298685229362056
+chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.14599142798757897
+chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.0649249441505343
+chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,AG2 liver composite (nested CV),0.0415799598090844
+chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,AG2 liver composite (nested CV),0.1595356804327058
+chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,AG2 liver composite (nested CV),0.27038237805537485
+chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,AG2 liver composite (nested CV),0.09018156936399208
+chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,AG2 liver composite (nested CV),0.3482323098834789
+chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,AG2 liver composite (nested CV),0.16701417257789122
+chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,AG2 liver composite (nested CV),0.34382885528942647
+chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.27126413681582556
+chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.27087441291919273
+chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,AG2 liver composite (nested CV),0.3336176453593284
+chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.23538895739161483
+chr1:156114891:C>T,LMNA,utr,BLB_rare,0,AG2 liver composite (nested CV),0.07360464281383933
+chr14:23435633:G>A,MYH7,utr,BLB_rare,0,AG2 liver composite (nested CV),0.3433277034542714
+chr12:88141316:C>T,CEP290,utr,BLB_rare,0,AG2 liver composite (nested CV),0.07130229125637219
+chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,AG2 liver composite (nested CV),0.05061557164000613
+chr1:156114772:C>A,LMNA,utr,BLB_rare,0,AG2 liver composite (nested CV),0.14431566945781343
+chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,AG2 liver composite (nested CV),0.7219845197650367
+chr14:23434209:G>A,MYH7,utr,BLB_rare,0,AG2 liver composite (nested CV),0.2006976140148928
+chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,AG2 liver composite (nested CV),0.14549904289502827
+chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,AG2 liver composite (nested CV),0.1438031257864341
+chr12:32896763:T>G,PKP2,utr,BLB_rare,0,AG2 liver composite (nested CV),0.03597104925684995
+chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,AG2 liver composite (nested CV),0.9171246218133717
+chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,AG2 liver composite (nested CV),0.0762195445022132
+chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,AG2 liver composite (nested CV),0.33909588997217194
+chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,AG2 liver composite (nested CV),0.653588324330307
+chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,AG2 liver composite (nested CV),0.26180797049656535
+chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,AG2 liver composite (nested CV),0.39847205913551587
+chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.6447052070058302
+chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.6461466532443231
+chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5944664164920426
+chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease-minus-liver delta (nested CV),0.44353202076998194
+chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5208950233199292
+chr1:94112968:C>T,ABCA4,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.3456802415239593
+chr1:94011395:A>G,ABCA4,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.45152128380029755
+chr1:94010795:C>T,ABCA4,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.433437294765476
+chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.7166394138662295
+chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.848978939572831
+chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.6713025430058688
+chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,AG2 disease-minus-liver delta (nested CV),0.47167922666992407
+chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,AG2 disease-minus-liver delta (nested CV),0.4404081685804107
+chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,AG2 disease-minus-liver delta (nested CV),0.46534999385601045
+chr12:88114573:A>C,CEP290,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.589863060987821
+chr12:88093980:A>C,CEP290,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.738726407096068
+chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.695557704369691
+chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.6986215104283231
+chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.6339286702657154
+chr7:150947517:G>C,KCNH2,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.585740547757708
+chr7:150951442:A>G,KCNH2,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.4540978722609342
+chr7:150948439:C>A,KCNH2,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5072021076441269
+chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.738867858319
+chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.670248016741933
+chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.7283681487117641
+chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.9619104070910399
+chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5328276166729539
+chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.7362108380968594
+chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.43128267249672986
+chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.4608844106450094
+chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.4669057457782307
+chr1:156137237:G>A,LMNA,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.417253668378935
+chr1:156134795:A>G,LMNA,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.4837318583082668
+chr1:156137651:C>G,LMNA,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.47464404607066957
+chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.8503859523369378
+chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.6040575014886653
+chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5553206936358867
+chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,AG2 disease-minus-liver delta (nested CV),0.658861724229745
+chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,AG2 disease-minus-liver delta (nested CV),0.4852170998492409
+chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5024020590116969
+chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.7805980062348782
+chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5528663053903531
+chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.567276124158243
+chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5742370706862249
+chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5151132147643374
+chr14:23414002:C>G,MYH7,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.4899569144807798
+chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5658920114342361
+chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5606572527886748
+chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5225742735902316
+chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,AG2 disease-minus-liver delta (nested CV),0.43193008674500366
+chr12:32796105:T>G,PKP2,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.51254076073505
+chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.42005863127109105
+chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.3630454245979649
+chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5652544968890577
+chr6:42704362:T>A,PRPH2,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.7426565949802018
+chr6:42698511:G>C,PRPH2,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.8296237472155584
+chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.3456638549573978
+chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.0908142091722796
+chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.3293653386403746
+chr3:38608217:G>C,SCN5A,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.3533160979606208
+chr3:38554274:C>T,SCN5A,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.37619300648691095
+chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.49235316920996264
+chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5491192633729116
+chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.474860742353553
+chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,AG2 disease-minus-liver delta (nested CV),0.7060708358201992
+chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5295598493603566
+chr1:215879104:A>G,USH2A,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5466715339870224
+chr1:215675619:A>T,USH2A,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5649271800881941
+chr1:215867179:T>C,USH2A,near_splice,PLP,1,AG2 disease-minus-liver delta (nested CV),0.5213786705104795
+chr12:88141308:C>T,CEP290,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.41731362985242126
+chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.44394852410696634
+chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.35787402133256757
+chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.44625277218881104
+chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4392559021971737
+chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.3373035788947764
+chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.43464409113617913
+chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4452268441008952
+chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4355430640095715
+chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4435931141400923
+chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4210879641716072
+chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4323196435868295
+chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.49737582827138127
+chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.35583752394023643
+chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4353287089357904
+chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4472496158472685
+chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.43267699430161716
+chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.3596766203700506
+chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4417931248215078
+chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4369325045837176
+chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.44417728332935946
+chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4303366211996558
+chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.44459067580921824
+chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.3533461914112411
+chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.43069880451062564
+chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4594988227125298
+chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.3528562377212372
+chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4307818176538042
+chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.43731829163303504
+chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4404777364996259
+chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4508047745543764
+chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4721091352406899
+chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4451990868926994
+chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.44570658605818625
+chr1:156114891:C>T,LMNA,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4534835093559191
+chr14:23435633:G>A,MYH7,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4386245035387614
+chr12:88141316:C>T,CEP290,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4399190551765113
+chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.3698706612216679
+chr1:156114772:C>A,LMNA,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4338037457989866
+chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.5342607178760049
+chr14:23434209:G>A,MYH7,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4419567092074594
+chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.44439047819838606
+chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.44337978727770677
+chr12:32896763:T>G,PKP2,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4403300229316208
+chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.6410857213402695
+chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.46011505421973153
+chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.456491383296307
+chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.36541613654705163
+chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.4602573477713446
+chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,AG2 disease-minus-liver delta (nested CV),0.44050471016932513
+chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.9999991526256173
+chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8291147807403583
+chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.6646071908307982
+chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,Combined external+Atlas+AG2,0.010179918870504023
+chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,Combined external+Atlas+AG2,0.379169972770628
+chr1:94112968:C>T,ABCA4,near_splice,PLP,1,Combined external+Atlas+AG2,0.7271146487034448
+chr1:94011395:A>G,ABCA4,near_splice,PLP,1,Combined external+Atlas+AG2,0.3938695011601623
+chr1:94010795:C>T,ABCA4,near_splice,PLP,1,Combined external+Atlas+AG2,0.4448706972556963
+chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8035888296245153
+chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7690902989119153
+chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7853670710709748
+chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,Combined external+Atlas+AG2,0.9841364141557201
+chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,Combined external+Atlas+AG2,0.3271887365250771
+chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,Combined external+Atlas+AG2,0.30166486005493176
+chr12:88114573:A>C,CEP290,near_splice,PLP,1,Combined external+Atlas+AG2,0.5798610096485952
+chr12:88093980:A>C,CEP290,near_splice,PLP,1,Combined external+Atlas+AG2,0.9999700209336441
+chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7593846013841272
+chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7575942206343635
+chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7059457753243753
+chr7:150947517:G>C,KCNH2,near_splice,PLP,1,Combined external+Atlas+AG2,0.623192188507656
+chr7:150951442:A>G,KCNH2,near_splice,PLP,1,Combined external+Atlas+AG2,0.45643703857108725
+chr7:150948439:C>A,KCNH2,near_splice,PLP,1,Combined external+Atlas+AG2,0.4035546409762367
+chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8206279640260448
+chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7808268168515711
+chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.999990416387579
+chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7894333756423788
+chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,Combined external+Atlas+AG2,0.9704075866166295
+chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,Combined external+Atlas+AG2,0.9999708251257141
+chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8822504560033261
+chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8354630731408479
+chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.9038978904000093
+chr1:156137237:G>A,LMNA,near_splice,PLP,1,Combined external+Atlas+AG2,0.7646186577061225
+chr1:156134795:A>G,LMNA,near_splice,PLP,1,Combined external+Atlas+AG2,0.7499259760660546
+chr1:156137651:C>G,LMNA,near_splice,PLP,1,Combined external+Atlas+AG2,0.6602472424055659
+chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7656459705048396
+chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.9999992855288697
+chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7273062446982962
+chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,Combined external+Atlas+AG2,0.6383570969870896
+chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,Combined external+Atlas+AG2,0.5019521782952115
+chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,Combined external+Atlas+AG2,0.8496870611539782
+chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,Combined external+Atlas+AG2,0.66793910851385
+chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,Combined external+Atlas+AG2,0.4562422528652753
+chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.9999992679608921
+chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8019075774866201
+chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7687545958548733
+chr14:23414002:C>G,MYH7,near_splice,PLP,1,Combined external+Atlas+AG2,0.9998224953577093
+chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8540481373475846
+chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8814033114610097
+chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8433348917370371
+chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,Combined external+Atlas+AG2,0.2537911962645612
+chr12:32796105:T>G,PKP2,near_splice,PLP,1,Combined external+Atlas+AG2,0.6298288823344473
+chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8392666617495168
+chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7327288844064733
+chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8157775916035939
+chr6:42704362:T>A,PRPH2,near_splice,PLP,1,Combined external+Atlas+AG2,0.7337553112392711
+chr6:42698511:G>C,PRPH2,near_splice,PLP,1,Combined external+Atlas+AG2,0.5571254823800788
+chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.811824665696963
+chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8109650282582389
+chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.8479730349908312
+chr3:38608217:G>C,SCN5A,near_splice,PLP,1,Combined external+Atlas+AG2,0.8142240081231199
+chr3:38554274:C>T,SCN5A,near_splice,PLP,1,Combined external+Atlas+AG2,0.8148537553104263
+chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.9983087087407463
+chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.7156002112317069
+chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,Combined external+Atlas+AG2,0.735179638553025
+chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,Combined external+Atlas+AG2,0.631688050809928
+chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,Combined external+Atlas+AG2,0.5959939516021961
+chr1:215879104:A>G,USH2A,near_splice,PLP,1,Combined external+Atlas+AG2,0.9822042373673652
+chr1:215675619:A>T,USH2A,near_splice,PLP,1,Combined external+Atlas+AG2,0.5003800156973245
+chr1:215867179:T>C,USH2A,near_splice,PLP,1,Combined external+Atlas+AG2,0.5389503427070073
+chr12:88141308:C>T,CEP290,utr,BLB_rare,0,Combined external+Atlas+AG2,0.32161110678362165
+chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.20824766003526865
+chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.24827867813546703
+chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.04294546589186426
+chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.22495787207751605
+chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.21112326208658308
+chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.2611042919122952
+chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.032791253873004446
+chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.22227609486062044
+chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.2899205789923232
+chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.2764016331739801
+chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.20435415370515125
+chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.31348332276483193
+chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.2810688026108319
+chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.30775227627647467
+chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.24195504118077873
+chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.2788438040637282
+chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.21469452928351107
+chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.24740826512782957
+chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.2737470511614277
+chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.2424235641399436
+chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.26706388333666187
+chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.21969852367218645
+chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,Combined external+Atlas+AG2,0.2483211506230565
+chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2,0.2528444306026949
+chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2,0.21338504352403612
+chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2,0.22922579401309012
+chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2,0.27877650246109437
+chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2,0.19400873852320305
+chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,Combined external+Atlas+AG2,0.20260133563570681
+chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.09586864501881161
+chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.010916443855809201
+chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2,0.21181712860880528
+chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.049288891181927634
+chr1:156114891:C>T,LMNA,utr,BLB_rare,0,Combined external+Atlas+AG2,0.21974696464418503
+chr14:23435633:G>A,MYH7,utr,BLB_rare,0,Combined external+Atlas+AG2,0.2944973504105065
+chr12:88141316:C>T,CEP290,utr,BLB_rare,0,Combined external+Atlas+AG2,0.26287236777916057
+chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2,0.2162365695767387
+chr1:156114772:C>A,LMNA,utr,BLB_rare,0,Combined external+Atlas+AG2,0.2783875314765676
+chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,Combined external+Atlas+AG2,0.307449359676457
+chr14:23434209:G>A,MYH7,utr,BLB_rare,0,Combined external+Atlas+AG2,0.23828218426777587
+chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,Combined external+Atlas+AG2,0.006563697114485271
+chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,Combined external+Atlas+AG2,0.11913164050098538
+chr12:32896763:T>G,PKP2,utr,BLB_rare,0,Combined external+Atlas+AG2,0.28786470850992096
+chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,Combined external+Atlas+AG2,0.9999985515275704
+chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,Combined external+Atlas+AG2,0.24792724769651123
+chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,Combined external+Atlas+AG2,0.3206287038666513
+chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,Combined external+Atlas+AG2,0.3102975677246116
+chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2,0.004164891594060418
+chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2,0.24909589565079682

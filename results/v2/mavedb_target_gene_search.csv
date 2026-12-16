@@ -1,0 +1,13 @@
+gene,n_score_sets,urns,titles,assay_keyword_flags,noncoding_splice_assay_found
+MYBPC3,0,,,none,False
+MYH7,0,,,none,False
+LMNA,9,urn:mavedb:00001333-a-5;urn:mavedb:00001333-a-6;urn:mavedb:00001333-a-3;urn:mavedb:00001333-a-1;urn:mavedb:00001333-a-2;urn:mavedb:00001333-a-4;urn:mavedb:00001243-a-1;urn:mavedb:00001237-a-2;urn:mavedb:00001237-a-1,LMNA protein abundance in hiPSCs (C-terminal antibody) | LMNA protein abundance in epicardial cells (CAGGS promoter library) | LMNA protein abundance in hiPSCs (N-terminal antibody) | LMNA protein abundance in cardiomyocytes | LMNA protein abundance in epicardial cells (UbC promoter library) | VCM fitness | LMNA Variant Imaging in U2OS Cells | VarChAMP_Imaging_Morphological_Change_May_2025 | VarChAMP_Imaging_Localization_May_2025,abundance;fitness;imaging;localization,False
+SCN5A,2,urn:mavedb:00001233-a-1;urn:mavedb:00000098-a-2,Scores from automatic patch clamping assay of SCN5A variants in HEK293T cells | SCN5A response to veratridine+brevetoxin+ouabain mixture,patch clamp,False
+KCNQ1,5,urn:mavedb:00001319-a-1;urn:mavedb:00001322-a-1;urn:mavedb:00001320-a-1;urn:mavedb:00001321-a-1;urn:mavedb:00000094-a-15,KCNQ1 function scores (WT co-expression) | KCNQ1 surface abundance scores (WT co-expression) | KCNQ1 function scores (variant-only) | KCNQ1 surface abundance scores (variant-only) | Normalized currents of 62 KCNQ1 missense SNVs in the homozygous state.,abundance,False
+KCNH2,3,urn:mavedb:00001230-a-2;urn:mavedb:00001231-a-2;urn:mavedb:00001229-a-2,Scores from arrayed automated patch clamp experiment for KCNH2 | Scores from cell surface expression deep mutational scan of KCNH2 in HEK293T cells | Scores from cell surface localization assay of KCNH2,localization;patch clamp,False
+RYR2,0,,,none,False
+PKP2,0,,,none,False
+ABCA4,0,,,none,False
+CEP290,0,,,none,False
+USH2A,0,,,none,False
+PRPH2,0,,,none,False

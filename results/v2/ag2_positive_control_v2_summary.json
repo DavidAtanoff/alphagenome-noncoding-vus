@@ -1,0 +1,259 @@
+{
+  "n_variants": 16,
+  "group_counts": {
+    "heart_specific": 8,
+    "liver_specific": 8
+  },
+  "scores_rows": 32,
+  "score_errors": 0,
+  "standard_scoring": {
+    "heart_specific": {
+      "n": 8,
+      "splice_max_abs": {
+        "disease_median": null,
+        "hepatocyte_median": null,
+        "paired_disease_minus_hepatocyte": {
+          "n": 0,
+          "median_difference": null,
+          "p_two_sided": null
+        },
+        "n_disease_gt_hepatocyte": 0,
+        "paired_z_disease_minus_hepatocyte": {
+          "n": 0,
+          "median_difference": null,
+          "p_two_sided": null
+        }
+      },
+      "any_track_max_abs": {
+        "disease_median": 2131.743408203125,
+        "hepatocyte_median": 1851.2325439453125,
+        "paired_disease_minus_hepatocyte": {
+          "n": 8,
+          "median_difference": 169.8526611328125,
+          "mean_difference": 169.19676208496094,
+          "n_gt_zero": 4,
+          "n_lt_zero": 4,
+          "p_two_sided": 0.546875
+        },
+        "n_disease_gt_hepatocyte": 4,
+        "paired_z_disease_minus_hepatocyte": {
+          "n": 8,
+          "median_difference": 0.02977504986853935,
+          "mean_difference": -0.04926106322702522,
+          "n_gt_zero": 5,
+          "n_lt_zero": 3,
+          "p_two_sided": 0.7421875
+        }
+      },
+      "splice_junction_abs": {
+        "disease_median": null,
+        "hepatocyte_median": null,
+        "paired_disease_minus_hepatocyte": {
+          "n": 0,
+          "median_difference": null,
+          "p_two_sided": null
+        },
+        "n_disease_gt_hepatocyte": 0,
+        "paired_z_disease_minus_hepatocyte": {
+          "n": 0,
+          "median_difference": null,
+          "p_two_sided": null
+        }
+      },
+      "rna_lfc_abs": {
+        "disease_median": 0.0009187459945678,
+        "hepatocyte_median": 0.0017976760864257002,
+        "paired_disease_minus_hepatocyte": {
+          "n": 2,
+          "median_difference": -0.0008789300918579001,
+          "mean_difference": -0.0008789300918579001,
+          "n_gt_zero": 0,
+          "n_lt_zero": 2,
+          "p_two_sided": 0.5
+        },
+        "n_disease_gt_hepatocyte": 0,
+        "paired_z_disease_minus_hepatocyte": {
+          "n": 2,
+          "median_difference": -0.891654839107312,
+          "mean_difference": -0.891654839107312,
+          "n_gt_zero": 0,
+          "n_lt_zero": 2,
+          "p_two_sided": 0.5
+        }
+      }
+    },
+    "liver_specific": {
+      "n": 8,
+      "splice_max_abs": {
+        "disease_median": null,
+        "hepatocyte_median": null,
+        "paired_disease_minus_hepatocyte": {
+          "n": 0,
+          "median_difference": null,
+          "p_two_sided": null
+        },
+        "n_disease_gt_hepatocyte": 0,
+        "paired_z_disease_minus_hepatocyte": {
+          "n": 0,
+          "median_difference": null,
+          "p_two_sided": null
+        }
+      },
+      "any_track_max_abs": {
+        "disease_median": 2678.544189453125,
+        "hepatocyte_median": 1987.1644287109375,
+        "paired_disease_minus_hepatocyte": {
+          "n": 8,
+          "median_difference": 691.3797607421875,
+          "mean_difference": 2098.2740783691406,
+          "n_gt_zero": 8,
+          "n_lt_zero": 0,
+          "p_two_sided": 0.0078125
+        },
+        "n_disease_gt_hepatocyte": 8,
+        "paired_z_disease_minus_hepatocyte": {
+          "n": 8,
+          "median_difference": 0.09829607402633189,
+          "mean_difference": 0.04926106322702523,
+          "n_gt_zero": 7,
+          "n_lt_zero": 1,
+          "p_two_sided": 0.1953125
+        }
+      },
+      "splice_junction_abs": {
+        "disease_median": null,
+        "hepatocyte_median": null,
+        "paired_disease_minus_hepatocyte": {
+          "n": 0,
+          "median_difference": null,
+          "p_two_sided": null
+        },
+        "n_disease_gt_hepatocyte": 0,
+        "paired_z_disease_minus_hepatocyte": {
+          "n": 0,
+          "median_difference": null,
+          "p_two_sided": null
+        }
+      },
+      "rna_lfc_abs": {
+        "disease_median": 0.0032399892807006498,
+        "hepatocyte_median": 0.0020939111709594,
+        "paired_disease_minus_hepatocyte": {
+          "n": 8,
+          "median_difference": 0.0004706382751465,
+          "mean_difference": 0.000737100839614875,
+          "n_gt_zero": 6,
+          "n_lt_zero": 2,
+          "p_two_sided": 0.3125
+        },
+        "n_disease_gt_hepatocyte": 6,
+        "paired_z_disease_minus_hepatocyte": {
+          "n": 8,
+          "median_difference": 0.02188992485271644,
+          "mean_difference": 0.22291370977682856,
+          "n_gt_zero": 4,
+          "n_lt_zero": 4,
+          "p_two_sided": 0.84375
+        }
+      }
+    }
+  },
+  "directional_accuracy": {
+    "splice_max_abs": {
+      "n_heart": 8,
+      "n_liver": 8,
+      "heart_disease_gt_hepatocyte": 0,
+      "liver_disease_lt_hepatocyte": 0,
+      "directional_accuracy": 0.0,
+      "median_delta_heart": null,
+      "median_delta_liver": null,
+      "z_directional_accuracy": 0.0,
+      "z_median_delta_heart": null,
+      "z_median_delta_liver": null
+    },
+    "any_track_max_abs": {
+      "n_heart": 8,
+      "n_liver": 8,
+      "heart_disease_gt_hepatocyte": 4,
+      "liver_disease_lt_hepatocyte": 0,
+      "directional_accuracy": 0.25,
+      "median_delta_heart": 169.8526611328125,
+      "median_delta_liver": 691.3797607421875,
+      "z_directional_accuracy": 0.375,
+      "z_median_delta_heart": 0.02977504986853935,
+      "z_median_delta_liver": 0.09829607402633189
+    },
+    "splice_junction_abs": {
+      "n_heart": 8,
+      "n_liver": 8,
+      "heart_disease_gt_hepatocyte": 0,
+      "liver_disease_lt_hepatocyte": 0,
+      "directional_accuracy": 0.0,
+      "median_delta_heart": null,
+      "median_delta_liver": null,
+      "z_directional_accuracy": 0.0,
+      "z_median_delta_heart": null,
+      "z_median_delta_liver": null
+    },
+    "rna_lfc_abs": {
+      "n_heart": 8,
+      "n_liver": 8,
+      "heart_disease_gt_hepatocyte": 0,
+      "liver_disease_lt_hepatocyte": 2,
+      "directional_accuracy": 0.125,
+      "median_delta_heart": -0.0008789300918579001,
+      "median_delta_liver": 0.0004706382751465,
+      "z_directional_accuracy": 0.25,
+      "z_median_delta_heart": -0.891654839107312,
+      "z_median_delta_liver": 0.02188992485271644
+    }
+  },
+  "cell_conditioning": {
+    "n_rows": 32,
+    "n_errors": 0,
+    "n_target_rows_present": 20,
+    "conditions": {
+      "heart_cardiomyocyte": 16,
+      "retina_photoreceptor": 16
+    },
+    "by_group_condition": [
+      {
+        "positive_control_group": "heart_specific",
+        "condition": "heart_cardiomyocyte",
+        "n": 8,
+        "n_target_present": 2,
+        "median_target_max_abs_lfc": 0.0022924765944480497
+      },
+      {
+        "positive_control_group": "heart_specific",
+        "condition": "retina_photoreceptor",
+        "n": 8,
+        "n_target_present": 2,
+        "median_target_max_abs_lfc": 0.00410056114196775
+      },
+      {
+        "positive_control_group": "liver_specific",
+        "condition": "heart_cardiomyocyte",
+        "n": 8,
+        "n_target_present": 8,
+        "median_target_max_abs_lfc": 0.0011295080184935999
+      },
+      {
+        "positive_control_group": "liver_specific",
+        "condition": "retina_photoreceptor",
+        "n": 8,
+        "n_target_present": 8,
+        "median_target_max_abs_lfc": 0.001552939414978
+      }
+    ]
+  },
+  "source": "GTEx v10 singleTissueEqtl significant associations; real variant IDs parsed from variantId",
+  "notes": [
+    "Positive controls are GTEx v10 tissue-specific eQTL SNVs selected from genes with available GTEx v10 single-tissue eQTL results; selection is based on target-tissue effect size and cross-tissue specificity.",
+    "AG2 was scored in heart regular cardiac myocyte (disease condition; all controls forced to domain1) and hepatocyte control. Heart-specific eQTLs should show a larger AG2 effect in heart than hepatocyte; liver-specific eQTLs should show the reverse.",
+    "Cell conditioning uses SC_GENE_EXPRESSION_DENOISED with prepared heart cardiomyocyte and retina photoreceptor references; no hepatocyte cell-conditioned reference was available, and many positive-control genes may not be expressed in heart/retina references.",
+    "For these selected non-coding eQTL SNVs, target-gene splice scorers were absent/NaN in AG2 summaries, so splice_max_abs is not evaluable; any_track_max_abs is dominated by chromatin/contact magnitudes and is not a clean regulatory effect size.",
+    "These are computational positive controls, not experimental validation of candidate VUS."
+  ],
+  "timestamp": "2026-12-16T19:10:33Z"
+}

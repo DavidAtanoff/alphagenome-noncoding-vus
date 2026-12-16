@@ -1,6 +1,7 @@
-# Runtime caches and outputs created by the pipeline
+# Runtime caches and v1 runtime outputs (v2 summary results under results/v2 are tracked)
 cache/
-results/
+results/*
+!results/v2/
 *.log
 *.tmp
 

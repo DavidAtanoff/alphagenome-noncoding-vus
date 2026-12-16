@@ -1,0 +1,443 @@
+{
+  "genes": [
+    "MYBPC3",
+    "MYH7",
+    "LMNA",
+    "SCN5A",
+    "KCNQ1",
+    "KCNH2",
+    "RYR2",
+    "PKP2",
+    "ABCA4",
+    "CEP290",
+    "USH2A",
+    "PRPH2"
+  ],
+  "n_query_types": 4,
+  "n_queries": 48,
+  "n_unique_gene_pmid_hits": 252,
+  "n_pubmed_queries_with_hits": 46,
+  "hits_by_query_type": {
+    "deep_intronic": 73,
+    "minigene": 68,
+    "rna_seq_splicing": 47,
+    "mpra_reporter": 40,
+    "deep_intronic;minigene": 14,
+    "deep_intronic;minigene;mpra_reporter": 4,
+    "minigene;mpra_reporter": 3,
+    "minigene;rna_seq_splicing": 2,
+    "deep_intronic;rna_seq_splicing": 1
+  },
+  "hits_by_gene": {
+    "LMNA": 40,
+    "ABCA4": 33,
+    "MYBPC3": 27,
+    "USH2A": 25,
+    "CEP290": 23,
+    "KCNQ1": 23,
+    "RYR2": 19,
+    "SCN5A": 18,
+    "KCNH2": 16,
+    "MYH7": 14,
+    "PKP2": 8,
+    "PRPH2": 6
+  },
+  "mavedb_existing_search": {
+    "file_exists": true,
+    "n_rows": 12,
+    "noncoding_splice_or_minigene_sets": 0
+  },
+  "timestamp": "2026-12-16T17:48:10Z",
+  "notes": [
+    "PubMed searches are literature discovery, not a systematic functional-data repository.",
+    "Query counts reflect PubMed indexing, not independent functional assays.",
+    "No large noncoding MPRA/minigene dataset was identified by the pre-existing MaveDB target-gene search; protein-level score sets are not noncoding splice assays.",
+    "PubMed hits are retained as links for manual review and are not used as labels."
+  ],
+  "pubmed_query_counts": [
+    {
+      "gene": "MYBPC3",
+      "query_type": "minigene",
+      "query": "MYBPC3[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 13,
+      "n_returned": 13,
+      "error": ""
+    },
+    {
+      "gene": "MYBPC3",
+      "query_type": "mpra_reporter",
+      "query": "MYBPC3[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 4,
+      "n_returned": 4,
+      "error": ""
+    },
+    {
+      "gene": "MYBPC3",
+      "query_type": "deep_intronic",
+      "query": "MYBPC3[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 9,
+      "n_returned": 9,
+      "error": ""
+    },
+    {
+      "gene": "MYBPC3",
+      "query_type": "rna_seq_splicing",
+      "query": "MYBPC3[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 9,
+      "n_returned": 9,
+      "error": ""
+    },
+    {
+      "gene": "MYH7",
+      "query_type": "minigene",
+      "query": "MYH7[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 2,
+      "n_returned": 2,
+      "error": ""
+    },
+    {
+      "gene": "MYH7",
+      "query_type": "mpra_reporter",
+      "query": "MYH7[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 7,
+      "n_returned": 7,
+      "error": ""
+    },
+    {
+      "gene": "MYH7",
+      "query_type": "deep_intronic",
+      "query": "MYH7[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 3,
+      "n_returned": 3,
+      "error": ""
+    },
+    {
+      "gene": "MYH7",
+      "query_type": "rna_seq_splicing",
+      "query": "MYH7[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 2,
+      "n_returned": 2,
+      "error": ""
+    },
+    {
+      "gene": "LMNA",
+      "query_type": "minigene",
+      "query": "LMNA[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 9,
+      "n_returned": 9,
+      "error": ""
+    },
+    {
+      "gene": "LMNA",
+      "query_type": "mpra_reporter",
+      "query": "LMNA[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 5,
+      "n_returned": 5,
+      "error": ""
+    },
+    {
+      "gene": "LMNA",
+      "query_type": "deep_intronic",
+      "query": "LMNA[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 46,
+      "n_returned": 15,
+      "error": ""
+    },
+    {
+      "gene": "LMNA",
+      "query_type": "rna_seq_splicing",
+      "query": "LMNA[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 16,
+      "n_returned": 15,
+      "error": ""
+    },
+    {
+      "gene": "SCN5A",
+      "query_type": "minigene",
+      "query": "SCN5A[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 10,
+      "n_returned": 10,
+      "error": ""
+    },
+    {
+      "gene": "SCN5A",
+      "query_type": "mpra_reporter",
+      "query": "SCN5A[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 3,
+      "n_returned": 3,
+      "error": ""
+    },
+    {
+      "gene": "SCN5A",
+      "query_type": "deep_intronic",
+      "query": "SCN5A[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 5,
+      "n_returned": 5,
+      "error": ""
+    },
+    {
+      "gene": "SCN5A",
+      "query_type": "rna_seq_splicing",
+      "query": "SCN5A[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 3,
+      "n_returned": 3,
+      "error": ""
+    },
+    {
+      "gene": "KCNQ1",
+      "query_type": "minigene",
+      "query": "KCNQ1[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 3,
+      "n_returned": 3,
+      "error": ""
+    },
+    {
+      "gene": "KCNQ1",
+      "query_type": "mpra_reporter",
+      "query": "KCNQ1[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 26,
+      "n_returned": 15,
+      "error": ""
+    },
+    {
+      "gene": "KCNQ1",
+      "query_type": "deep_intronic",
+      "query": "KCNQ1[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 4,
+      "n_returned": 4,
+      "error": ""
+    },
+    {
+      "gene": "KCNQ1",
+      "query_type": "rna_seq_splicing",
+      "query": "KCNQ1[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 2,
+      "n_returned": 2,
+      "error": ""
+    },
+    {
+      "gene": "KCNH2",
+      "query_type": "minigene",
+      "query": "KCNH2[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 10,
+      "n_returned": 10,
+      "error": ""
+    },
+    {
+      "gene": "KCNH2",
+      "query_type": "mpra_reporter",
+      "query": "KCNH2[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 2,
+      "n_returned": 2,
+      "error": ""
+    },
+    {
+      "gene": "KCNH2",
+      "query_type": "deep_intronic",
+      "query": "KCNH2[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 3,
+      "n_returned": 3,
+      "error": ""
+    },
+    {
+      "gene": "KCNH2",
+      "query_type": "rna_seq_splicing",
+      "query": "KCNH2[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 3,
+      "n_returned": 3,
+      "error": ""
+    },
+    {
+      "gene": "RYR2",
+      "query_type": "minigene",
+      "query": "RYR2[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 3,
+      "n_returned": 3,
+      "error": ""
+    },
+    {
+      "gene": "RYR2",
+      "query_type": "mpra_reporter",
+      "query": "RYR2[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 6,
+      "n_returned": 6,
+      "error": ""
+    },
+    {
+      "gene": "RYR2",
+      "query_type": "deep_intronic",
+      "query": "RYR2[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 3,
+      "n_returned": 3,
+      "error": ""
+    },
+    {
+      "gene": "RYR2",
+      "query_type": "rna_seq_splicing",
+      "query": "RYR2[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 7,
+      "n_returned": 7,
+      "error": ""
+    },
+    {
+      "gene": "PKP2",
+      "query_type": "minigene",
+      "query": "PKP2[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 1,
+      "n_returned": 1,
+      "error": ""
+    },
+    {
+      "gene": "PKP2",
+      "query_type": "mpra_reporter",
+      "query": "PKP2[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 2,
+      "n_returned": 2,
+      "error": ""
+    },
+    {
+      "gene": "PKP2",
+      "query_type": "deep_intronic",
+      "query": "PKP2[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 4,
+      "n_returned": 4,
+      "error": ""
+    },
+    {
+      "gene": "PKP2",
+      "query_type": "rna_seq_splicing",
+      "query": "PKP2[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 1,
+      "n_returned": 1,
+      "error": ""
+    },
+    {
+      "gene": "ABCA4",
+      "query_type": "minigene",
+      "query": "ABCA4[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 22,
+      "n_returned": 15,
+      "error": ""
+    },
+    {
+      "gene": "ABCA4",
+      "query_type": "mpra_reporter",
+      "query": "ABCA4[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 2,
+      "n_returned": 2,
+      "error": ""
+    },
+    {
+      "gene": "ABCA4",
+      "query_type": "deep_intronic",
+      "query": "ABCA4[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 53,
+      "n_returned": 15,
+      "error": ""
+    },
+    {
+      "gene": "ABCA4",
+      "query_type": "rna_seq_splicing",
+      "query": "ABCA4[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 3,
+      "n_returned": 3,
+      "error": ""
+    },
+    {
+      "gene": "CEP290",
+      "query_type": "minigene",
+      "query": "CEP290[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 6,
+      "n_returned": 6,
+      "error": ""
+    },
+    {
+      "gene": "CEP290",
+      "query_type": "mpra_reporter",
+      "query": "CEP290[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 0,
+      "n_returned": 0,
+      "error": ""
+    },
+    {
+      "gene": "CEP290",
+      "query_type": "deep_intronic",
+      "query": "CEP290[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 29,
+      "n_returned": 15,
+      "error": ""
+    },
+    {
+      "gene": "CEP290",
+      "query_type": "rna_seq_splicing",
+      "query": "CEP290[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 3,
+      "n_returned": 3,
+      "error": ""
+    },
+    {
+      "gene": "USH2A",
+      "query_type": "minigene",
+      "query": "USH2A[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 21,
+      "n_returned": 15,
+      "error": ""
+    },
+    {
+      "gene": "USH2A",
+      "query_type": "mpra_reporter",
+      "query": "USH2A[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 1,
+      "n_returned": 1,
+      "error": ""
+    },
+    {
+      "gene": "USH2A",
+      "query_type": "deep_intronic",
+      "query": "USH2A[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 22,
+      "n_returned": 15,
+      "error": ""
+    },
+    {
+      "gene": "USH2A",
+      "query_type": "rna_seq_splicing",
+      "query": "USH2A[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 1,
+      "n_returned": 1,
+      "error": ""
+    },
+    {
+      "gene": "PRPH2",
+      "query_type": "minigene",
+      "query": "PRPH2[gene] AND (minigene OR \"minigene splicing\" OR \"splicing assay\")",
+      "n_hits": 4,
+      "n_returned": 4,
+      "error": ""
+    },
+    {
+      "gene": "PRPH2",
+      "query_type": "mpra_reporter",
+      "query": "PRPH2[gene] AND (\"massively parallel reporter\" OR MPRA OR \"saturation genome editing\" OR \"splicing reporter\" OR \"reporter assay\")",
+      "n_hits": 0,
+      "n_returned": 0,
+      "error": ""
+    },
+    {
+      "gene": "PRPH2",
+      "query_type": "deep_intronic",
+      "query": "PRPH2[gene] AND (\"deep intronic\" OR \"deep-intronic\" OR \"cryptic splice\" OR \"pseudoexon\" OR \"pseudo-exon\")",
+      "n_hits": 1,
+      "n_returned": 1,
+      "error": ""
+    },
+    {
+      "gene": "PRPH2",
+      "query_type": "rna_seq_splicing",
+      "query": "PRPH2[gene] AND (\"RNA-seq\" OR \"RNA sequencing\") AND splicing",
+      "n_hits": 1,
+      "n_returned": 1,
+      "error": ""
+    }
+  ]
+}

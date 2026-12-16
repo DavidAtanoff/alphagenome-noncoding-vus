@@ -1,0 +1,15 @@
+{
+  "n_existing": 78,
+  "n_new_random_blb": 600,
+  "n_combined": 678,
+  "n_errors": 0,
+  "class_counts": {
+    "BLB": 639,
+    "PLP": 39
+  },
+  "selection_counts": {
+    "random_BLB_expansion": 600,
+    "matched_78_cohort": 78
+  },
+  "timestamp": "2026-12-16T21:53:57Z"
+}

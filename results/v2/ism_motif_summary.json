@@ -1,0 +1,21 @@
+{
+  "n_candidates": 33,
+  "n_sequence_ok": 33,
+  "n_ref_matches_genome": 33,
+  "n_motifs_both_strands": 1758,
+  "n_unique_motif_ids": 879,
+  "flank_bp": 30,
+  "local_ism_flank_bp": 10,
+  "database": "JASPAR 2024 CORE vertebrates non-redundant PFMs",
+  "ppm_pseudocount_probability": 0.05,
+  "background": "uniform 0.25",
+  "relative_score_hit_threshold": 0.8,
+  "n_top_delta_at_pseudocount_cap": 31,
+  "n_local_ism_at_pseudocount_cap": 33,
+  "notes": [
+    "Sequence-level PWM in-silico mutagenesis, not AlphaGenome ISM and not experimental binding data.",
+    "Delta bits are alt minus ref log-odds motif score for the strongest overlapping window.",
+    "Many top deltas hit the pseudocount cap (~4.392 bits); treat motif rankings as exploratory, not quantitative affinity estimates.",
+    "Motif affinity changes do not establish splicing or regulatory causality."
+  ]
+}

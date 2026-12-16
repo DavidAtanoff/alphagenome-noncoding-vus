@@ -1,0 +1,25 @@
+{
+  "n_candidates": 4,
+  "n_plp": 3,
+  "n_blb": 1,
+  "window_half_bp": 10,
+  "window_bp": 21,
+  "n_summary_rows": 16,
+  "n_error_rows": 0,
+  "n_wider_variant_rows": 504,
+  "n_cell_variant_rows": 504,
+  "conditions": [
+    "CL:0000182",
+    "UBERON:0000948_CL:0002098",
+    "UBERON:0000966",
+    "heart_cardiomyocyte",
+    "retina_photoreceptor"
+  ],
+  "timestamp": "2026-12-16T18:17:34Z",
+  "notes": [
+    "21 bp windows centered on top-priority deep-intronic P/LP variants plus a matched rare B/LB control.",
+    "Wider splicing ISM uses disease (heart/retina) and hepatocyte conditions with SPLICE_SITE_USAGE, SPLICE_JUNCTIONS, RNA_SEQ.",
+    "Cell-conditioned ISM uses SC_GENE_EXPRESSION_DENOISED with heart cardiomyocyte and retina photoreceptor references; this is exploratory and not experimental validation.",
+    "External SpliceAI, Pangolin, and Atlas values are included side by side for the selected candidates."
+  ]
+}

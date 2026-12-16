@@ -1,0 +1,837 @@
+variant_key,variant_id_vcf,gene,class_group,cohort_role,y,model,prob
+1_94051699_C_T,chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,AG2 disease composite (full209),0.9991018905269993
+1_94042759_A_T,chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,AG2 disease composite (full209),0.9999187380891218
+1_94030527_C_G,chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,AG2 disease composite (full209),0.9987641216682362
+1_94040128_C_T,chr1:94040128:C>T,ABCA4,canonical_splice,PLP,1,AG2 disease composite (full209),0.997938322442644
+1_94062576_C_T,chr1:94062576:C>T,ABCA4,canonical_splice,PLP,1,AG2 disease composite (full209),0.9996247980191507
+1_94030953_C_T,chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease composite (full209),0.04952005849770919
+1_94018445_C_T,chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease composite (full209),0.9376534091919149
+1_94030367_C_T,chr1:94030367:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease composite (full209),0.9726530882366127
+1_94027444_C_T,chr1:94027444:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease composite (full209),0.3430834964977887
+1_94061378_T_C,chr1:94061378:T>C,ABCA4,deep_intronic,PLP,1,AG2 disease composite (full209),0.9996387226022266
+1_94112968_C_T,chr1:94112968:C>T,ABCA4,near_splice,PLP,1,AG2 disease composite (full209),0.9886165298421495
+1_94011395_A_G,chr1:94011395:A>G,ABCA4,near_splice,PLP,1,AG2 disease composite (full209),0.5722355376852363
+1_94010795_C_T,chr1:94010795:C>T,ABCA4,near_splice,PLP,1,AG2 disease composite (full209),0.990741621438381
+1_94080727_A_G,chr1:94080727:A>G,ABCA4,near_splice,PLP,1,AG2 disease composite (full209),0.6443177818780005
+1_94008230_C_T,chr1:94008230:C>T,ABCA4,near_splice,PLP,1,AG2 disease composite (full209),0.9998275891361624
+12_88084854_T_C,chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,AG2 disease composite (full209),0.9999630681513767
+12_88125244_A_G,chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,AG2 disease composite (full209),0.9995408918353548
+12_88139144_C_A,chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,AG2 disease composite (full209),0.9999780055318266
+12_88125245_C_T,chr12:88125245:C>T,CEP290,canonical_splice,PLP,1,AG2 disease composite (full209),0.999749699607483
+12_88071292_A_C,chr12:88071292:A>C,CEP290,canonical_splice,PLP,1,AG2 disease composite (full209),0.9992060693025675
+12_88103668_A_C,chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,AG2 disease composite (full209),0.2652209843188735
+12_88101183_T_C,chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,AG2 disease composite (full209),0.13527505936258513
+12_88119155_G_A,chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,AG2 disease composite (full209),0.45951754220386826
+12_88114573_A_C,chr12:88114573:A>C,CEP290,near_splice,PLP,1,AG2 disease composite (full209),0.9965894945650352
+12_88093980_A_C,chr12:88093980:A>C,CEP290,near_splice,PLP,1,AG2 disease composite (full209),0.9998605007608585
+12_88068657_A_T,chr12:88068657:A>T,CEP290,near_splice,PLP,1,AG2 disease composite (full209),0.9997753640508995
+12_88139142_T_C,chr12:88139142:T>C,CEP290,near_splice,PLP,1,AG2 disease composite (full209),0.999274427670681
+12_88114416_T_A,chr12:88114416:T>A,CEP290,near_splice,PLP,1,AG2 disease composite (full209),0.9988006820700753
+7_150959571_C_T,chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9929835008912419
+7_150951447_C_T,chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9755392816612262
+7_150948855_C_T,chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9096927208955675
+7_150974942_C_T,chr7:150974942:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease composite (full209),0.8058212264005375
+7_150958504_T_G,chr7:150958504:T>G,KCNH2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9712127025791067
+7_150947517_G_C,chr7:150947517:G>C,KCNH2,near_splice,PLP,1,AG2 disease composite (full209),0.6454906255162054
+7_150951442_A_G,chr7:150951442:A>G,KCNH2,near_splice,PLP,1,AG2 disease composite (full209),0.24038450263492334
+7_150948439_C_A,chr7:150948439:C>A,KCNH2,near_splice,PLP,1,AG2 disease composite (full209),0.6907471631806414
+11_2777975_G_A,chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,AG2 disease composite (full209),0.98316909838153
+11_2776985_G_T,chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,AG2 disease composite (full209),0.9978068177827586
+11_2528019_G_A,chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,AG2 disease composite (full209),0.9222934605025308
+11_2777975_G_C,chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,AG2 disease composite (full209),0.9950525279504264
+11_2571324_G_C,chr11:2571324:G>C,KCNQ1,canonical_splice,PLP,1,AG2 disease composite (full209),0.7826611014935627
+11_2528023_G_A,chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,AG2 disease composite (full209),0.7912714171940268
+11_2583550_G_A,chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,AG2 disease composite (full209),0.9546529538962215
+11_2527923_T_A,chr11:2527923:T>A,KCNQ1,near_splice,PLP,1,AG2 disease composite (full209),0.8114519645768076
+11_2583550_G_T,chr11:2583550:G>T,KCNQ1,near_splice,PLP,1,AG2 disease composite (full209),0.9352832731229104
+11_2528023_G_C,chr11:2528023:G>C,KCNQ1,near_splice,PLP,1,AG2 disease composite (full209),0.7561276672849996
+1_156134529_G_A,chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,AG2 disease composite (full209),0.9874946239813834
+1_156136123_T_A,chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,AG2 disease composite (full209),0.9893261826147028
+1_156115275_G_A,chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,AG2 disease composite (full209),0.9996432991853065
+1_156134977_T_C,chr1:156134977:T>C,LMNA,canonical_splice,PLP,1,AG2 disease composite (full209),0.9997310024859406
+1_156137234_T_C,chr1:156137234:T>C,LMNA,canonical_splice,PLP,1,AG2 disease composite (full209),0.9935803998637065
+1_156137237_G_A,chr1:156137237:G>A,LMNA,near_splice,PLP,1,AG2 disease composite (full209),0.9999981130976329
+1_156134795_A_G,chr1:156134795:A>G,LMNA,near_splice,PLP,1,AG2 disease composite (full209),0.9780109383979068
+1_156137651_C_G,chr1:156137651:C>G,LMNA,near_splice,PLP,1,AG2 disease composite (full209),0.9998704222217177
+1_156137642_T_G,chr1:156137642:T>G,LMNA,near_splice,PLP,1,AG2 disease composite (full209),0.9936252934222825
+1_156137237_G_C,chr1:156137237:G>C,LMNA,near_splice,PLP,1,AG2 disease composite (full209),0.9999897518127774
+11_47332975_T_C,chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,AG2 disease composite (full209),0.9004683754125083
+11_47339792_T_C,chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,AG2 disease composite (full209),0.9924592190699476
+11_47332974_C_T,chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,AG2 disease composite (full209),0.8814713390184332
+11_47349924_T_C,chr11:47349924:T>C,MYBPC3,canonical_splice,PLP,1,AG2 disease composite (full209),0.9621991861497807
+11_47346206_C_A,chr11:47346206:C>A,MYBPC3,canonical_splice,PLP,1,AG2 disease composite (full209),0.9907433830756027
+11_47343314_C_T,chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,AG2 disease composite (full209),0.9011020705279129
+11_47345754_G_A,chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,AG2 disease composite (full209),0.5284719545488606
+11_47343342_C_T,chr11:47343342:C>T,MYBPC3,deep_intronic,PLP,1,AG2 disease composite (full209),0.2173786865323226
+11_47340403_G_A,chr11:47340403:G>A,MYBPC3,deep_intronic,PLP,1,AG2 disease composite (full209),0.9982252315444136
+11_47338293_C_T,chr11:47338293:C>T,MYBPC3,deep_intronic,PLP,1,AG2 disease composite (full209),0.12850301859595523
+11_47346378_C_T,chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,AG2 disease composite (full209),0.1673952096825376
+11_47333552_C_T,chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,AG2 disease composite (full209),0.9910669735553199
+11_47347854_C_A,chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,AG2 disease composite (full209),0.9291777534399425
+11_47350009_C_G,chr11:47350009:C>G,MYBPC3,near_splice,PLP,1,AG2 disease composite (full209),0.8830689932849429
+11_47333189_C_G,chr11:47333189:C>G,MYBPC3,near_splice,PLP,1,AG2 disease composite (full209),0.968690561574715
+14_23414006_C_G,chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,AG2 disease composite (full209),0.9955092008268529
+14_23418408_T_G,chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,AG2 disease composite (full209),0.9976745784224446
+14_23431584_C_T,chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,AG2 disease composite (full209),0.9955160005596972
+14_23431584_C_A,chr14:23431584:C>A,MYH7,canonical_splice,PLP,1,AG2 disease composite (full209),0.9806619086608845
+14_23431584_C_G,chr14:23431584:C>G,MYH7,canonical_splice,PLP,1,AG2 disease composite (full209),0.9885260618747322
+14_23414002_C_G,chr14:23414002:C>G,MYH7,near_splice,PLP,1,AG2 disease composite (full209),0.8965568298003036
+12_32824163_C_G,chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,AG2 disease composite (full209),0.7427720468968835
+12_32802402_C_T,chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9986312810499328
+12_32869064_T_C,chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9884087547049065
+12_32824164_T_C,chr12:32824164:T>C,PKP2,canonical_splice,PLP,1,AG2 disease composite (full209),0.8944493271144214
+12_32877845_C_T,chr12:32877845:C>T,PKP2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9957225887176594
+12_32843197_G_A,chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,AG2 disease composite (full209),0.1542426195869017
+12_32796105_T_G,chr12:32796105:T>G,PKP2,near_splice,PLP,1,AG2 disease composite (full209),0.9897491027964134
+6_42704613_T_A,chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9509539727766158
+6_42704612_C_T,chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9884487223923208
+6_42704364_C_A,chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9993313551071273
+6_42704612_C_G,chr6:42704612:C>G,PRPH2,canonical_splice,PLP,1,AG2 disease composite (full209),0.951072475684171
+6_42704364_C_T,chr6:42704364:C>T,PRPH2,canonical_splice,PLP,1,AG2 disease composite (full209),0.9996098286279969
+6_42704362_T_A,chr6:42704362:T>A,PRPH2,near_splice,PLP,1,AG2 disease composite (full209),0.9958025726665596
+6_42698511_G_C,chr6:42698511:G>C,PRPH2,near_splice,PLP,1,AG2 disease composite (full209),0.6435465530993957
+3_38557230_C_T,chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease composite (full209),0.9935858935685311
+3_38576660_C_A,chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,AG2 disease composite (full209),0.9957559171006055
+3_38606668_C_T,chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease composite (full209),0.9983261009181933
+3_38599051_C_T,chr3:38599051:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease composite (full209),0.9722969380318366
+3_38562414_C_T,chr3:38562414:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease composite (full209),0.9922585855233409
+3_38608217_G_C,chr3:38608217:G>C,SCN5A,near_splice,PLP,1,AG2 disease composite (full209),0.9979060055728668
+3_38554274_C_T,chr3:38554274:C>T,SCN5A,near_splice,PLP,1,AG2 disease composite (full209),0.9998996559182404
+1_216364952_C_A,chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,AG2 disease composite (full209),0.9835391143710808
+1_215877882_T_C,chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,AG2 disease composite (full209),0.7285099994020747
+1_216365087_T_C,chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,AG2 disease composite (full209),0.9769464268244666
+1_215934796_C_A,chr1:215934796:C>A,USH2A,canonical_splice,PLP,1,AG2 disease composite (full209),0.5699412968260575
+1_216000402_C_T,chr1:216000402:C>T,USH2A,canonical_splice,PLP,1,AG2 disease composite (full209),0.9968550290588559
+1_215891198_T_C,chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,AG2 disease composite (full209),0.28038061916233037
+1_215794441_T_C,chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,AG2 disease composite (full209),0.10051598348303067
+1_215653970_T_C,chr1:215653970:T>C,USH2A,deep_intronic,PLP,1,AG2 disease composite (full209),0.053601330701615386
+1_215866379_G_A,chr1:215866379:G>A,USH2A,deep_intronic,PLP,1,AG2 disease composite (full209),0.10002676611487879
+1_215963842_T_C,chr1:215963842:T>C,USH2A,deep_intronic,PLP,1,AG2 disease composite (full209),0.8519479879537069
+1_215879104_A_G,chr1:215879104:A>G,USH2A,near_splice,PLP,1,AG2 disease composite (full209),0.21088201807669973
+1_215675619_A_T,chr1:215675619:A>T,USH2A,near_splice,PLP,1,AG2 disease composite (full209),0.39297087437247963
+1_215867179_T_C,chr1:215867179:T>C,USH2A,near_splice,PLP,1,AG2 disease composite (full209),0.1605871186342585
+1_215758592_T_A,chr1:215758592:T>A,USH2A,near_splice,PLP,1,AG2 disease composite (full209),0.7449857421165429
+1_216000398_C_T,chr1:216000398:C>T,USH2A,near_splice,PLP,1,AG2 disease composite (full209),0.9763440613354973
+12_88141308_C_T,chr12:88141308:C>T,CEP290,utr,BLB_rare,0,AG2 disease composite (full209),0.265359536231456
+12_88053632_T_C,chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,AG2 disease composite (full209),0.06304726385821798
+12_88089015_C_T,chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,AG2 disease composite (full209),0.08245811129656477
+11_47334015_G_A,chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,AG2 disease composite (full209),0.11110209156878459
+1_237610747_C_T,chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09516764943290872
+12_88106914_A_G,chr12:88106914:A>G,CEP290,near_splice,BLB_rare,0,AG2 disease composite (full209),0.9437387623671776
+12_88111688_T_C,chr12:88111688:T>C,CEP290,near_splice,BLB_rare,0,AG2 disease composite (full209),0.08300003653318219
+12_88121172_G_C,chr12:88121172:G>C,CEP290,near_splice,BLB_rare,0,AG2 disease composite (full209),0.15641510979295795
+11_2777967_C_T,chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease composite (full209),0.07558290496718618
+1_237492944_C_A,chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09674709612862561
+11_47342949_G_T,chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,AG2 disease composite (full209),0.0854912008735415
+1_94029434_A_G,chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,AG2 disease composite (full209),0.13553216874482116
+12_32879041_A_G,chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.06941396530541387
+3_38599055_G_A,chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,AG2 disease composite (full209),0.5968425975610164
+1_156136139_C_T,chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,AG2 disease composite (full209),0.1215605383271255
+1_215790050_A_G,chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09218004847936528
+1_216175493_G_A,chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,AG2 disease composite (full209),0.0892713515880032
+14_23426092_A_C,chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,AG2 disease composite (full209),0.4609773253855293
+11_47335857_T_C,chr11:47335857:T>C,MYBPC3,near_splice,BLB_rare,0,AG2 disease composite (full209),0.07414425444217847
+1_237364350_C_T,chr1:237364350:C>T,RYR2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.08598716218672046
+1_237634874_C_T,chr1:237634874:C>T,RYR2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.0716590043187414
+7_150947518_C_T,chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09197796634563095
+7_150974954_G_A,chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.06761122484533509
+1_237454376_T_C,chr1:237454376:T>C,RYR2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.08529509452732184
+14_23419469_T_A,chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,AG2 disease composite (full209),0.08114027240942123
+7_150947063_G_A,chr7:150947063:G>A,KCNH2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.10120226567624678
+14_23413998_G_T,chr14:23413998:G>T,MYH7,near_splice,BLB_rare,0,AG2 disease composite (full209),0.07164999987969513
+11_2570766_C_T,chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease composite (full209),0.0770204899498856
+3_38556587_G_A,chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,AG2 disease composite (full209),0.14070509370423914
+14_23426759_C_T,chr14:23426759:C>T,MYH7,near_splice,BLB_rare,0,AG2 disease composite (full209),0.37922648883407806
+3_38620981_A_G,chr3:38620981:A>G,SCN5A,near_splice,BLB_rare,0,AG2 disease composite (full209),0.24076082235100166
+1_215628807_A_G,chr1:215628807:A>G,USH2A,near_splice,BLB_rare,0,AG2 disease composite (full209),0.07677358049763303
+3_38609982_A_G,chr3:38609982:A>G,SCN5A,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09370060946643619
+1_156135319_C_T,chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,AG2 disease composite (full209),0.0936015533404071
+12_32879043_G_T,chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.11389612648895693
+14_23419307_C_T,chr14:23419307:C>T,MYH7,near_splice,BLB_rare,0,AG2 disease composite (full209),0.08352674137488772
+11_2775956_G_A,chr11:2775956:G>A,KCNQ1,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09083908263412109
+3_38609973_G_A,chr3:38609973:G>A,SCN5A,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09057275727823053
+1_156134797_C_G,chr1:156134797:C>G,LMNA,near_splice,BLB_rare,0,AG2 disease composite (full209),0.3817113629815246
+12_32896491_G_A,chr12:32896491:G>A,PKP2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.07289738785260075
+7_150948550_C_T,chr7:150948550:C>T,KCNH2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.10007427088949479
+7_150947068_T_C,chr7:150947068:T>C,KCNH2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.10134579816011323
+11_47335213_G_A,chr11:47335213:G>A,MYBPC3,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09155077000619967
+11_47341047_A_G,chr11:47341047:A>G,MYBPC3,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09005767360820782
+1_215867190_A_G,chr1:215867190:A>G,USH2A,near_splice,BLB_rare,0,AG2 disease composite (full209),0.05197131425995311
+11_2775955_C_T,chr11:2775955:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease composite (full209),0.0827008970983571
+12_32879036_C_T,chr12:32879036:C>T,PKP2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.07943811295515385
+1_216292156_G_C,chr1:216292156:G>C,USH2A,near_splice,BLB_rare,0,AG2 disease composite (full209),0.07434962951575237
+1_156137035_G_A,chr1:156137035:G>A,LMNA,near_splice,BLB_rare,0,AG2 disease composite (full209),0.1797046623213846
+1_94031136_C_T,chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,AG2 disease composite (full209),0.11152231051015456
+1_156136908_A_G,chr1:156136908:A>G,LMNA,near_splice,BLB_rare,0,AG2 disease composite (full209),0.15499091377274746
+11_2587561_C_T,chr11:2587561:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease composite (full209),0.08119938995431866
+12_32850992_C_T,chr12:32850992:C>T,PKP2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09146849030529958
+1_94008215_G_A,chr1:94008215:G>A,ABCA4,near_splice,BLB_rare,0,AG2 disease composite (full209),0.08894802734824692
+1_94010935_C_T,chr1:94010935:C>T,ABCA4,near_splice,BLB_rare,0,AG2 disease composite (full209),0.14269373030113286
+3_38550320_C_T,chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,AG2 disease composite (full209),0.07775800833212293
+1_94001848_C_T,chr1:94001848:C>T,ABCA4,near_splice,BLB_rare,0,AG2 disease composite (full209),0.10024714674335175
+12_32843324_G_T,chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,AG2 disease composite (full209),0.18671510367921085
+11_47341113_C_T,chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,AG2 disease composite (full209),0.525519686444823
+1_94111363_C_A,chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,AG2 disease composite (full209),0.09476469857667237
+1_156137768_C_T,chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,AG2 disease composite (full209),0.1756775289250532
+11_47343168_T_G,chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,AG2 disease composite (full209),0.09183735408534434
+3_38550315_C_T,chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,AG2 disease composite (full209),0.05712205896657389
+11_47347064_C_A,chr11:47347064:C>A,MYBPC3,deep_intronic,BLB_rare,0,AG2 disease composite (full209),0.21471416128735174
+6_42704345_C_G,chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.21103858978604648
+6_42704346_C_A,chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.11170419815697903
+12_32843317_T_C,chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,AG2 disease composite (full209),0.07774003044291797
+6_42704346_C_G,chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.11232716790134263
+1_156114891_C_T,chr1:156114891:C>T,LMNA,utr,BLB_rare,0,AG2 disease composite (full209),0.15365682312621812
+14_23435633_G_A,chr14:23435633:G>A,MYH7,utr,BLB_rare,0,AG2 disease composite (full209),0.2267706974312773
+12_88141316_C_T,chr12:88141316:C>T,CEP290,utr,BLB_rare,0,AG2 disease composite (full209),0.092226873563033
+6_42721738_A_G,chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.09250480056082412
+1_156114772_C_A,chr1:156114772:C>A,LMNA,utr,BLB_rare,0,AG2 disease composite (full209),0.2665262643161959
+12_88141906_C_T,chr12:88141906:C>T,CEP290,utr,BLB_rare,0,AG2 disease composite (full209),0.12477164978039285
+1_94121086_C_A,chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,AG2 disease composite (full209),0.4405146527786557
+6_42704355_C_T,chr6:42704355:C>T,PRPH2,near_splice,BLB_rare,0,AG2 disease composite (full209),0.25378814104355024
+14_23434209_G_A,chr14:23434209:G>A,MYH7,utr,BLB_rare,0,AG2 disease composite (full209),0.13929867722459527
+11_47331696_G_A,chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,AG2 disease composite (full209),0.0974888819086991
+7_150945348_C_G,chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,AG2 disease composite (full209),0.09634132668781524
+12_32896763_T_G,chr12:32896763:T>G,PKP2,utr,BLB_rare,0,AG2 disease composite (full209),0.6175894363527757
+1_156114877_C_T,chr1:156114877:C>T,LMNA,utr,BLB_rare,0,AG2 disease composite (full209),0.13018241116636978
+1_156114771_C_A,chr1:156114771:C>A,LMNA,utr,BLB_rare,0,AG2 disease composite (full209),0.62870639517291
+1_237388086_G_A,chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,AG2 disease composite (full209),0.9856831052912185
+14_23435624_G_C,chr14:23435624:G>C,MYH7,utr,BLB_rare,0,AG2 disease composite (full209),0.23392304028683536
+14_23434214_T_C,chr14:23434214:T>C,MYH7,utr,BLB_rare,0,AG2 disease composite (full209),0.4062657794632275
+1_94121059_C_G,chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,AG2 disease composite (full209),0.06856228347481502
+14_23412853_G_A,chr14:23412853:G>A,MYH7,utr,BLB_rare,0,AG2 disease composite (full209),0.10202788865612113
+1_156139855_G_A,chr1:156139855:G>A,LMNA,utr,BLB_rare,0,AG2 disease composite (full209),0.10265286952315239
+7_150977941_C_T,chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,AG2 disease composite (full209),0.1723708740226035
+11_47331429_T_C,chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,AG2 disease composite (full209),0.39295630511542423
+1_93993225_C_T,chr1:93993225:C>T,ABCA4,utr,BLB_rare,0,AG2 disease composite (full209),0.1694077172116172
+6_42704669_T_G,chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,AG2 disease composite (full209),0.19397388467502738
+7_150977938_G_A,chr7:150977938:G>A,KCNH2,utr,BLB_rare,0,AG2 disease composite (full209),0.0784414825086843
+1_93993222_G_A,chr1:93993222:G>A,ABCA4,utr,BLB_rare,0,AG2 disease composite (full209),0.6398566541624681
+7_150977932_C_T,chr7:150977932:C>T,KCNH2,utr,BLB_rare,0,AG2 disease composite (full209),0.10936575198709995
+1_94028343_A_T,chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,AG2 disease composite (full209),0.08640152176894539
+1_94051699_C_T,chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9550065316805596
+1_94042759_A_T,chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9865500598737331
+1_94030527_C_G,chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9387782137409906
+1_94040128_C_T,chr1:94040128:C>T,ABCA4,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.7043866277799535
+1_94062576_C_T,chr1:94062576:C>T,ABCA4,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9899834826798835
+1_94030953_C_T,chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.12908484092355907
+1_94018445_C_T,chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.9894363710717958
+1_94030367_C_T,chr1:94030367:C>T,ABCA4,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.9974459041258855
+1_94027444_C_T,chr1:94027444:C>T,ABCA4,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.16713923089758437
+1_94061378_T_C,chr1:94061378:T>C,ABCA4,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.9938110590908579
+1_94112968_C_T,chr1:94112968:C>T,ABCA4,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.5360822036907926
+1_94011395_A_G,chr1:94011395:A>G,ABCA4,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.3364247309348589
+1_94010795_C_T,chr1:94010795:C>T,ABCA4,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.33683325372170325
+1_94080727_A_G,chr1:94080727:A>G,ABCA4,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.3500992249566912
+1_94008230_C_T,chr1:94008230:C>T,ABCA4,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.6757509047042906
+12_88084854_T_C,chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9881551097126767
+12_88125244_A_G,chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9651120360476607
+12_88139144_C_A,chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9869150835663356
+12_88125245_C_T,chr12:88125245:C>T,CEP290,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.8143710744879529
+12_88071292_A_C,chr12:88071292:A>C,CEP290,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9767381103639232
+12_88103668_A_C,chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.4838192493515051
+12_88101183_T_C,chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.13677497140539915
+12_88119155_G_A,chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.44569770834683836
+12_88114573_A_C,chr12:88114573:A>C,CEP290,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9507663878780852
+12_88093980_A_C,chr12:88093980:A>C,CEP290,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9878828378009855
+12_88068657_A_T,chr12:88068657:A>T,CEP290,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9939428269832548
+12_88139142_T_C,chr12:88139142:T>C,CEP290,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9290616864439324
+12_88114416_T_A,chr12:88114416:T>A,CEP290,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9750344968344161
+7_150959571_C_T,chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.6754582138193507
+7_150951447_C_T,chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9952565671043718
+7_150948855_C_T,chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9754551019910134
+7_150974942_C_T,chr7:150974942:C>T,KCNH2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9639961450161865
+7_150958504_T_G,chr7:150958504:T>G,KCNH2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9941998845358653
+7_150947517_G_C,chr7:150947517:G>C,KCNH2,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9688593982087793
+7_150951442_A_G,chr7:150951442:A>G,KCNH2,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.16293264407037034
+7_150948439_C_A,chr7:150948439:C>A,KCNH2,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.5323551649301682
+11_2777975_G_A,chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.995918341866945
+11_2776985_G_T,chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9879781763294038
+11_2528019_G_A,chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9797438527301053
+11_2777975_G_C,chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9810822519115123
+11_2571324_G_C,chr11:2571324:G>C,KCNQ1,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9895419753406717
+11_2528023_G_A,chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.705506919050397
+11_2583550_G_A,chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9928205927793806
+11_2527923_T_A,chr11:2527923:T>A,KCNQ1,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.8297018762817917
+11_2583550_G_T,chr11:2583550:G>T,KCNQ1,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9711569923971398
+11_2528023_G_C,chr11:2528023:G>C,KCNQ1,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9977533208843131
+1_156134529_G_A,chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9793452266670408
+1_156136123_T_A,chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.985109976420762
+1_156115275_G_A,chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9836694169451239
+1_156134977_T_C,chr1:156134977:T>C,LMNA,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.8919904876655047
+1_156137234_T_C,chr1:156137234:T>C,LMNA,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9940087792830365
+1_156137237_G_A,chr1:156137237:G>A,LMNA,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.6908536954272496
+1_156134795_A_G,chr1:156134795:A>G,LMNA,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.8323367998620184
+1_156137651_C_G,chr1:156137651:C>G,LMNA,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.8543893576118359
+1_156137642_T_G,chr1:156137642:T>G,LMNA,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9883330216713946
+1_156137237_G_C,chr1:156137237:G>C,LMNA,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9997508255805249
+11_47332975_T_C,chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.917167938218511
+11_47339792_T_C,chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9902518873979159
+11_47332974_C_T,chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.6103795787959967
+11_47349924_T_C,chr11:47349924:T>C,MYBPC3,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.6774095696756577
+11_47346206_C_A,chr11:47346206:C>A,MYBPC3,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9197234511525373
+11_47343314_C_T,chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.7915896487438104
+11_47345754_G_A,chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.7904327982044772
+11_47343342_C_T,chr11:47343342:C>T,MYBPC3,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.24770893015546355
+11_47340403_G_A,chr11:47340403:G>A,MYBPC3,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.7006398778660654
+11_47338293_C_T,chr11:47338293:C>T,MYBPC3,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.22874506242300904
+11_47346378_C_T,chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.7810745455909787
+11_47333552_C_T,chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9882025267188196
+11_47347854_C_A,chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9685060169971679
+11_47350009_C_G,chr11:47350009:C>G,MYBPC3,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.6651934939211744
+11_47333189_C_G,chr11:47333189:C>G,MYBPC3,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.4118536553662665
+14_23414006_C_G,chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9988980965589361
+14_23418408_T_G,chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.708335900513298
+14_23431584_C_T,chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9964987880649968
+14_23431584_C_A,chr14:23431584:C>A,MYH7,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9949619207010768
+14_23431584_C_G,chr14:23431584:C>G,MYH7,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.6113599874606707
+14_23414002_C_G,chr14:23414002:C>G,MYH7,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.5405951374316958
+12_32824163_C_G,chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.99014402739337
+12_32802402_C_T,chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.8293076409710958
+12_32869064_T_C,chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9738039230965037
+12_32824164_T_C,chr12:32824164:T>C,PKP2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.8250073941377193
+12_32877845_C_T,chr12:32877845:C>T,PKP2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9753873623706683
+12_32843197_G_A,chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.3339426562407329
+12_32796105_T_G,chr12:32796105:T>G,PKP2,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.7201276391753497
+6_42704613_T_A,chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.7982664950449498
+6_42704612_C_T,chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.4116721407931194
+6_42704364_C_A,chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9988612056620683
+6_42704612_C_G,chr6:42704612:C>G,PRPH2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.7611385614010819
+6_42704364_C_T,chr6:42704364:C>T,PRPH2,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9308227083803172
+6_42704362_T_A,chr6:42704362:T>A,PRPH2,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.6961673342762004
+6_42698511_G_C,chr6:42698511:G>C,PRPH2,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.6445330915680867
+3_38557230_C_T,chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9979605885199846
+3_38576660_C_A,chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.8530489536352487
+3_38606668_C_T,chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.6577138143490591
+3_38599051_C_T,chr3:38599051:C>T,SCN5A,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9863711483254849
+3_38562414_C_T,chr3:38562414:C>T,SCN5A,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.9690453184845442
+3_38608217_G_C,chr3:38608217:G>C,SCN5A,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9989612994343666
+3_38554274_C_T,chr3:38554274:C>T,SCN5A,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.8446846359766229
+1_216364952_C_A,chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.4515292754442356
+1_215877882_T_C,chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.7572185836876638
+1_216365087_T_C,chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.3564957752031614
+1_215934796_C_A,chr1:215934796:C>A,USH2A,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.8192797634743108
+1_216000402_C_T,chr1:216000402:C>T,USH2A,canonical_splice,PLP,1,AG2 hepatocyte composite (full209),0.6938417697500303
+1_215891198_T_C,chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.9062469149782021
+1_215794441_T_C,chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.5164087076851185
+1_215653970_T_C,chr1:215653970:T>C,USH2A,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.4757991179410518
+1_215866379_G_A,chr1:215866379:G>A,USH2A,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.4189012584700575
+1_215963842_T_C,chr1:215963842:T>C,USH2A,deep_intronic,PLP,1,AG2 hepatocyte composite (full209),0.7928391007990536
+1_215879104_A_G,chr1:215879104:A>G,USH2A,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.6919834981942751
+1_215675619_A_T,chr1:215675619:A>T,USH2A,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.9192747697089467
+1_215867179_T_C,chr1:215867179:T>C,USH2A,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.6253589032140214
+1_215758592_T_A,chr1:215758592:T>A,USH2A,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.5560462098472542
+1_216000398_C_T,chr1:216000398:C>T,USH2A,near_splice,PLP,1,AG2 hepatocyte composite (full209),0.6582933094772626
+12_88141308_C_T,chr12:88141308:C>T,CEP290,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.3631904295475363
+12_88053632_T_C,chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.06890132716012805
+12_88089015_C_T,chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.31389385006679327
+11_47334015_G_A,chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.31820351380087497
+1_237610747_C_T,chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.05349433480790677
+12_88106914_A_G,chr12:88106914:A>G,CEP290,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.6407488796620473
+12_88111688_T_C,chr12:88111688:T>C,CEP290,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.08103902558567334
+12_88121172_G_C,chr12:88121172:G>C,CEP290,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.34818001283543126
+11_2777967_C_T,chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.14554128859659876
+1_237492944_C_A,chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.052318280032554905
+11_47342949_G_T,chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.07404864829307659
+1_94029434_A_G,chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.316885969904742
+12_32879041_A_G,chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.13862525811721432
+3_38599055_G_A,chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.16813622893691493
+1_156136139_C_T,chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.3260860676506469
+1_215790050_A_G,chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.1475529226589506
+1_216175493_G_A,chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.14691281482228563
+14_23426092_A_C,chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.11735999046335424
+11_47335857_T_C,chr11:47335857:T>C,MYBPC3,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.13353851575569067
+1_237364350_C_T,chr1:237364350:C>T,RYR2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.17362157095421538
+1_237634874_C_T,chr1:237634874:C>T,RYR2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.14458103701160674
+7_150947518_C_T,chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.04984500791745064
+7_150974954_G_A,chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.1475293372426909
+1_237454376_T_C,chr1:237454376:T>C,RYR2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.16252147438141043
+14_23419469_T_A,chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.14388455342220255
+7_150947063_G_A,chr7:150947063:G>A,KCNH2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.285211154780504
+14_23413998_G_T,chr14:23413998:G>T,MYH7,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.0772407757856833
+11_2570766_C_T,chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.14532556855516568
+3_38556587_G_A,chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.15910706391871007
+14_23426759_C_T,chr14:23426759:C>T,MYH7,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.28646165406886703
+3_38620981_A_G,chr3:38620981:A>G,SCN5A,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.3449539792314656
+1_215628807_A_G,chr1:215628807:A>G,USH2A,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.3130306460121122
+3_38609982_A_G,chr3:38609982:A>G,SCN5A,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.3169039242489981
+1_156135319_C_T,chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.15283240866197342
+12_32879043_G_T,chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.15305375886935116
+14_23419307_C_T,chr14:23419307:C>T,MYH7,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.052710100964178386
+11_2775956_G_A,chr11:2775956:G>A,KCNQ1,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.09700148270291704
+3_38609973_G_A,chr3:38609973:G>A,SCN5A,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.07663483057428912
+1_156134797_C_G,chr1:156134797:C>G,LMNA,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.363288574245223
+12_32896491_G_A,chr12:32896491:G>A,PKP2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.12518448235276436
+7_150948550_C_T,chr7:150948550:C>T,KCNH2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.09661949736125251
+7_150947068_T_C,chr7:150947068:T>C,KCNH2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.14544627018423095
+11_47335213_G_A,chr11:47335213:G>A,MYBPC3,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.3586792499658364
+11_47341047_A_G,chr11:47341047:A>G,MYBPC3,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.07715032741588376
+1_215867190_A_G,chr1:215867190:A>G,USH2A,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.12981150669885178
+11_2775955_C_T,chr11:2775955:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.13789946372649123
+12_32879036_C_T,chr12:32879036:C>T,PKP2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.14238939612508106
+1_216292156_G_C,chr1:216292156:G>C,USH2A,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.0685369011179709
+1_156137035_G_A,chr1:156137035:G>A,LMNA,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.33454405434794654
+1_94031136_C_T,chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.16351492279837146
+1_156136908_A_G,chr1:156136908:A>G,LMNA,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.10292076341342216
+11_2587561_C_T,chr11:2587561:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.3187450734186792
+12_32850992_C_T,chr12:32850992:C>T,PKP2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.05653432185812187
+1_94008215_G_A,chr1:94008215:G>A,ABCA4,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.04707372886934736
+1_94010935_C_T,chr1:94010935:C>T,ABCA4,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.18122328055138254
+3_38550320_C_T,chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.3146115458380214
+1_94001848_C_T,chr1:94001848:C>T,ABCA4,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.3170011056232675
+12_32843324_G_T,chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,AG2 hepatocyte composite (full209),0.3307893188922506
+11_47341113_C_T,chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,AG2 hepatocyte composite (full209),0.3627637504947382
+1_94111363_C_A,chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,AG2 hepatocyte composite (full209),0.04694806968168653
+1_156137768_C_T,chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,AG2 hepatocyte composite (full209),0.08448358265925214
+11_47343168_T_G,chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,AG2 hepatocyte composite (full209),0.09988757630993776
+3_38550315_C_T,chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.1273829768406075
+11_47347064_C_A,chr11:47347064:C>A,MYBPC3,deep_intronic,BLB_rare,0,AG2 hepatocyte composite (full209),0.22706728516858418
+6_42704345_C_G,chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.196765954889654
+6_42704346_C_A,chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.19903872590721075
+12_32843317_T_C,chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,AG2 hepatocyte composite (full209),0.3120535911153187
+6_42704346_C_G,chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.06628341488860356
+1_156114891_C_T,chr1:156114891:C>T,LMNA,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.1629224619099425
+14_23435633_G_A,chr14:23435633:G>A,MYH7,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.14946602319226185
+12_88141316_C_T,chr12:88141316:C>T,CEP290,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.08809738791702176
+6_42721738_A_G,chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.3112276551306352
+1_156114772_C_A,chr1:156114772:C>A,LMNA,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.08409457503524906
+12_88141906_C_T,chr12:88141906:C>T,CEP290,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.07241847975347644
+1_94121086_C_A,chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.942694758107064
+6_42704355_C_T,chr6:42704355:C>T,PRPH2,near_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.1985738108127782
+14_23434209_G_A,chr14:23434209:G>A,MYH7,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.1836767519317156
+11_47331696_G_A,chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.07747942588691002
+7_150945348_C_G,chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.05653915248586575
+12_32896763_T_G,chr12:32896763:T>G,PKP2,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.14955752567166086
+1_156114877_C_T,chr1:156114877:C>T,LMNA,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.1572244664265397
+1_156114771_C_A,chr1:156114771:C>A,LMNA,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.17922020941595998
+1_237388086_G_A,chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,AG2 hepatocyte composite (full209),0.952872596040986
+14_23435624_G_C,chr14:23435624:G>C,MYH7,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.17657657512250452
+14_23434214_T_C,chr14:23434214:T>C,MYH7,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.2643322889302941
+1_94121059_C_G,chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.20256877126535155
+14_23412853_G_A,chr14:23412853:G>A,MYH7,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.14903315561389963
+1_156139855_G_A,chr1:156139855:G>A,LMNA,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.14071949714270945
+7_150977941_C_T,chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.1404207911067345
+11_47331429_T_C,chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.2123334542348415
+1_93993225_C_T,chr1:93993225:C>T,ABCA4,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.07775021885497771
+6_42704669_T_G,chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,AG2 hepatocyte composite (full209),0.24085160147513157
+7_150977938_G_A,chr7:150977938:G>A,KCNH2,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.08884750494816082
+1_93993222_G_A,chr1:93993222:G>A,ABCA4,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.9919005834205814
+7_150977932_C_T,chr7:150977932:C>T,KCNH2,utr,BLB_rare,0,AG2 hepatocyte composite (full209),0.3252586883464953
+1_94028343_A_T,chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,AG2 hepatocyte composite (full209),0.04695245475998148
+1_94051699_C_T,chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6805767524731212
+1_94042759_A_T,chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6197200107322876
+1_94030527_C_G,chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8771824370040241
+1_94040128_C_T,chr1:94040128:C>T,ABCA4,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7795187732839093
+1_94062576_C_T,chr1:94062576:C>T,ABCA4,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6478371642991686
+1_94030953_C_T,chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.31218461421485755
+1_94018445_C_T,chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5089762646747172
+1_94030367_C_T,chr1:94030367:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6910447190883672
+1_94027444_C_T,chr1:94027444:C>T,ABCA4,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4171249408200732
+1_94061378_T_C,chr1:94061378:T>C,ABCA4,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6781238032240051
+1_94112968_C_T,chr1:94112968:C>T,ABCA4,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.33969714545568286
+1_94011395_A_G,chr1:94011395:A>G,ABCA4,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4470593997506547
+1_94010795_C_T,chr1:94010795:C>T,ABCA4,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.30923483066363405
+1_94080727_A_G,chr1:94080727:A>G,ABCA4,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.46157738527554976
+1_94008230_C_T,chr1:94008230:C>T,ABCA4,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5737488041011132
+12_88084854_T_C,chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.9739200747960648
+12_88125244_A_G,chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7140417251009993
+12_88139144_C_A,chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.9442243879533366
+12_88125245_C_T,chr12:88125245:C>T,CEP290,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.9153263931197428
+12_88071292_A_C,chr12:88071292:A>C,CEP290,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7775164025102131
+12_88103668_A_C,chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4659727530102346
+12_88101183_T_C,chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.3064998608853158
+12_88119155_G_A,chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.45964203000801584
+12_88114573_A_C,chr12:88114573:A>C,CEP290,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6510411494324525
+12_88093980_A_C,chr12:88093980:A>C,CEP290,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.9823287080029461
+12_88068657_A_T,chr12:88068657:A>T,CEP290,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7969257953776333
+12_88139142_T_C,chr12:88139142:T>C,CEP290,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6422093829169255
+12_88114416_T_A,chr12:88114416:T>A,CEP290,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6919123439672524
+7_150959571_C_T,chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6699677710088633
+7_150951447_C_T,chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8065408093746924
+7_150948855_C_T,chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7593966214201439
+7_150974942_C_T,chr7:150974942:C>T,KCNH2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7873003608273197
+7_150958504_T_G,chr7:150958504:T>G,KCNH2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8371134370379174
+7_150947517_G_C,chr7:150947517:G>C,KCNH2,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6444563362729352
+7_150951442_A_G,chr7:150951442:A>G,KCNH2,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4613574555915147
+7_150948439_C_A,chr7:150948439:C>A,KCNH2,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5002567130733717
+11_2777975_G_A,chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8516404372409596
+11_2776985_G_T,chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7688284146384807
+11_2528019_G_A,chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.9815305702954086
+11_2777975_G_C,chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8246465215985721
+11_2571324_G_C,chr11:2571324:G>C,KCNQ1,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7922558023226659
+11_2528023_G_A,chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6828975703246998
+11_2583550_G_A,chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8219984965974061
+11_2527923_T_A,chr11:2527923:T>A,KCNQ1,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6064133922644467
+11_2583550_G_T,chr11:2583550:G>T,KCNQ1,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8032444692783659
+11_2528023_G_C,chr11:2528023:G>C,KCNQ1,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6632181374291035
+1_156134529_G_A,chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.39853364255829765
+1_156136123_T_A,chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.41856629014754954
+1_156115275_G_A,chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5175954005872991
+1_156134977_T_C,chr1:156134977:T>C,LMNA,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5027939353105289
+1_156137234_T_C,chr1:156137234:T>C,LMNA,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.46213115034824626
+1_156137237_G_A,chr1:156137237:G>A,LMNA,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.2220462115723279
+1_156134795_A_G,chr1:156134795:A>G,LMNA,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5609545886436417
+1_156137651_C_G,chr1:156137651:C>G,LMNA,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4765346847757848
+1_156137642_T_G,chr1:156137642:T>G,LMNA,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4050863039394034
+1_156137237_G_C,chr1:156137237:G>C,LMNA,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4522678880084248
+11_47332975_T_C,chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.9114452688131364
+11_47339792_T_C,chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6550934411090488
+11_47332974_C_T,chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.750947829081062
+11_47349924_T_C,chr11:47349924:T>C,MYBPC3,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8953034461252289
+11_47346206_C_A,chr11:47346206:C>A,MYBPC3,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.42215499122884215
+11_47343314_C_T,chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5647033477514087
+11_47345754_G_A,chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.49593713190855665
+11_47343342_C_T,chr11:47343342:C>T,MYBPC3,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.43972710906528295
+11_47340403_G_A,chr11:47340403:G>A,MYBPC3,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4006014884465405
+11_47338293_C_T,chr11:47338293:C>T,MYBPC3,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.3563481005187854
+11_47346378_C_T,chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5066637782715223
+11_47333552_C_T,chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6369077131957935
+11_47347854_C_A,chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5946063454560521
+11_47350009_C_G,chr11:47350009:C>G,MYBPC3,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8811078629753065
+11_47333189_C_G,chr11:47333189:C>G,MYBPC3,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.32414342527357565
+14_23414006_C_G,chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6011030842181497
+14_23418408_T_G,chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8024816882267648
+14_23431584_C_T,chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5283725369417693
+14_23431584_C_A,chr14:23431584:C>A,MYH7,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5477044552984566
+14_23431584_C_G,chr14:23431584:C>G,MYH7,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.507758097005835
+14_23414002_C_G,chr14:23414002:C>G,MYH7,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5004001435502649
+12_32824163_C_G,chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5886688388324741
+12_32802402_C_T,chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5974446507739751
+12_32869064_T_C,chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.522203153212986
+12_32824164_T_C,chr12:32824164:T>C,PKP2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6896802261688809
+12_32877845_C_T,chr12:32877845:C>T,PKP2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6095219941949289
+12_32843197_G_A,chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.34199451896090755
+12_32796105_T_G,chr12:32796105:T>G,PKP2,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5935399448603242
+6_42704613_T_A,chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6957789624488565
+6_42704612_C_T,chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.37142069850776727
+6_42704364_C_A,chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6628949535016618
+6_42704612_C_G,chr6:42704612:C>G,PRPH2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5562132681395552
+6_42704364_C_T,chr6:42704364:C>T,PRPH2,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6635730875679788
+6_42704362_T_A,chr6:42704362:T>A,PRPH2,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7744367063881973
+6_42698511_G_C,chr6:42698511:G>C,PRPH2,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.8641547559962396
+3_38557230_C_T,chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.27287799048433087
+3_38576660_C_A,chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.24019825997623337
+3_38606668_C_T,chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.09156646715194315
+3_38599051_C_T,chr3:38599051:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.2149292423851395
+3_38562414_C_T,chr3:38562414:C>T,SCN5A,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.21955180410698244
+3_38608217_G_C,chr3:38608217:G>C,SCN5A,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.25146603259778094
+3_38554274_C_T,chr3:38554274:C>T,SCN5A,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.15270311506114911
+1_216364952_C_A,chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.48539722844472627
+1_215877882_T_C,chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7233917523824216
+1_216365087_T_C,chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.460276481063396
+1_215934796_C_A,chr1:215934796:C>A,USH2A,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4644036896919374
+1_216000402_C_T,chr1:216000402:C>T,USH2A,canonical_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5483774099710936
+1_215891198_T_C,chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.55495617653129
+1_215794441_T_C,chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.6815739550057759
+1_215653970_T_C,chr1:215653970:T>C,USH2A,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5388424823150434
+1_215866379_G_A,chr1:215866379:G>A,USH2A,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4838700352713848
+1_215963842_T_C,chr1:215963842:T>C,USH2A,deep_intronic,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5013359087754435
+1_215879104_A_G,chr1:215879104:A>G,USH2A,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7095396198034588
+1_215675619_A_T,chr1:215675619:A>T,USH2A,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5107004444265008
+1_215867179_T_C,chr1:215867179:T>C,USH2A,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.5364305248587995
+1_215758592_T_A,chr1:215758592:T>A,USH2A,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.7218545971363269
+1_216000398_C_T,chr1:216000398:C>T,USH2A,near_splice,PLP,1,AG2 disease-minus-hepatocyte delta (full209),0.4956290930476558
+12_88141308_C_T,chr12:88141308:C>T,CEP290,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3592407045047063
+12_88053632_T_C,chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4182913553475958
+12_88089015_C_T,chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3310377375878824
+11_47334015_G_A,chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.33487876779322595
+1_237610747_C_T,chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.39974288798210467
+12_88106914_A_G,chr12:88106914:A>G,CEP290,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4589764388315319
+12_88111688_T_C,chr12:88111688:T>C,CEP290,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.41819487862607563
+12_88121172_G_C,chr12:88121172:G>C,CEP290,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.34966226624386987
+11_2777967_C_T,chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.31764905683836164
+1_237492944_C_A,chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.40264859208297016
+11_47342949_G_T,chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4184781822439692
+1_94029434_A_G,chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.32736340856615925
+12_32879041_A_G,chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3115604782076721
+3_38599055_G_A,chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.28094927708389494
+1_156136139_C_T,chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.33427194135058946
+1_215790050_A_G,chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.42567753854231677
+1_216175493_G_A,chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.425898643222042
+14_23426092_A_C,chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.39769286451619845
+11_47335857_T_C,chr11:47335857:T>C,MYBPC3,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.31504624342021986
+1_237364350_C_T,chr1:237364350:C>T,RYR2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.43327749354014156
+1_237634874_C_T,chr1:237634874:C>T,RYR2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.31282270391236183
+7_150947518_C_T,chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.40876686568286524
+7_150974954_G_A,chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.31361946716451533
+1_237454376_T_C,chr1:237454376:T>C,RYR2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4283313469582212
+14_23419469_T_A,chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4234261899884435
+7_150947063_G_A,chr7:150947063:G>A,KCNH2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.38889518578780113
+14_23413998_G_T,chr14:23413998:G>T,MYH7,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.41841720036159324
+11_2570766_C_T,chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.42531401657501733
+3_38556587_G_A,chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3059588209730172
+14_23426759_C_T,chr14:23426759:C>T,MYH7,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4316574251753995
+3_38620981_A_G,chr3:38620981:A>G,SCN5A,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.33050510778293213
+1_215628807_A_G,chr1:215628807:A>G,USH2A,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.33602554959275166
+3_38609982_A_G,chr3:38609982:A>G,SCN5A,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.33202593858753177
+1_156135319_C_T,chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.42317598162012515
+12_32879043_G_T,chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.42237423832538823
+14_23419307_C_T,chr14:23419307:C>T,MYH7,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.39966363019747614
+11_2775956_G_A,chr11:2775956:G>A,KCNQ1,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.41191209114611627
+3_38609973_G_A,chr3:38609973:G>A,SCN5A,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.41621138250775214
+1_156134797_C_G,chr1:156134797:C>G,LMNA,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.34769071490205317
+12_32896491_G_A,chr12:32896491:G>A,PKP2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3063678040689812
+7_150948550_C_T,chr7:150948550:C>T,KCNH2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.42074682379501455
+7_150947068_T_C,chr7:150947068:T>C,KCNH2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4236019816229343
+11_47335213_G_A,chr11:47335213:G>A,MYBPC3,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.38592439629685665
+11_47341047_A_G,chr11:47341047:A>G,MYBPC3,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4195391818893336
+1_215867190_A_G,chr1:215867190:A>G,USH2A,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.31681576529466465
+11_2775955_C_T,chr11:2775955:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.42789199888958546
+12_32879036_C_T,chr12:32879036:C>T,PKP2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.42340908584076814
+1_216292156_G_C,chr1:216292156:G>C,USH2A,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.41785872396301743
+1_156137035_G_A,chr1:156137035:G>A,LMNA,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3262375934145944
+1_94031136_C_T,chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4276592548229632
+1_156136908_A_G,chr1:156136908:A>G,LMNA,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4167603405330818
+11_2587561_C_T,chr11:2587561:C>T,KCNQ1,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.33828690704864456
+12_32850992_C_T,chr12:32850992:C>T,PKP2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.40063522912032434
+1_94008215_G_A,chr1:94008215:G>A,ABCA4,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4019711565424755
+1_94010935_C_T,chr1:94010935:C>T,ABCA4,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4374812885181912
+3_38550320_C_T,chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.33139068445664976
+1_94001848_C_T,chr1:94001848:C>T,ABCA4,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3342281336784097
+12_32843324_G_T,chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3354053875125723
+11_47341113_C_T,chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.41967491522847056
+1_94111363_C_A,chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.40022566689859707
+1_156137768_C_T,chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.39799173741610044
+11_47343168_T_G,chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4238458063223419
+3_38550315_C_T,chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3085837281488631
+11_47347064_C_A,chr11:47347064:C>A,MYBPC3,deep_intronic,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4476976078402377
+6_42704345_C_G,chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.432122830895844
+6_42704346_C_A,chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4453000372740281
+12_32843317_T_C,chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3303233042208217
+6_42704346_C_G,chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4048783908028498
+1_156114891_C_T,chr1:156114891:C>T,LMNA,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.30434907411033385
+14_23435633_G_A,chr14:23435633:G>A,MYH7,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.42045663760618335
+12_88141316_C_T,chr12:88141316:C>T,CEP290,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.41874071779802774
+6_42721738_A_G,chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3340994473589993
+1_156114772_C_A,chr1:156114772:C>A,LMNA,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3911795462608572
+12_88141906_C_T,chr12:88141906:C>T,CEP290,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4020941383221306
+1_94121086_C_A,chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.584014254292133
+6_42704355_C_T,chr6:42704355:C>T,PRPH2,near_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4345899216077604
+14_23434209_G_A,chr14:23434209:G>A,MYH7,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.41455757691429285
+11_47331696_G_A,chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4192338936394465
+7_150945348_C_G,chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.40254840638998557
+12_32896763_T_G,chr12:32896763:T>G,PKP2,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4136318398025338
+1_156114877_C_T,chr1:156114877:C>T,LMNA,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.421123918929961
+1_156114771_C_A,chr1:156114771:C>A,LMNA,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.2777145142895096
+1_237388086_G_A,chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.9063985521389236
+14_23435624_G_C,chr14:23435624:G>C,MYH7,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3365551394547214
+14_23434214_T_C,chr14:23434214:T>C,MYH7,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.34526048238967394
+1_94121059_C_G,chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.44523124101940503
+14_23412853_G_A,chr14:23412853:G>A,MYH7,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4255057595777206
+1_156139855_G_A,chr1:156139855:G>A,LMNA,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.2970248041783036
+7_150977941_C_T,chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.3017767976500444
+11_47331429_T_C,chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.34643914247963503
+1_93993225_C_T,chr1:93993225:C>T,ABCA4,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.4151596469565684
+6_42704669_T_G,chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.44818828060603305
+7_150977938_G_A,chr7:150977938:G>A,KCNH2,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.42493553502343034
+1_93993222_G_A,chr1:93993222:G>A,ABCA4,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.6216857356066107
+7_150977932_C_T,chr7:150977932:C>T,KCNH2,utr,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.327782782250817
+1_94028343_A_T,chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,AG2 disease-minus-hepatocyte delta (full209),0.40244138802134755
+1_94051699_C_T,chr1:94051699:C>T,ABCA4,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9958523364704244
+1_94042759_A_T,chr1:94042759:A>T,ABCA4,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9991092983858973
+1_94030527_C_G,chr1:94030527:C>G,ABCA4,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9944882968699857
+1_94040128_C_T,chr1:94040128:C>T,ABCA4,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9667765699475004
+1_94062576_C_T,chr1:94062576:C>T,ABCA4,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9926350929502594
+1_94030953_C_T,chr1:94030953:C>T,ABCA4,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.01706812838056261
+1_94018445_C_T,chr1:94018445:C>T,ABCA4,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.402507247800858
+1_94030367_C_T,chr1:94030367:C>T,ABCA4,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.804615602771288
+1_94027444_C_T,chr1:94027444:C>T,ABCA4,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.1741906005858759
+1_94061378_T_C,chr1:94061378:T>C,ABCA4,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.9998246800888575
+1_94112968_C_T,chr1:94112968:C>T,ABCA4,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9394198212138023
+1_94011395_A_G,chr1:94011395:A>G,ABCA4,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.2649504184995639
+1_94010795_C_T,chr1:94010795:C>T,ABCA4,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.846925300082702
+1_94080727_A_G,chr1:94080727:A>G,ABCA4,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.39598858472151893
+1_94008230_C_T,chr1:94008230:C>T,ABCA4,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9549523497017368
+12_88084854_T_C,chr12:88084854:T>C,CEP290,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9997768724739887
+12_88125244_A_G,chr12:88125244:A>G,CEP290,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9966772783243248
+12_88139144_C_A,chr12:88139144:C>A,CEP290,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9997335725773151
+12_88125245_C_T,chr12:88125245:C>T,CEP290,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9845917023762986
+12_88071292_A_C,chr12:88071292:A>C,CEP290,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9974735474215837
+12_88103668_A_C,chr12:88103668:A>C,CEP290,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.06373023473281728
+12_88101183_T_C,chr12:88101183:T>C,CEP290,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.2483810739147085
+12_88119155_G_A,chr12:88119155:G>A,CEP290,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.028062088955056862
+12_88114573_A_C,chr12:88114573:A>C,CEP290,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.996548802743438
+12_88093980_A_C,chr12:88093980:A>C,CEP290,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9953691925087835
+12_88068657_A_T,chr12:88068657:A>T,CEP290,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9999891465973078
+12_88139142_T_C,chr12:88139142:T>C,CEP290,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9884783880726791
+12_88114416_T_A,chr12:88114416:T>A,CEP290,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9183834716249233
+7_150959571_C_T,chr7:150959571:C>T,KCNH2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9666228665899808
+7_150951447_C_T,chr7:150951447:C>T,KCNH2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.971930191834345
+7_150948855_C_T,chr7:150948855:C>T,KCNH2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9475492072013463
+7_150974942_C_T,chr7:150974942:C>T,KCNH2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9889804004401425
+7_150958504_T_G,chr7:150958504:T>G,KCNH2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9643562392770201
+7_150947517_G_C,chr7:150947517:G>C,KCNH2,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.8203159077986686
+7_150951442_A_G,chr7:150951442:A>G,KCNH2,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.5770867138761602
+7_150948439_C_A,chr7:150948439:C>A,KCNH2,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.6199544846382008
+11_2777975_G_A,chr11:2777975:G>A,KCNQ1,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9968313607283398
+11_2776985_G_T,chr11:2776985:G>T,KCNQ1,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9949818129269804
+11_2528019_G_A,chr11:2528019:G>A,KCNQ1,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9991370625200893
+11_2777975_G_C,chr11:2777975:G>C,KCNQ1,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9967701240914675
+11_2571324_G_C,chr11:2571324:G>C,KCNQ1,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9947159052756833
+11_2528023_G_A,chr11:2528023:G>A,KCNQ1,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.8977303344772941
+11_2583550_G_A,chr11:2583550:G>A,KCNQ1,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9984392666558892
+11_2527923_T_A,chr11:2527923:T>A,KCNQ1,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9750071418475076
+11_2583550_G_T,chr11:2583550:G>T,KCNQ1,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9817655391443911
+11_2528023_G_C,chr11:2528023:G>C,KCNQ1,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.7596670851675608
+1_156134529_G_A,chr1:156134529:G>A,LMNA,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9853691135754148
+1_156136123_T_A,chr1:156136123:T>A,LMNA,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9934706699486466
+1_156115275_G_A,chr1:156115275:G>A,LMNA,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9952907461959685
+1_156134977_T_C,chr1:156134977:T>C,LMNA,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.992258062945599
+1_156137234_T_C,chr1:156137234:T>C,LMNA,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9800304914038566
+1_156137237_G_A,chr1:156137237:G>A,LMNA,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9995410582954465
+1_156134795_A_G,chr1:156134795:A>G,LMNA,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9379021549736937
+1_156137651_C_G,chr1:156137651:C>G,LMNA,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9868205544165263
+1_156137642_T_G,chr1:156137642:T>G,LMNA,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9758581549629999
+1_156137237_G_C,chr1:156137237:G>C,LMNA,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9774160083770341
+11_47332975_T_C,chr11:47332975:T>C,MYBPC3,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9990129994153862
+11_47339792_T_C,chr11:47339792:T>C,MYBPC3,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9972271191700938
+11_47332974_C_T,chr11:47332974:C>T,MYBPC3,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9662847096876812
+11_47349924_T_C,chr11:47349924:T>C,MYBPC3,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9701667797205372
+11_47346206_C_A,chr11:47346206:C>A,MYBPC3,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9692644710322967
+11_47343314_C_T,chr11:47343314:C>T,MYBPC3,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.9904834902765068
+11_47345754_G_A,chr11:47345754:G>A,MYBPC3,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.8496244009793992
+11_47343342_C_T,chr11:47343342:C>T,MYBPC3,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.35311571946607495
+11_47340403_G_A,chr11:47340403:G>A,MYBPC3,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.515777607745919
+11_47338293_C_T,chr11:47338293:C>T,MYBPC3,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.03294837622069106
+11_47346378_C_T,chr11:47346378:C>T,MYBPC3,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.6279569105694438
+11_47333552_C_T,chr11:47333552:C>T,MYBPC3,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9987695348745913
+11_47347854_C_A,chr11:47347854:C>A,MYBPC3,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9951316638598922
+11_47350009_C_G,chr11:47350009:C>G,MYBPC3,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9518913990651833
+11_47333189_C_G,chr11:47333189:C>G,MYBPC3,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.8124067563854529
+14_23414006_C_G,chr14:23414006:C>G,MYH7,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9795908844399409
+14_23418408_T_G,chr14:23418408:T>G,MYH7,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9823650472904828
+14_23431584_C_T,chr14:23431584:C>T,MYH7,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9779050007821454
+14_23431584_C_A,chr14:23431584:C>A,MYH7,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9751598929106322
+14_23431584_C_G,chr14:23431584:C>G,MYH7,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9761388031662293
+14_23414002_C_G,chr14:23414002:C>G,MYH7,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.8727585388043789
+12_32824163_C_G,chr12:32824163:C>G,PKP2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9819771083626517
+12_32802402_C_T,chr12:32802402:C>T,PKP2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9880618743920164
+12_32869064_T_C,chr12:32869064:T>C,PKP2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9912449484462973
+12_32824164_T_C,chr12:32824164:T>C,PKP2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9755726227857163
+12_32877845_C_T,chr12:32877845:C>T,PKP2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9945618571900126
+12_32843197_G_A,chr12:32843197:G>A,PKP2,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.13233275987689253
+12_32796105_T_G,chr12:32796105:T>G,PKP2,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9275322705627441
+6_42704613_T_A,chr6:42704613:T>A,PRPH2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9752733296058603
+6_42704612_C_T,chr6:42704612:C>T,PRPH2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9990646566970538
+6_42704364_C_A,chr6:42704364:C>A,PRPH2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9859163191235797
+6_42704612_C_G,chr6:42704612:C>G,PRPH2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9949853894445233
+6_42704364_C_T,chr6:42704364:C>T,PRPH2,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9988392503057877
+6_42704362_T_A,chr6:42704362:T>A,PRPH2,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9454563548032375
+6_42698511_G_C,chr6:42698511:G>C,PRPH2,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.8549856171474752
+3_38557230_C_T,chr3:38557230:C>T,SCN5A,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9664498587601571
+3_38576660_C_A,chr3:38576660:C>A,SCN5A,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9876355016271545
+3_38606668_C_T,chr3:38606668:C>T,SCN5A,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9864397467002869
+3_38599051_C_T,chr3:38599051:C>T,SCN5A,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9635357400366673
+3_38562414_C_T,chr3:38562414:C>T,SCN5A,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9834711754629255
+3_38608217_G_C,chr3:38608217:G>C,SCN5A,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9693306276002703
+3_38554274_C_T,chr3:38554274:C>T,SCN5A,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9984696298413638
+1_216364952_C_A,chr1:216364952:C>A,USH2A,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9728261461650529
+1_215877882_T_C,chr1:215877882:T>C,USH2A,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9976026251588918
+1_216365087_T_C,chr1:216365087:T>C,USH2A,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9936727524321991
+1_215934796_C_A,chr1:215934796:C>A,USH2A,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.8898172069566123
+1_216000402_C_T,chr1:216000402:C>T,USH2A,canonical_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9984230130216447
+1_215891198_T_C,chr1:215891198:T>C,USH2A,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.8353969173607324
+1_215794441_T_C,chr1:215794441:T>C,USH2A,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.8380322285822518
+1_215653970_T_C,chr1:215653970:T>C,USH2A,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.8141794945144527
+1_215866379_G_A,chr1:215866379:G>A,USH2A,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.7157037394404334
+1_215963842_T_C,chr1:215963842:T>C,USH2A,deep_intronic,PLP,1,Combined external+Atlas+AG2 (full209),0.25071677453639724
+1_215879104_A_G,chr1:215879104:A>G,USH2A,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.8078609414856747
+1_215675619_A_T,chr1:215675619:A>T,USH2A,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.6429616515526502
+1_215867179_T_C,chr1:215867179:T>C,USH2A,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9655518518979908
+1_215758592_T_A,chr1:215758592:T>A,USH2A,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.8835974997467547
+1_216000398_C_T,chr1:216000398:C>T,USH2A,near_splice,PLP,1,Combined external+Atlas+AG2 (full209),0.9909891694115137
+12_88141308_C_T,chr12:88141308:C>T,CEP290,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.22840897688621806
+12_88053632_T_C,chr12:88053632:T>C,CEP290,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.025811106908277204
+12_88089015_C_T,chr12:88089015:C>T,CEP290,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.09614570756634509
+11_47334015_G_A,chr11:47334015:G>A,MYBPC3,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.1284530503639725
+1_237610747_C_T,chr1:237610747:C>T,RYR2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.07780277227978585
+12_88106914_A_G,chr12:88106914:A>G,CEP290,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.9353039825005481
+12_88111688_T_C,chr12:88111688:T>C,CEP290,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.012943547605482891
+12_88121172_G_C,chr12:88121172:G>C,CEP290,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.09661272491927243
+11_2777967_C_T,chr11:2777967:C>T,KCNQ1,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.015713486489626408
+1_237492944_C_A,chr1:237492944:C>A,RYR2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.13173372673431963
+11_47342949_G_T,chr11:47342949:G>T,MYBPC3,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.07789526160551752
+1_94029434_A_G,chr1:94029434:A>G,ABCA4,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.07694807313272257
+12_32879041_A_G,chr12:32879041:A>G,PKP2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.07663203804604753
+3_38599055_G_A,chr3:38599055:G>A,SCN5A,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.09656994835637332
+1_156136139_C_T,chr1:156136139:C>T,LMNA,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.06367876076320454
+1_215790050_A_G,chr1:215790050:A>G,USH2A,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.07049691775051654
+1_216175493_G_A,chr1:216175493:G>A,USH2A,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.09703533732009523
+14_23426092_A_C,chr14:23426092:A>C,MYH7,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.18954945763740022
+11_47335857_T_C,chr11:47335857:T>C,MYBPC3,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.020925339854239288
+1_237364350_C_T,chr1:237364350:C>T,RYR2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.10217310227756861
+1_237634874_C_T,chr1:237634874:C>T,RYR2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.016292254324323442
+7_150947518_C_T,chr7:150947518:C>T,KCNH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.1132212725201208
+7_150974954_G_A,chr7:150974954:G>A,KCNH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.08240479604243751
+1_237454376_T_C,chr1:237454376:T>C,RYR2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.05954238502705733
+14_23419469_T_A,chr14:23419469:T>A,MYH7,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.037930117538137235
+7_150947063_G_A,chr7:150947063:G>A,KCNH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.09027642865120622
+14_23413998_G_T,chr14:23413998:G>T,MYH7,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.01509265448656377
+11_2570766_C_T,chr11:2570766:C>T,KCNQ1,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.05347959102681692
+3_38556587_G_A,chr3:38556587:G>A,SCN5A,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.04694310474875108
+14_23426759_C_T,chr14:23426759:C>T,MYH7,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.06921643884294303
+3_38620981_A_G,chr3:38620981:A>G,SCN5A,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.12668631288321566
+1_215628807_A_G,chr1:215628807:A>G,USH2A,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.061543771599621926
+3_38609982_A_G,chr3:38609982:A>G,SCN5A,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.06358011147631931
+1_156135319_C_T,chr1:156135319:C>T,LMNA,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.06426815074363264
+12_32879043_G_T,chr12:32879043:G>T,PKP2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.07856825912495699
+14_23419307_C_T,chr14:23419307:C>T,MYH7,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.07745571872132109
+11_2775956_G_A,chr11:2775956:G>A,KCNQ1,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.057782990092234775
+3_38609973_G_A,chr3:38609973:G>A,SCN5A,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.08496059304896808
+1_156134797_C_G,chr1:156134797:C>G,LMNA,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.11195595943854926
+12_32896491_G_A,chr12:32896491:G>A,PKP2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.01929074847469866
+7_150948550_C_T,chr7:150948550:C>T,KCNH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.020636988280106596
+7_150947068_T_C,chr7:150947068:T>C,KCNH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.06597573533103876
+11_47335213_G_A,chr11:47335213:G>A,MYBPC3,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.08144372354013803
+11_47341047_A_G,chr11:47341047:A>G,MYBPC3,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.007725153834339714
+1_215867190_A_G,chr1:215867190:A>G,USH2A,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.022268107293617584
+11_2775955_C_T,chr11:2775955:C>T,KCNQ1,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.030666675927797288
+12_32879036_C_T,chr12:32879036:C>T,PKP2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.05625195594483984
+1_216292156_G_C,chr1:216292156:G>C,USH2A,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.025932183788241782
+1_156137035_G_A,chr1:156137035:G>A,LMNA,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.11920200521680961
+1_94031136_C_T,chr1:94031136:C>T,ABCA4,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.04506709531854118
+1_156136908_A_G,chr1:156136908:A>G,LMNA,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.020113739260190742
+11_2587561_C_T,chr11:2587561:C>T,KCNQ1,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.06309774212558465
+12_32850992_C_T,chr12:32850992:C>T,PKP2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.05643921380230209
+1_94008215_G_A,chr1:94008215:G>A,ABCA4,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.10203426056867208
+1_94010935_C_T,chr1:94010935:C>T,ABCA4,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.050679765462275594
+3_38550320_C_T,chr3:38550320:C>T,SCN5A,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.10123757117017909
+1_94001848_C_T,chr1:94001848:C>T,ABCA4,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.15272770579971454
+12_32843324_G_T,chr12:32843324:G>T,PKP2,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.14347093355069523
+11_47341113_C_T,chr11:47341113:C>T,MYBPC3,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.1993526434539213
+1_94111363_C_A,chr1:94111363:C>A,ABCA4,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.05552747052570884
+1_156137768_C_T,chr1:156137768:C>T,LMNA,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.1580317636421885
+11_47343168_T_G,chr11:47343168:T>G,MYBPC3,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.024330065782736936
+3_38550315_C_T,chr3:38550315:C>T,SCN5A,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.011936336421643424
+11_47347064_C_A,chr11:47347064:C>A,MYBPC3,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.07847157518624556
+6_42704345_C_G,chr6:42704345:C>G,PRPH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.11267130351209086
+6_42704346_C_A,chr6:42704346:C>A,PRPH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.09198586386153493
+12_32843317_T_C,chr12:32843317:T>C,PKP2,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.06669505755364744
+6_42704346_C_G,chr6:42704346:C>G,PRPH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.08713097144084281
+1_156114891_C_T,chr1:156114891:C>T,LMNA,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.016886010845963917
+14_23435633_G_A,chr14:23435633:G>A,MYH7,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.13389403164148164
+12_88141316_C_T,chr12:88141316:C>T,CEP290,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.010479262482337132
+6_42721738_A_G,chr6:42721738:A>G,PRPH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.06434385540719043
+1_156114772_C_A,chr1:156114772:C>A,LMNA,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.16291881347432008
+12_88141906_C_T,chr12:88141906:C>T,CEP290,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.13542590380107009
+1_94121086_C_A,chr1:94121086:C>A,ABCA4,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.30199768161933704
+6_42704355_C_T,chr6:42704355:C>T,PRPH2,near_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.06335717391540165
+14_23434209_G_A,chr14:23434209:G>A,MYH7,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.10845693069967856
+11_47331696_G_A,chr11:47331696:G>A,MYBPC3,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.033566205976556136
+7_150945348_C_G,chr7:150945348:C>G,KCNH2,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.210995979599777
+12_32896763_T_G,chr12:32896763:T>G,PKP2,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.1634342148489778
+1_156114877_C_T,chr1:156114877:C>T,LMNA,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.051902850635528526
+1_156114771_C_A,chr1:156114771:C>A,LMNA,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.1433580625538368
+1_237388086_G_A,chr1:237388086:G>A,RYR2,canonical_splice,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.9992582528635022
+14_23435624_G_C,chr14:23435624:G>C,MYH7,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.09928366804429739
+14_23434214_T_C,chr14:23434214:T>C,MYH7,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.2420996638327512
+1_94121059_C_G,chr1:94121059:C>G,ABCA4,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.36681581903263644
+14_23412853_G_A,chr14:23412853:G>A,MYH7,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.055230391176280313
+1_156139855_G_A,chr1:156139855:G>A,LMNA,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.13076943009112174
+7_150977941_C_T,chr7:150977941:C>T,KCNH2,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.17426217085484236
+11_47331429_T_C,chr11:47331429:T>C,MYBPC3,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.21225902337656946
+1_93993225_C_T,chr1:93993225:C>T,ABCA4,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.04045609902421085
+6_42704669_T_G,chr6:42704669:T>G,PRPH2,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.13305692844827408
+7_150977938_G_A,chr7:150977938:G>A,KCNH2,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.018976184795760197
+1_93993222_G_A,chr1:93993222:G>A,ABCA4,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.4194437240093734
+7_150977932_C_T,chr7:150977932:C>T,KCNH2,utr,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.2316177062007538
+1_94028343_A_T,chr1:94028343:A>T,ABCA4,deep_intronic,BLB_rare,0,Combined external+Atlas+AG2 (full209),0.07366297865865234

@@ -1,0 +1,24 @@
+{
+  "n_candidates": 33,
+  "n_conditions": 2,
+  "n_summary_rows": 66,
+  "n_ism_variant_rows": 1386,
+  "n_errors": 0,
+  "scorers": [
+    "SPLICE_SITE_USAGE",
+    "SPLICE_JUNCTIONS",
+    "RNA_SEQ"
+  ],
+  "window_bp": 7,
+  "conditions": [
+    "CL:0000182",
+    "UBERON:0000948_CL:0002098",
+    "UBERON:0000966"
+  ],
+  "notes": [
+    "7 bp window centered on each candidate SNV; all SNVs include the candidate itself.",
+    "Disease condition is heart regular cardiac myocyte for domain1 genes and retina for domain2 genes; hepatocyte is the control.",
+    "Effect values are maximum absolute AlphaGenome v2 raw scores for the target gene (or all genes for all_gene_max_abs_any).",
+    "Exploratory live AlphaGenome ISM; not experimental validation or clinical evidence."
+  ]
+}

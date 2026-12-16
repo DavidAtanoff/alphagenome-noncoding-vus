@@ -1,0 +1,26 @@
+subset,predictor,n,n_plp,n_blb,auroc
+all_plp_vs_blb,SpliceAI max delta,103,75,28,0.9992857142857143
+all_plp_vs_blb,Pangolin max,34,26,8,1.0
+all_plp_vs_blb,Atlas AVI raw (Broad lookup),103,75,28,1.0
+all_plp_vs_blb,Atlas AVI Phred (Broad lookup),103,75,28,1.0
+all_plp_vs_blb,CADD v1.7 PHRED,103,75,28,0.979047619047619
+criteria_mentioned_any_assertion,SpliceAI max delta,103,75,28,0.9992857142857143
+criteria_mentioned_any_assertion,Pangolin max,34,26,8,1.0
+criteria_mentioned_any_assertion,Atlas AVI raw (Broad lookup),103,75,28,1.0
+criteria_mentioned_any_assertion,Atlas AVI Phred (Broad lookup),103,75,28,1.0
+criteria_mentioned_any_assertion,CADD v1.7 PHRED,103,75,28,0.979047619047619
+criteria_mentioned_with_pp3_bp4,SpliceAI max delta,44,16,28,0.9966517857142857
+criteria_mentioned_with_pp3_bp4,Pangolin max,10,2,8,1.0
+criteria_mentioned_with_pp3_bp4,Atlas AVI raw (Broad lookup),44,16,28,1.0
+criteria_mentioned_with_pp3_bp4,Atlas AVI Phred (Broad lookup),44,16,28,1.0
+criteria_mentioned_with_pp3_bp4,CADD v1.7 PHRED,44,16,28,0.9084821428571428
+criteria_mentioned_without_pp3_bp4,SpliceAI max delta,59,59,0,
+criteria_mentioned_without_pp3_bp4,Pangolin max,24,24,0,
+criteria_mentioned_without_pp3_bp4,Atlas AVI raw (Broad lookup),59,59,0,
+criteria_mentioned_without_pp3_bp4,Atlas AVI Phred (Broad lookup),59,59,0,
+criteria_mentioned_without_pp3_bp4,CADD v1.7 PHRED,59,59,0,
+expert_panel_comment_no_pp3_bp4,SpliceAI max delta,60,60,0,
+expert_panel_comment_no_pp3_bp4,Pangolin max,24,24,0,
+expert_panel_comment_no_pp3_bp4,Atlas AVI raw (Broad lookup),60,60,0,
+expert_panel_comment_no_pp3_bp4,Atlas AVI Phred (Broad lookup),60,60,0,
+expert_panel_comment_no_pp3_bp4,CADD v1.7 PHRED,60,60,0,

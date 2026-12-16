@@ -1,0 +1,27 @@
+{
+  "n_deep_intronic_snvs": 1728,
+  "n_deep_plp_snvs": 39,
+  "n_deep_blb_rare_snvs_available": 199,
+  "n_matched_pairs": 39,
+  "n_cohort_variants": 78,
+  "n_same_gene_matches": 39,
+  "pairs_by_gene": {
+    "ABCA4": 20,
+    "MYBPC3": 10,
+    "USH2A": 5,
+    "CEP290": 3,
+    "PKP2": 1
+  },
+  "cohort_domains": {
+    "domain2": 56,
+    "domain1": 22
+  },
+  "plp_rare_count": 36,
+  "timestamp": "2026-12-16T17:50:21Z",
+  "notes": [
+    "All deep-intronic ClinVar SNVs in the v2 pull were annotated with gnomAD v4.",
+    "All P/LP deep-intronic SNVs were retained; B/LB controls were restricted to rare variants where available.",
+    "Controls were greedily matched 1:1 on gene, domain, and distance-to-splice similarity.",
+    "Deep-intronic here means >20 bp from the nearest exon boundary in the MANE transcript (see v2 mechanistic_class)."
+  ]
+}

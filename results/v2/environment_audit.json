@@ -1,0 +1,199 @@
+{
+  "generated_utc": "2026-12-16T12:20:04Z",
+  "alpha_key_env_names_checked": [
+    "ALPHA_GENOME_API_KEY",
+    "ALPHAGENOME_API_KEY"
+  ],
+  "alpha_key_present": true,
+  "sdk": {
+    "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "alphagenome": "2.1.0",
+      "anndata": "0.14.0",
+      "pandas": "3.0.3",
+      "numpy": "2.5.1",
+      "scipy": "1.18.0",
+      "scikit-learn": "1.9.0",
+      "matplotlib": "3.11.1",
+      "requests": "2.34.2",
+      "cellxgene-census": null,
+      "tiledbsoma": null,
+      "statsmodels": null,
+      "pysam": null
+    },
+    "alphagenome_models_v2": {
+      "dna_client_class": "DnaClient",
+      "constants": {
+        "MAX_CONDITIONING_CELLS": 256,
+        "MAX_ENCODE_CELLS_PER_REQUEST": 1000,
+        "MAX_ISM_INTERVAL_WIDTH": 10,
+        "MAX_VARIANT_SCORERS_PER_REQUEST": 23,
+        "SUPPORTED_SEQUENCE_LENGTHS": {
+          "SEQUENCE_LENGTH_16KB": 16384,
+          "SEQUENCE_LENGTH_100KB": 131072,
+          "SEQUENCE_LENGTH_500KB": 524288,
+          "SEQUENCE_LENGTH_1MB": 1048576
+        }
+      },
+      "output_types": [
+        "ATAC",
+        "CAGE",
+        "CELL_EMBEDDINGS",
+        "CHIP_HISTONE",
+        "CHIP_TF",
+        "CONTACT_MAPS",
+        "DNASE",
+        "METHYLATION",
+        "RNA_SEQ",
+        "SC_ATAC",
+        "SC_GENE_EXPRESSION",
+        "SC_GENE_EXPRESSION_DENOISED",
+        "SPLICE_JUNCTIONS",
+        "SPLICE_SITES",
+        "SPLICE_SITE_USAGE"
+      ],
+      "recommended_scorers": [
+        "ATAC",
+        "ATAC_ACTIVE",
+        "CAGE",
+        "CAGE_ACTIVE",
+        "CHIP_HISTONE",
+        "CHIP_HISTONE_ACTIVE",
+        "CHIP_TF",
+        "CHIP_TF_ACTIVE",
+        "CONTACT_MAPS",
+        "DNASE",
+        "DNASE_ACTIVE",
+        "METHYLATION",
+        "POLYADENYLATION",
+        "RNA_SEQ",
+        "RNA_SEQ_ACTIVE",
+        "SC_ATAC",
+        "SC_ATAC_ACTIVE",
+        "SC_GENE_EXPRESSION",
+        "SC_GENE_EXPRESSION_ACTIVE",
+        "SC_GENE_EXPRESSION_DENOISED",
+        "SPLICE_JUNCTIONS",
+        "SPLICE_SITES",
+        "SPLICE_SITE_USAGE"
+      ],
+      "cell_conditioning_only_output_types": [
+        "OutputType.SC_GENE_EXPRESSION_DENOISED"
+      ],
+      "methods": {
+        "score_variant": {
+          "signature": "(self, interval: alphagenome.data.genome.Interval, variant: alphagenome.data.genome.Variant, condition: alphagenome.models.v2.model_condition.ModelCondition | str | None = None, variant_scorers: collections.abc.Sequence[alphagenome.models.v2.variant_scorers.CenterMaskScorer | alphagenome.models.v2.variant_scorers.ContactMapScorer | alphagenome.models.v2.variant_scorers.GeneMaskLFCScorer | alphagenome.models.v2.variant_scorers.GeneMaskActiveScorer | alphagenome.models.v2.variant_scorers.GeneMaskSplicingScorer | alphagenome.models.v2.variant_scorers.MethylationScorer | alphagenome.models.v2.variant_scorers.PolyadenylationScorer | alphagenome.models.v2.variant_scorers.SpliceJunctionScorer] = (), *, organism: alphagenome.models.v2.organism.Organism = <Organism.HOMO_SAPIENS: 9606>, cell_conditioning: anndata.AnnData | None = None, cell_condition_name: str | None = None) -> list[anndata.AnnData]",
+          "doc_summary": "Generate variant scores for a single given DNA variant."
+        },
+        "predict_variant": {
+          "signature": "(self, interval: alphagenome.data.genome.Interval, variant: alphagenome.data.genome.Variant, *, organism: alphagenome.models.v2.organism.Organism = <Organism.HOMO_SAPIENS: 9606>, requested_outputs: collections.abc.Iterable[alphagenome.models.v2.dna_output.OutputType], condition: alphagenome.models.v2.model_condition.ModelCondition | str | None = None, cell_conditioning: anndata.AnnData | None = None, cell_condition_name: str | None = None) -> alphagenome.models.v2.dna_output.VariantOutput",
+          "doc_summary": "Generate predictions for a given DNA variant."
+        },
+        "predict_sequence": {
+          "signature": "(self, sequence: str, *, organism: alphagenome.models.v2.organism.Organism = <Organism.HOMO_SAPIENS: 9606>, requested_outputs: collections.abc.Iterable[alphagenome.models.v2.dna_output.OutputType], condition: alphagenome.models.v2.model_condition.ModelCondition | str | None = None, interval: alphagenome.data.genome.Interval | None = None, cell_conditioning: anndata.AnnData | None = None, cell_condition_name: str | None = None) -> alphagenome.models.v2.dna_output.Output",
+          "doc_summary": "Generate predictions for a given DNA sequence."
+        },
+        "score_ism_variants": {
+          "signature": "(self, interval: alphagenome.data.genome.Interval, ism_interval: alphagenome.data.genome.Interval, condition: alphagenome.models.v2.model_condition.ModelCondition | str | None = None, variant_scorers: collections.abc.Sequence[alphagenome.models.v2.variant_scorers.CenterMaskScorer | alphagenome.models.v2.variant_scorers.ContactMapScorer | alphagenome.models.v2.variant_scorers.GeneMaskLFCScorer | alphagenome.models.v2.variant_scorers.GeneMaskActiveScorer | alphagenome.models.v2.variant_scorers.GeneMaskSplicingScorer | alphagenome.models.v2.variant_scorers.MethylationScorer | alphagenome.models.v2.variant_scorers.PolyadenylationScorer | alphagenome.models.v2.variant_scorers.SpliceJunctionScorer] = (), *, interval_variant: alphagenome.data.genome.Variant | None = None, organism: alphagenome.models.v2.organism.Organism = <Organism.HOMO_SAPIENS: 9606>, progress_bar: bool = True, max_workers: int = 5, cell_conditioning: anndata.AnnData | None = None, cell_condition_name: str | None = None) -> list[list[anndata.AnnData]]",
+          "doc_summary": "Generate in silico mutagenesis (ISM) variant scores for a given interval."
+        },
+        "predict_interval_gradients": {
+          "signature": "(self, gene_id: str, *, organism: alphagenome.models.v2.organism.Organism = <Organism.HOMO_SAPIENS: 9606>, requested_output: alphagenome.models.v2.dna_output.OutputType, sequence_length: int = 1048576, condition: alphagenome.models.v2.model_condition.ModelCondition | str | None = None, cell_conditioning: anndata.AnnData | None = None, cell_condition_name: str | None = None) -> alphagenome.models.v2.dna_output.InputGradientsOutput",
+          "doc_summary": "Generate input gradients of a gene's predicted expression."
+        },
+        "predict_interval_gradients_batch": {
+          "signature": "(self, gene_ids: str | collections.abc.Sequence[str], *, organism: alphagenome.models.v2.organism.Organism = <Organism.HOMO_SAPIENS: 9606>, requested_output: alphagenome.models.v2.dna_output.OutputType, sequence_length: int, conditions: collections.abc.Sequence[alphagenome.models.v2.model_condition.ModelCondition | str] | None = None, cell_conditionings: collections.abc.Sequence[anndata.AnnData] | None = None, cell_condition_names: collections.abc.Sequence[str] | None = None, progress_bar: bool = True, max_workers: int = 5) -> list[alphagenome.models.v2.dna_output.InputGradientsOutput]",
+          "doc_summary": "Generate input gradients for a batch of genes and/or conditions."
+        },
+        "predict_variants": {
+          "signature": "(self, intervals: alphagenome.data.genome.Interval | collections.abc.Sequence[alphagenome.data.genome.Interval], variants: collections.abc.Sequence[alphagenome.data.genome.Variant], conditions: collections.abc.Sequence[alphagenome.models.v2.model_condition.ModelCondition | str] | None = None, *, organism: alphagenome.models.v2.organism.Organism = <Organism.HOMO_SAPIENS: 9606>, requested_outputs: collections.abc.Iterable[alphagenome.models.v2.dna_output.OutputType], cell_conditionings: collections.abc.Sequence[anndata.AnnData] | None = None, cell_condition_names: collections.abc.Sequence[str] | None = None, progress_bar: bool = True, max_workers: int = 5) -> list[alphagenome.models.v2.dna_output.VariantOutput]",
+          "doc_summary": "Generate predictions for a batch of DNA variants."
+        },
+        "supported_conditions": {
+          "signature": "(self, organism: alphagenome.models.v2.organism.Organism = <Organism.HOMO_SAPIENS: 9606>) -> pandas.DataFrame",
+          "doc_summary": "List reference conditions with the imputation mode of each output type."
+        },
+        "encode_cells": {
+          "signature": "(self, cells: anndata.AnnData, *, progress_bar: bool = True, max_workers: int = 5) -> numpy.ndarray",
+          "doc_summary": "Encode single-cell count profiles into AlphaGenome 2 latent embeddings."
+        }
+      }
+    },
+    "atlas_methods": [
+      "query_interval",
+      "query_variant",
+      "query_variants",
+      "scorer_metadata"
+    ],
+    "alphagenome_api_key_present": true,
+    "interpretation_modules": {
+      "enhancer_scoring": [
+        "DEFAULT_GRADIENT_SCORE_THRESHOLDS",
+        "Literal",
+        "Mapping",
+        "Sequence",
+        "assign_consensus_enhancers",
+        "dna_output",
+        "gene_annotation",
+        "genome",
+        "get_active_enhancers",
+        "np",
+        "pd",
+        "score_enhancers",
+        "tile_interval",
+        "track_data",
+        "types"
+      ],
+      "ism": [
+        "Sequence",
+        "genome",
+        "ism_matrix",
+        "ism_variants",
+        "np"
+      ]
+    }
+  },
+  "public_endpoint_probes": {
+    "vep_rest": {
+      "status_code": 200,
+      "ok": true,
+      "elapsed_s": 14.96,
+      "excerpt": "[{\"end\":156137033,\"colocated_variants\":[{\"allele_string\":\"HGMD_MUTATION\",\"phenotype_or_disease\":1,\"id\":\"CS063326\",\"strand\":1,\"seq_region_name\":\"1\",\"end\":156137033,\"start\":156137033}],\"start\":156137033,\"seq_region_name\":\"1\",\"allele_string\":\"G/T\",\"strand\":1,\"id\":\".\",\"most_severe_consequence\":\"splice_d"
+    },
+    "gnomad_graphql": {
+      "status_code": 200,
+      "ok": true,
+      "elapsed_s": 0.15,
+      "excerpt": "{\"data\":{\"gene\":{\"gene_id\":\"ENSG00000160789\"}}}"
+    },
+    "ucsc_api": {
+      "status_code": 200,
+      "ok": true,
+      "elapsed_s": 0.4,
+      "excerpt": "{ \"downloadTime\": \"2026:12:16T12:20:21Z\", \"downloadTimeStamp\": 1797423621, \"genome\": \"hg38\", \"dataTime\": \"2015-05-08T16:02:02\", \"dataTimeStamp\": 1431126122, \"trackType\": \"wig -20 7.532\", \"track\": \"phyloP100way\", \"start\": 156137032, \"end\": 156137034, \"chrom\": \"chr1\", \"phyloP100way\": [ { \"chrom\": \"chr"
+    },
+    "score_lookup": {
+      "status_code": 200,
+      "ok": true,
+      "elapsed_s": 0.2,
+      "excerpt": "{\"variant\":{\"hg\":\"38\",\"chrom\":\"chr1\",\"pos\":156137033,\"ref\":\"G\",\"alt\":\"T\"},\"scores\":{\"alphagenome_avi\":{\"rawScore\":1.807,\"phredScore\":33.17}},\"errors\":[]}"
+    },
+    "pangolin_lookup": {
+      "status_code": 200,
+      "ok": true,
+      "elapsed_s": 0.3,
+      "excerpt": "{\"variant\": \"chr6-42721749-C-A\", \"hg\": \"38\", \"genomeVersion\": \"38\", \"chrom\": \"6\", \"pos\": 42721749, \"ref\": \"C\", \"alt\": \"A\", \"distance\": 500, \"mask\": \"False\", \"scores\": [{\"DS_SG\": \"0.145\", \"DS_SL\": \"-0.739\", \"DP_SG\": -17, \"DP_SL\": 5, \"SG_REF\": \"0.055\", \"SG_ALT\": \"0.199\", \"SL_REF\": \"0.819\", \"SL_ALT\": \""
+    },
+    "mavedb_api": {
+      "status_code": 200,
+      "ok": true,
+      "elapsed_s": 0.92,
+      "excerpt": "{\"scoreSets\":[{\"urn\":\"urn:mavedb:00001333-a-5\",\"title\":\"LMNA protein abundance in hiPSCs (C-terminal antibody)\",\"shortDescription\":\"Lamin A protein abundance in human iPSCs, measured by immunostaining with a C-terminal Lamin A antibody followed by FACS into quartiles of signal.\",\"publishedDate\":\"202"
+    }
+  },
+  "notes": [
+    "API keys are read only from the environment and never written to disk.",
+    "AlphaGenome outputs are used for non-commercial research only; no model training on model outputs."
+  ]
+}

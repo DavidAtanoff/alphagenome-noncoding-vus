@@ -1,0 +1,18 @@
+{
+  "source": "https://raw.githubusercontent.com/kircherlab/MPRA_SaturationMutagenesis/master/data/elements.tsv.gz",
+  "source_citation": "Kircher et al. Nat Commun 2019;10:3583 (doi:10.1038/s41467-019-11526-w)",
+  "n_all_grch38_snv": 20594,
+  "n_subset": 200,
+  "subset_pos": 100,
+  "subset_neg": 100,
+  "strata": {
+    "nonliver_neutral": 50,
+    "liver_neutral": 50,
+    "liver_strong": 50,
+    "nonliver_strong": 50
+  },
+  "n_elements": 27,
+  "n_liver_elements": 6,
+  "label_definition": "strong = p<1e-5 and |Coefficient|>=0.1; neutral = p>0.1 and |Coefficient|<0.05",
+  "timestamp": "2026-12-16T21:28:15Z"
+}

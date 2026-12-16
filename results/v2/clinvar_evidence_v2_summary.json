@@ -1,0 +1,535 @@
+{
+  "n_primary_rare": 209,
+  "n_unique_uids": 209,
+  "n_xml_fetched_ok": 209,
+  "n_xml_fetch_errors": 0,
+  "n_any_criteria_mentioned": 46,
+  "n_pp3_bp4_mentioned": 15,
+  "n_criteria_without_pp3_bp4": 31,
+  "n_expert_panel_assertion": 20,
+  "n_expert_panel_pp3_bp4": 5,
+  "n_expert_panel_without_pp3_bp4": 15,
+  "n_computational_narrative": 88,
+  "n_assertions_total": 990,
+  "n_assertions_with_criteria": 121,
+  "n_assertions_with_pp3_bp4": 32,
+  "n_assertions_with_comments": 561,
+  "subset_counts": {
+    "all_primary": {
+      "n": 209,
+      "n_plp": 113,
+      "n_blb": 96
+    },
+    "criteria_mentioned": {
+      "n": 46,
+      "n_plp": 44,
+      "n_blb": 2
+    },
+    "criteria_mentioned_pp3_bp4": {
+      "n": 15,
+      "n_plp": 13,
+      "n_blb": 2
+    },
+    "criteria_mentioned_no_pp3_bp4": {
+      "n": 31,
+      "n_plp": 31,
+      "n_blb": 0
+    },
+    "expert_panel_assertion": {
+      "n": 20,
+      "n_plp": 18,
+      "n_blb": 2
+    },
+    "expert_panel_no_pp3_bp4": {
+      "n": 15,
+      "n_plp": 15,
+      "n_blb": 0
+    },
+    "any_comment": {
+      "n": 165,
+      "n_plp": 109,
+      "n_blb": 56
+    },
+    "any_comment_no_pp3_bp4": {
+      "n": 150,
+      "n_plp": 96,
+      "n_blb": 54
+    },
+    "computational_narrative": {
+      "n": 88,
+      "n_plp": 65,
+      "n_blb": 23
+    }
+  },
+  "criteria_codes_found": [
+    "BP2",
+    "BP4",
+    "BS1",
+    "BS4",
+    "PM2",
+    "PM3",
+    "PM4",
+    "PP1",
+    "PP3",
+    "PP4",
+    "PP5",
+    "PS1",
+    "PS2",
+    "PS3",
+    "PS4",
+    "PVS1"
+  ],
+  "pp3_bp4_codes_found": [
+    "BP4",
+    "PP3"
+  ],
+  "top_metrics": [
+    {
+      "subset": "all_primary",
+      "predictor": "pangolin_max",
+      "n": 209,
+      "n_plp": 113,
+      "n_blb": 96,
+      "auroc": 0.9814251474926254,
+      "pr_auc": 0.9810465667141531,
+      "median_plp": 0.803,
+      "median_blb": 0.017
+    },
+    {
+      "subset": "all_primary",
+      "predictor": "atlas_splice_junctions_gene_max_abs",
+      "n": 209,
+      "n_plp": 113,
+      "n_blb": 96,
+      "auroc": 0.9792588495575222,
+      "pr_auc": 0.9830504116816392,
+      "median_plp": 5.05859375,
+      "median_blb": 0.15020751953125
+    },
+    {
+      "subset": "all_primary",
+      "predictor": "spliceai_max",
+      "n": 209,
+      "n_plp": 113,
+      "n_blb": 96,
+      "auroc": 0.9678281710914455,
+      "pr_auc": 0.9697174449886019,
+      "median_plp": 0.94,
+      "median_blb": 0.0
+    },
+    {
+      "subset": "all_primary",
+      "predictor": "ag2_liver_splice_max_abs",
+      "n": 119,
+      "n_plp": 69,
+      "n_blb": 50,
+      "auroc": 0.9656521739130435,
+      "pr_auc": 0.9780215267480635,
+      "median_plp": 4.71875,
+      "median_blb": 0.113861083984375
+    },
+    {
+      "subset": "all_primary",
+      "predictor": "avi_raw",
+      "n": 209,
+      "n_plp": 113,
+      "n_blb": 96,
+      "auroc": 0.9609144542772862,
+      "pr_auc": 0.969589255274363,
+      "median_plp": 1.3908787965774536,
+      "median_blb": 0.0690984763205051
+    },
+    {
+      "subset": "all_primary",
+      "predictor": "avi_phred",
+      "n": 209,
+      "n_plp": 113,
+      "n_blb": 96,
+      "auroc": 0.9609144542772862,
+      "pr_auc": 0.969589255274363,
+      "median_plp": 27.08435784821568,
+      "median_blb": 6.967441797924586
+    },
+    {
+      "subset": "all_primary",
+      "predictor": "atlas_splice_site_usage_gene_max_abs",
+      "n": 209,
+      "n_plp": 113,
+      "n_blb": 96,
+      "auroc": 0.9580106932153392,
+      "pr_auc": 0.9679667859076144,
+      "median_plp": 0.693359375,
+      "median_blb": 0.015625
+    },
+    {
+      "subset": "all_primary",
+      "predictor": "ag2_disease_splice_max_abs",
+      "n": 119,
+      "n_plp": 69,
+      "n_blb": 50,
+      "auroc": 0.9342028985507247,
+      "pr_auc": 0.9589315633860265,
+      "median_plp": 1.6162109375,
+      "median_blb": 0.08624267578125
+    },
+    {
+      "subset": "all_primary",
+      "predictor": "cadd_phred",
+      "n": 209,
+      "n_plp": 113,
+      "n_blb": 96,
+      "auroc": 0.9021478613569323,
+      "pr_auc": 0.9207792316551465,
+      "median_plp": 27.2,
+      "median_blb": 7.0115
+    },
+    {
+      "subset": "all_primary",
+      "predictor": "phylop100way",
+      "n": 209,
+      "n_plp": 113,
+      "n_blb": 96,
+      "auroc": 0.8521847345132744,
+      "pr_auc": 0.8892238743344574,
+      "median_plp": 5.55487,
+      "median_blb": 0.005657465
+    },
+    {
+      "subset": "any_comment",
+      "predictor": "pangolin_max",
+      "n": 165,
+      "n_plp": 109,
+      "n_blb": 56,
+      "auroc": 0.9782929226736566,
+      "pr_auc": 0.9848046677683826,
+      "median_plp": 0.804,
+      "median_blb": 0.0175
+    },
+    {
+      "subset": "any_comment",
+      "predictor": "atlas_splice_junctions_gene_max_abs",
+      "n": 165,
+      "n_plp": 109,
+      "n_blb": 56,
+      "auroc": 0.9744429882044561,
+      "pr_auc": 0.9862166287973522,
+      "median_plp": 5.05859375,
+      "median_blb": 0.14569091796875
+    },
+    {
+      "subset": "any_comment",
+      "predictor": "ag2_liver_splice_max_abs",
+      "n": 99,
+      "n_plp": 67,
+      "n_blb": 32,
+      "auroc": 0.9629197761194029,
+      "pr_auc": 0.9828322318849871,
+      "median_plp": 4.734375,
+      "median_blb": 0.13531494140625
+    },
+    {
+      "subset": "any_comment",
+      "predictor": "spliceai_max",
+      "n": 165,
+      "n_plp": 109,
+      "n_blb": 56,
+      "auroc": 0.962729357798165,
+      "pr_auc": 0.974767905567406,
+      "median_plp": 0.94,
+      "median_blb": 0.0
+    },
+    {
+      "subset": "any_comment",
+      "predictor": "avi_raw",
+      "n": 165,
+      "n_plp": 109,
+      "n_blb": 56,
+      "auroc": 0.9552752293577983,
+      "pr_auc": 0.9757459611431674,
+      "median_plp": 1.431538701057434,
+      "median_blb": 0.0690984763205051
+    },
+    {
+      "subset": "any_comment",
+      "predictor": "avi_phred",
+      "n": 165,
+      "n_plp": 109,
+      "n_blb": 56,
+      "auroc": 0.9552752293577983,
+      "pr_auc": 0.9757459611431674,
+      "median_plp": 27.75241496748184,
+      "median_blb": 6.967441797924586
+    },
+    {
+      "subset": "any_comment",
+      "predictor": "atlas_splice_site_usage_gene_max_abs",
+      "n": 165,
+      "n_plp": 109,
+      "n_blb": 56,
+      "auroc": 0.951343381389253,
+      "pr_auc": 0.9732648089502776,
+      "median_plp": 0.7183322906494141,
+      "median_blb": 0.015625
+    },
+    {
+      "subset": "any_comment",
+      "predictor": "ag2_disease_splice_max_abs",
+      "n": 99,
+      "n_plp": 67,
+      "n_blb": 32,
+      "auroc": 0.9253731343283582,
+      "pr_auc": 0.9661519870484628,
+      "median_plp": 1.623046875,
+      "median_blb": 0.088104248046875
+    },
+    {
+      "subset": "any_comment",
+      "predictor": "cadd_phred",
+      "n": 165,
+      "n_plp": 109,
+      "n_blb": 56,
+      "auroc": 0.8990006553079949,
+      "pr_auc": 0.9402164021298707,
+      "median_plp": 27.2,
+      "median_blb": 6.904
+    },
+    {
+      "subset": "any_comment",
+      "predictor": "phylop100way",
+      "n": 165,
+      "n_plp": 109,
+      "n_blb": 56,
+      "auroc": 0.8482142857142857,
+      "pr_auc": 0.9146629240622239,
+      "median_plp": 5.55487,
+      "median_blb": 0.005657465
+    },
+    {
+      "subset": "any_comment_no_pp3_bp4",
+      "predictor": "pangolin_max",
+      "n": 150,
+      "n_plp": 96,
+      "n_blb": 54,
+      "auroc": 0.9770447530864197,
+      "pr_auc": 0.983372469365818,
+      "median_plp": 0.817,
+      "median_blb": 0.0175
+    },
+    {
+      "subset": "any_comment_no_pp3_bp4",
+      "predictor": "atlas_splice_junctions_gene_max_abs",
+      "n": 150,
+      "n_plp": 96,
+      "n_blb": 54,
+      "auroc": 0.972993827160494,
+      "pr_auc": 0.9844242114851055,
+      "median_plp": 5.17578125,
+      "median_blb": 0.14569091796875
+    },
+    {
+      "subset": "any_comment_no_pp3_bp4",
+      "predictor": "ag2_liver_splice_max_abs",
+      "n": 86,
+      "n_plp": 56,
+      "n_blb": 30,
+      "auroc": 0.9699404761904762,
+      "pr_auc": 0.9845438980067833,
+      "median_plp": 4.857421875,
+      "median_blb": 0.13531494140625
+    },
+    {
+      "subset": "any_comment_no_pp3_bp4",
+      "predictor": "spliceai_max",
+      "n": 150,
+      "n_plp": 96,
+      "n_blb": 54,
+      "auroc": 0.9593942901234569,
+      "pr_auc": 0.9713828961369725,
+      "median_plp": 0.95,
+      "median_blb": 0.0
+    },
+    {
+      "subset": "any_comment_no_pp3_bp4",
+      "predictor": "avi_raw",
+      "n": 150,
+      "n_plp": 96,
+      "n_blb": 54,
+      "auroc": 0.9531250000000001,
+      "pr_auc": 0.9733928302408204,
+      "median_plp": 1.4584543108940125,
+      "median_blb": 0.0690984763205051
+    },
+    {
+      "subset": "any_comment_no_pp3_bp4",
+      "predictor": "avi_phred",
+      "n": 150,
+      "n_plp": 96,
+      "n_blb": 54,
+      "auroc": 0.9531250000000001,
+      "pr_auc": 0.9733928302408204,
+      "median_plp": 28.275516064134266,
+      "median_blb": 6.967441797924586
+    },
+    {
+      "subset": "any_comment_no_pp3_bp4",
+      "predictor": "atlas_splice_site_usage_gene_max_abs",
+      "n": 150,
+      "n_plp": 96,
+      "n_blb": 54,
+      "auroc": 0.9484953703703705,
+      "pr_auc": 0.970572145414037,
+      "median_plp": 0.73583984375,
+      "median_blb": 0.015625
+    },
+    {
+      "subset": "any_comment_no_pp3_bp4",
+      "predictor": "ag2_disease_splice_max_abs",
+      "n": 86,
+      "n_plp": 56,
+      "n_blb": 30,
+      "auroc": 0.9345238095238094,
+      "pr_auc": 0.9682985081888038,
+      "median_plp": 2.203125,
+      "median_blb": 0.088104248046875
+    },
+    {
+      "subset": "any_comment_no_pp3_bp4",
+      "predictor": "cadd_phred",
+      "n": 150,
+      "n_plp": 96,
+      "n_blb": 54,
+      "auroc": 0.8999807098765432,
+      "pr_auc": 0.9370832701452586,
+      "median_plp": 28.75,
+      "median_blb": 6.904
+    },
+    {
+      "subset": "any_comment_no_pp3_bp4",
+      "predictor": "phylop100way",
+      "n": 150,
+      "n_plp": 96,
+      "n_blb": 54,
+      "auroc": 0.8627507716049382,
+      "pr_auc": 0.9156826718147049,
+      "median_plp": 5.92985,
+      "median_blb": 0.005657465
+    },
+    {
+      "subset": "computational_narrative",
+      "predictor": "spliceai_max",
+      "n": 88,
+      "n_plp": 65,
+      "n_blb": 23,
+      "auroc": 0.9672240802675586,
+      "pr_auc": 0.9802018018254892,
+      "median_plp": 0.94,
+      "median_blb": 0.0
+    },
+    {
+      "subset": "computational_narrative",
+      "predictor": "atlas_splice_junctions_gene_max_abs",
+      "n": 88,
+      "n_plp": 65,
+      "n_blb": 23,
+      "auroc": 0.9652173913043478,
+      "pr_auc": 0.986695764524234,
+      "median_plp": 5.8671875,
+      "median_blb": 0.1409912109375
+    },
+    {
+      "subset": "computational_narrative",
+      "predictor": "pangolin_max",
+      "n": 88,
+      "n_plp": 65,
+      "n_blb": 23,
+      "auroc": 0.9642140468227425,
+      "pr_auc": 0.9815980830227824,
+      "median_plp": 0.792,
+      "median_blb": 0.017
+    },
+    {
+      "subset": "computational_narrative",
+      "predictor": "atlas_splice_site_usage_gene_max_abs",
+      "n": 88,
+      "n_plp": 65,
+      "n_blb": 23,
+      "auroc": 0.9431438127090301,
+      "pr_auc": 0.9733693334870006,
+      "median_plp": 0.693359375,
+      "median_blb": 0.01953125
+    },
+    {
+      "subset": "computational_narrative",
+      "predictor": "avi_raw",
+      "n": 88,
+      "n_plp": 65,
+      "n_blb": 23,
+      "auroc": 0.9384615384615386,
+      "pr_auc": 0.9729767011156134,
+      "median_plp": 1.3477535247802734,
+      "median_blb": 0.1022788286209106
+    },
+    {
+      "subset": "computational_narrative",
+      "predictor": "avi_phred",
+      "n": 88,
+      "n_plp": 65,
+      "n_blb": 23,
+      "auroc": 0.9384615384615386,
+      "pr_auc": 0.9729767011156134,
+      "median_plp": 26.61310012194204,
+      "median_blb": 8.245401961471307
+    },
+    {
+      "subset": "computational_narrative",
+      "predictor": "ag2_liver_splice_max_abs",
+      "n": 54,
+      "n_plp": 42,
+      "n_blb": 12,
+      "auroc": 0.925595238095238,
+      "pr_auc": 0.9758774386546137,
+      "median_plp": 4.07421875,
+      "median_blb": 0.11187744140625
+    },
+    {
+      "subset": "computational_narrative",
+      "predictor": "ag2_disease_splice_max_abs",
+      "n": 54,
+      "n_plp": 42,
+      "n_blb": 12,
+      "auroc": 0.8869047619047619,
+      "pr_auc": 0.9663890398356799,
+      "median_plp": 1.580078125,
+      "median_blb": 0.104705810546875
+    },
+    {
+      "subset": "computational_narrative",
+      "predictor": "cadd_phred",
+      "n": 88,
+      "n_plp": 65,
+      "n_blb": 23,
+      "auroc": 0.8558528428093646,
+      "pr_auc": 0.924943563118569,
+      "median_plp": 23.3,
+      "median_blb": 8.779
+    },
+    {
+      "subset": "computational_narrative",
+      "predictor": "phylop100way",
+      "n": 88,
+      "n_plp": 65,
+      "n_blb": 23,
+      "auroc": 0.8160535117056856,
+      "pr_auc": 0.9066515626493055,
+      "median_plp": 5.39598,
+      "median_blb": 0.016685
+    }
+  ],
+  "notes": [
+    "Evidence codes were extracted from all ClinicalAssertion comments and attributes in ClinVar VCV XML; absence of PP3/BP4 means no explicit code was found in the submitted text, not that no computational evidence was used.",
+    "Many ClinVar submissions provide no assertion criteria or narrative comments; the criteria-mentioned subset is therefore selected and small.",
+    "Expert-panel assertion comments often describe splicing evidence in narrative form without listing ACMG criteria codes; narrative computational mentions are flagged separately.",
+    "AUROC/PR-AUC on these subsets are descriptive circularity diagnostics, not independent validation."
+  ],
+  "timestamp": "2026-12-16T18:47:03Z"
+}

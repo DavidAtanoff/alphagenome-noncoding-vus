@@ -1,0 +1,37 @@
+{
+  "dataset": "gtex_v10",
+  "n_input_variants": 722,
+  "n_in_gtex_variant_table": 78,
+  "n_with_any_eqtl": 21,
+  "n_with_any_sqtl": 9,
+  "n_with_target_gene_eqtl": 15,
+  "n_with_target_gene_sqtl": 3,
+  "n_target_gene_eqtl_in_heart": 2,
+  "n_target_gene_sqtl_in_heart": 0,
+  "n_target_gene_eqtl_in_liver": 1,
+  "n_target_gene_sqtl_in_liver": 0,
+  "target_gene_eqtl_by_cohort_role": {
+    "": 0,
+    "BLB_common": 15,
+    "BLB_rare": 0,
+    "PLP": 0,
+    "VUS": 0
+  },
+  "target_gene_sqtl_by_cohort_role": {
+    "": 0,
+    "BLB_common": 3,
+    "BLB_rare": 0,
+    "PLP": 0,
+    "VUS": 0
+  },
+  "n_total_hit_rows": 266,
+  "n_eqtl_hit_rows": 194,
+  "n_sqtl_hit_rows": 72,
+  "errors": [],
+  "retina_in_gtex_v10": false,
+  "notes": [
+    "GTEx v10 precomputed significant single-tissue eQTL/sQTL associations only; null means not significant or not tested, not evidence of no effect.",
+    "GTEx v10 has no retina tissue; retinal dystrophy genes were checked in non-retinal tissues only.",
+    "sQTL associations are intron-cluster splicing QTLs; phenotypeId identifies the sQTL phenotype."
+  ]
+}

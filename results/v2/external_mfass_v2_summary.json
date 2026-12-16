@@ -1,0 +1,30 @@
+{
+  "n_mutants_total": 28972,
+  "n_labeled_sdv": 27733,
+  "n_positive": 1050,
+  "n_negative": 26683,
+  "n_snv_labeled": 27733,
+  "n_avi_subset": 500,
+  "n_avi_subset_scored": 500,
+  "avi_subset_pos": 250,
+  "source": {
+    "mfass": "https://raw.githubusercontent.com/KosuriLab/MFASS/master/processed_data/snv",
+    "labels_and_scores": "https://raw.githubusercontent.com/brhanufen/spliceconsensus/main"
+  },
+  "notes": [
+    "MFASS experimental strong delta-PSI (SDV) label from spliceconsensus mfass_labels.csv; rows with missing SDV (1,239) excluded from metrics.",
+    "SpliceAI and Pangolin metrics use published precomputed MFASS scores from brhanufen/spliceconsensus (all 28,972 mutants scored; 27,733 labeled).",
+    "Atlas AVI is Broad public precomputed AVI lookup on a fixed-seed stratified subset of 500 labeled SNVs (250 SDV, 250 non-SDV); not full MFASS.",
+    "Metrics include AUROC, PR-AUC, recall@top-100/500/10%, and FPR at fixed sensitivity 80/90/95%.",
+    "Our full-cohort SpliceAI (AUROC 0.8193, AP 0.3208) and Pangolin (AUROC 0.8882, AP 0.4208) metrics exactly match the published spliceconsensus benchmark_summary.json (n=27,733; 1,050 positives), confirming label/score alignment.",
+    "Live AG2 was run on a fixed-seed stratified subset of 500 labeled SNVs (250 SDV, 250 non-SDV) in heart regular cardiac myocyte and hepatocyte conditions; scores summarized as all-gene maximum absolute splice/RNA effect because MFASS exons are not restricted to the 12-gene panel."
+  ],
+  "n_ag2_subset": 500,
+  "n_ag2_subset_scored_disease": 500,
+  "n_ag2_subset_scored_hepatocyte": 500,
+  "n_ag2_subset_pos": 250,
+  "ag2_paired_n": 500,
+  "ag2_n_disease_gt_hepatocyte": 281,
+  "ag2_median_disease_splice": 0.227783203125,
+  "ag2_median_hepatocyte_splice": 0.21038818359375
+}
