@@ -131,7 +131,7 @@ All calls are cached under `cache/` and `cache/second_domain/` at runtime. The r
 
 ## 5. Candidate tables (computational hypotheses only)
 
-Screening rule: VUS were scored with Atlas (`AVI_SCORE`, feature importance, splice/RNA summaries); the top 30 by Atlas AVI Phred were annotated with gnomAD; rare/absent variants (AF <1×10⁻⁴ or absent) were selected with a maximum of 2 per gene, then scored live with AlphaGenome 2 retina and hepatocyte, assigned a predicted direction, and ranked by the fixed integrated score. All shortlisted variants are **ClinVar VUS** (uncertain significance), not classified pathogenic.
+Screening rule: VUS were scored with Atlas (`AVI_SCORE`, feature importance, splice/RNA summaries); the top 50 (domain 1) or top 30 (domain 2) by Atlas AVI Phred were annotated with gnomAD; rare/absent variants (AF <1×10⁻⁴ or absent) were selected with a maximum of 2 per gene, then scored live with AlphaGenome 2 disease-relevant and hepatocyte cells, assigned a predicted direction, and ranked by the fixed integrated score. All shortlisted variants are **ClinVar VUS** (uncertain significance), not classified pathogenic.
 
 ### 5.1 Domain 1: cardiomyopathy/arrhythmia shortlist (12 VUS)
 
@@ -202,6 +202,7 @@ alphagenome-noncoding-vus/
 ├── LICENSE
 ├── CITATION.cff
 ├── requirements.txt
+├── verify_snapshot.py              # offline snapshot checks (no network, no key)
 ├── run_all.py                      # domain 1 pipeline entrypoint
 ├── run_second_domain.py            # domain 2 pipeline entrypoint
 ├── src/
@@ -275,12 +276,22 @@ python run_all.py             # domain 1: cardiomyopathy/arrhythmia
 python run_second_domain.py   # domain 2: inherited retinal dystrophy
 ```
 
-The scripts require network access to ClinVar, gnomAD, Ensembl, OpenTargets, DGIdb, HPO, and PubMed, plus a valid AlphaGenome API key for live Atlas/AlphaGenome 2 calls. They create runtime `cache/` and `results/` directories and reproduce the tables/figures in `data/` and `figures/` (live database contents can change after the snapshot date). The precomputed `data/` files are a frozen snapshot dated 2026-12-15 for inspection and comparison.
+A full live rerun requires network access to ClinVar, gnomAD, Ensembl, OpenTargets, DGIdb, HPO, and PubMed, plus a valid AlphaGenome API key for live Atlas/AlphaGenome 2 calls. The scripts create runtime `cache/` and `results/` directories and write fresh outputs to `results/` (domain 1) and `results/second_domain/` (domain 2). They do not overwrite the frozen files in `data/` and `figures/`; live database contents can change after the snapshot date. The caches in `data/api_cache/` are provided for inspection and provenance, not as a runtime cache, so a cold rerun fetches data again.
 
-### 8.3 Quick integrity checks
+### 8.3 Offline snapshot verification (no network, no API key)
+
+To check the shipped snapshot quickly, run:
 
 ```bash
-python -m py_compile run_all.py run_second_domain.py src/*.py
+python verify_snapshot.py
+```
+
+This parses every shipped CSV/JSON, checks calibration counts and shortlist rules, recomputes calibration AUROCs from the saved scores, checks the figures and metadata, and scans text files for key-like strings. A full live rerun is not needed to verify the frozen tables.
+
+### 8.4 Quick integrity checks
+
+```bash
+python -m py_compile run_all.py run_second_domain.py verify_snapshot.py src/*.py
 grep -R -E "AIzaSy[0-9A-Za-z_-]{30,}" . || echo "No API key strings found"
 du -sh data
 ```
